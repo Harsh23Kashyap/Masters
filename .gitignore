@@ -8,29 +8,6 @@ ehthumbs.db
 Thumbs.db
 .tmp.driveupload/
 
-# Sensitive personal data — DO NOT push
-01_Academics/
-02_Identity_Documents/
-03_Internships/
-04_Tax_Documents/
-LORs/
-_duplicates/
-MIT_Research/
-
-# Binary files / large artifacts
-*.pdf
-*.docx
-*.doc
-*.xlsx
-*.xls
-*.pptx
-*.ppt
-*.zip
-*.tar
-*.tar.gz
-*.dmg
-*.iso
-
 # Editor / IDE
 .vscode/
 .idea/
