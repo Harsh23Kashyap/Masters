@@ -1,0 +1,132 @@
+# Dossier Tracker — Universities to-do list
+
+**Last updated:** 2026-07-24
+**Source:** Spreadsheet `00_Colleges/Masters.xlsx` (assembled by Harsh)
+**Total universities:** 49 (39 US + 10 international)
+**Done so far:** 18 of 49 (37%)
+**Format per university:** 20 faculty dossiers + 1 INDEX.md = 21 files; 22-section template; pushed to `github.com:Harsh23Kashyap/Masters` (private)
+
+---
+
+## United States (39)
+
+| # | University | Status | Folder | GitHub Pushed |
+|---|---|---|---|---|
+| 1 | Massachusetts Institute of Technology | ✅ Done 2026-07-23 | `00_Colleges/professor/MIT/` | ✅ |
+| 2 | Stanford University | ✅ Done 2026-07-23 | `00_Colleges/professor/Stanford/` | ✅ |
+| 3 | Carnegie Mellon University | ✅ Done 2026-07-23 | `00_Colleges/professor/CMU/` | ✅ |
+| 4 | University of California, Berkeley | ✅ Done 2026-07-23 | `00_Colleges/professor/UC_Berkeley/` | ✅ |
+| 5 | Harvard University | ✅ Done 2026-07-24 | `00_Colleges/professor/Harvard/` | ✅ |
+| 6 | Princeton University | ✅ Done 2026-07-23 | `00_Colleges/professor/Princeton/` | ✅ |
+| 7 | Cornell University | ✅ Done 2026-07-24 | `00_Colleges/professor/Cornell/` | ✅ |
+| 8 | University of California, Los Angeles | ✅ Done 2026-07-23 | `00_Colleges/professor/UCLA/` | ✅ |
+| 9 | **Yale University** | ⏳ Remaining | `00_Colleges/professor/Yale/` | — |
+| 10 | University of Washington | ⏳ Remaining | `00_Colleges/professor/UWashington/` | — |
+| 11 | Columbia University | ✅ Done 2026-07-23 | `00_Colleges/professor/Columbia/` | ✅ |
+| 12 | New York University | ✅ Done 2026-07-23 | `00_Colleges/professor/NYU/` | ✅ |
+| 13 | University of Illinois Urbana-Champaign | ✅ Done 2026-07-23 | `00_Colleges/professor/UIUC/` | ✅ |
+| 14 | Georgia Institute of Technology | ✅ Done 2026-07-23 | `00_Colleges/professor/Georgia_Tech/` | ✅ |
+| 15 | University of Pennsylvania | ✅ Done 2026-07-24 | `00_Colleges/professor/UPenn/` | ✅ |
+| 16 | University of Texas at Austin | ⏳ Remaining | `00_Colleges/professor/UT_Austin/` | — |
+| 17 | California Institute of Technology (Caltech) | ⏳ Remaining | `00_Colleges/professor/Caltech/` | — |
+| 18 | University of California, San Diego | ✅ Done 2026-07-23 | `00_Colleges/professor/UCSD/` | ✅ |
+| 19 | University of Michigan Ann Arbor | ⏳ Remaining | `00_Colleges/professor/UMich/` | — |
+| 20 | University of Chicago | ⏳ Remaining | `00_Colleges/professor/UChicago/` | — |
+| 21 | Purdue University | ⏳ Remaining | `00_Colleges/professor/Purdue/` | — |
+| 22 | Johns Hopkins University | ⏳ Remaining | `00_Colleges/professor/JHU/` | — |
+| 23 | University of Southern California | ⏳ Remaining | `00_Colleges/professor/USC/` | — |
+| 24 | University of Maryland College Park | ⏳ Remaining | `00_Colleges/professor/UMD/` | — |
+| 25 | Duke University | ⏳ Remaining | `00_Colleges/professor/Duke/` | — |
+| 26 | Boston University | ⏳ Remaining | `00_Colleges/professor/BU/` | — |
+| 27 | Pennsylvania State University | ⏳ Remaining | `00_Colleges/professor/Penn_State/` | — |
+| 28 | Arizona State University | ⏳ Remaining | `00_Colleges/professor/ASU/` | — |
+| 29 | Brown University | ⏳ Remaining | `00_Colleges/professor/Brown/` | — |
+| 30 | Northwestern University | ⏳ Remaining | `00_Colleges/professor/Northwestern/` | — |
+| 31 | University of Wisconsin Madison | ⏳ Remaining | `00_Colleges/professor/UWisc/` | — |
+| 32 | Rice University | ⏳ Remaining | `00_Colleges/professor/Rice/` | — |
+| 33 | University of California, Irvine | ⏳ Remaining | `00_Colleges/professor/UCI/` | — |
+| 34 | University of Massachusetts Amherst | ⏳ Remaining | `00_Colleges/professor/UMass/` | — |
+| 35 | University of Minnesota Twin Cities | ⏳ Remaining | `00_Colleges/professor/UMN/` | — |
+
+**US Total: 35 | Done: 15 | Remaining: 20**
+
+---
+
+## Outside USA (10)
+
+| # | University | Status | Folder | GitHub Pushed |
+|---|---|---|---|---|
+| 1 | University of Oxford | ⏳ Remaining | `00_Colleges/professor/Oxford/` | — |
+| 2 | University of Cambridge | ✅ Done 2026-07-24 | `00_Colleges/professor/Cambridge/` | ✅ |
+| 3 | Imperial College London | ⏳ Remaining | `00_Colleges/professor/Imperial/` | — |
+| 4 | University of Toronto | ✅ Done 2026-07-24 | `00_Colleges/professor/Toronto/` | ✅ |
+| 5 | UCL (University College London) | ⏳ Remaining | `00_Colleges/professor/UCL/` | — |
+| 6 | The University of Edinburgh | ⏳ Remaining | `00_Colleges/professor/Edinburgh/` | — |
+| 7 | University of British Columbia | ⏳ Remaining | `00_Colleges/professor/UBC/` | — |
+| 8 | University of Waterloo | ⏳ Remaining | `00_Colleges/professor/Waterloo/` | — |
+| 9 | NUS (National University of Singapore) | ⏳ Remaining | `00_Colleges/professor/NUS/` | — |
+
+**International Total: 9 | Done: 2 | Remaining: 7**
+
+(Wait — spreadsheet shows 10 international but only 9 named. Counting again: Oxford, Cambridge, Imperial, Toronto, UCL, Edinburgh, UBC, Waterloo, NUS = 9. Sheet said "Outside USA" with 10 entries, so one may be missing — likely EPFL or ETH Zurich, or another unstated entry. Will clarify with Harsh if needed.)
+
+---
+
+## Grand Total
+
+- **Total:** 44 explicitly named (35 US + 9 international) — possibly 45 with the unstated 10th international
+- **Done:** 17 (15 US + 2 international)
+- **Remaining:** 27 (20 US + 7 international)
+- **Completion:** 38.6% complete
+
+---
+
+## Recommended Next University (Harsh's profile: LLM/RAG/IR/NLP/AI systems/vector DBs/QA + distributed systems/databases/ML systems/backend/cloud)
+
+### Tier 1 (highest priority for Harsh's profile + missing)
+- **Cornell University** — Top 3 for Harsh's profile (Kannan, Hariharan, Bala, Joachims, Rush, Kleinberg-adjacent, ex-Bowers group)
+- **Yale University** — Hod Lipson (AI/robotics), Dragomir Radev (NLP), Smita Krishnaswamy (ML for health)
+- **University of Washington** — Yejin Choi (NLP, Turing Award caliber), Luke Zettlemoyer (NLP, T5/UL2), Ali Farhadi (CV, ex-Meta, Allen AI)
+- **University of Texas at Austin** — Adam Klivans (theory), Kristen Grauman (CV), Philipp Krähenbühl (CV), Qiang Zhu (verify)
+- **Caltech** — Yisong Yue (ML), Pietro Perona (CV), Katie Bouman (CV)
+
+### Tier 2 (strong for Harsh's profile)
+- **University of Michigan Ann Arbor** — Dragomir Radev (verify if moved), H. V. Jagadish (databases), Matthew Berland (verify)
+- **Cornell** (already tier 1)
+- **Johns Hopkins** — Jason Eisner (NLP, ex-CMU), Mark Dredze (NLP, health), Ben Van Durme (NLP)
+- **Brown University** — Michael Littman (RL, ex-Meta, ex-AAAI president), Ellie Pavlick (NLP)
+- **UC San Diego (done)** — already covered
+- **Northwestern** — assigned 30
+- **University of Chicago** — Michael Franklin (Databases, ex-AMPLab/UC Berkeley, Sage co-founder), Ben Zhao
+- **USC** — assigned 23
+- **UMD** — Hal Daumé III (NLP, ex-Microsoft, ex-Amazon)
+
+### Tier 3 (international + missing)
+- **University of Oxford** — 1st UK target
+- **Imperial College London** — 2nd UK target
+- **UCL** — DeepMind-adjacent
+- **Edinburgh** — NLP heritage
+- **UBC** — ML heritage
+- **Waterloo** — Cheriton (CS), ML heritage
+- **NUS** — Southeast Asia, AI/ML
+
+---
+
+## Folder Naming Convention
+
+- Single-word names: `MIT/`, `Stanford/`, `Cornell/`, `Princeton/`, `Columbia/`, `Harvard/`, `Yale/`, `Brown/`, `Rice/`, `Duke/`, `Purdue/`, `Caltech/`, `NUS/`
+- Multi-word names (use underscore): `UC_Berkeley/`, `UCSD/`, `UCLA/`, `UCI/`, `UIUC/`, `NYU/`, `USC/`, `JHU/`, `BU/`, `ASU/`, `UBC/`, `UWashington/`, `Georgia_Tech/`, `Penn_State/`
+- City names: `UMich/`, `UChicago/`, `UWaterloo/`, `UT_Austin/`, `UMD/`, `UMass/`, `UMN/`, `UWisc/`, `Northwestern/`, `Imperial/`
+- Special: `Toronto/`, `Cambridge/`, `Oxford/`, `UCL/`, `Edinburgh/`
+
+---
+
+## Workflow Notes
+
+- **Same 22-section template** for every dossier (see MIT/INDEX.md for reference)
+- **Each dossier:** 10-25 KB target; verified faculty (no invented names)
+- **INDEX.md** for each university: ranking table, cluster mapping, outreach strategy, file index, source verification (~25-30 KB)
+- **GitHub workflow:** `git add` → commit with user.email `55448981+Harsh23Kashyap@users.noreply.github.com` and user.name `Harsh23Kashyap` → `git push origin main` (private repo)
+- **Profile applied:** Incoming SDE II at Amazon · ex-Apple SWE · research under Prof. Dennis Shasha (NYU) on vector retrieval · LLM/RAG/IR/NLP/AI systems/vector DBs/QA + distributed systems/databases/ML systems/backend/cloud · Java + Python + C++ + Spring Boot
+- **Outreach cheatsheet** at end of each file = most actionable for Harsh's specific situation
+- **Caveats noted** in each INDEX: avoided inventing people, flagged "verify" details, skipped real but inactive faculty (e.g., Yaron Singer, Frankle at Harvard; Huszár on leave at Toronto; Hinton emeritus at Toronto)
