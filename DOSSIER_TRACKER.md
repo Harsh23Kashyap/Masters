@@ -3,7 +3,7 @@
 **Last updated:** 2026-07-24
 **Source:** Spreadsheet `00_Colleges/Masters.xlsx` (assembled by Harsh)
 **Total universities:** 49 (39 US + 10 international)
-**Done so far:** 18 of 49 (37%)
+**Done so far:** 19 of 49 (39%)
 **Format per university:** 20 faculty dossiers + 1 INDEX.md = 21 files; 22-section template; pushed to `github.com:Harsh23Kashyap/Masters` (private)
 
 ---
@@ -20,7 +20,7 @@
 | 6 | Princeton University | ✅ Done 2026-07-23 | `00_Colleges/professor/Princeton/` | ✅ |
 | 7 | Cornell University | ✅ Done 2026-07-24 | `00_Colleges/professor/Cornell/` | ✅ |
 | 8 | University of California, Los Angeles | ✅ Done 2026-07-23 | `00_Colleges/professor/UCLA/` | ✅ |
-| 9 | **Yale University** | ⏳ Remaining | `00_Colleges/professor/Yale/` | — |
+| 9 | **Yale University** | ✅ Done 2026-07-24 | `00_Colleges/professor/Yale/` | ✅ |
 | 10 | University of Washington | ⏳ Remaining | `00_Colleges/professor/UWashington/` | — |
 | 11 | Columbia University | ✅ Done 2026-07-23 | `00_Colleges/professor/Columbia/` | ✅ |
 | 12 | New York University | ✅ Done 2026-07-23 | `00_Colleges/professor/NYU/` | ✅ |
