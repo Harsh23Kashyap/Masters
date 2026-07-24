@@ -1,9 +1,9 @@
 # Dossier Tracker — Universities to-do list
 
-**Last updated:** 2026-07-24 (post-UT Austin)
+**Last updated:** 2026-07-24 (post-Caltech)
 **Source:** Spreadsheet `00_Colleges/Masters.xlsx` (assembled by Harsh)
 **Total universities:** 49 (39 US + 10 international)
-**Done so far:** 21 of 49 (43%)
+**Done so far:** 22 of 49 (45%)
 **Format per university:** 20 faculty dossiers + 1 INDEX.md = 21 files; 22-section template; pushed to `github.com:Harsh23Kashyap/Masters` (private)
 
 ---
@@ -28,7 +28,7 @@
 | 14 | Georgia Institute of Technology | ✅ Done 2026-07-23 | `00_Colleges/professor/Georgia_Tech/` | ✅ |
 | 15 | University of Pennsylvania | ✅ Done 2026-07-24 | `00_Colleges/professor/UPenn/` | ✅ |
 | 16 | University of Texas at Austin | ✅ Done 2026-07-24 | `00_Colleges/professor/UT_Austin/` | ✅ (commit `27a100c`) |
-| 17 | California Institute of Technology (Caltech) | ⏳ Remaining | `00_Colleges/professor/Caltech/` | — |
+| 17 | California Institute of Technology (Caltech) | ✅ Done 2026-07-24 | `00_Colleges/professor/Caltech/` | ✅ (commit `49dbfd1`) |
 | 18 | University of California, San Diego | ✅ Done 2026-07-23 | `00_Colleges/professor/UCSD/` | ✅ |
 | 19 | University of Michigan Ann Arbor | ⏳ Remaining | `00_Colleges/professor/UMich/` | — |
 | 20 | University of Chicago | ⏳ Remaining | `00_Colleges/professor/UChicago/` | — |
@@ -48,7 +48,7 @@
 | 34 | University of Massachusetts Amherst | ⏳ Remaining | `00_Colleges/professor/UMass/` | — |
 | 35 | University of Minnesota Twin Cities | ⏳ Remaining | `00_Colleges/professor/UMN/` | — |
 
-**US Total: 35 | Done: 16 | Remaining: 19**
+**US Total: 35 | Done: 17 | Remaining: 18**
 
 ---
 
@@ -75,9 +75,9 @@
 ## Grand Total
 
 - **Total:** 44 explicitly named (35 US + 9 international) — possibly 45 with the unstated 10th international
-- **Done:** 18 (16 US + 2 international)
-- **Remaining:** 26 (19 US + 7 international)
-- **Completion:** 40.9% complete
+- **Done:** 19 (17 US + 2 international)
+- **Remaining:** 25 (18 US + 7 international)
+- **Completion:** 43.2% complete
 
 (Wait — spreadsheet shows 10 international but only 9 named. Counting again: Oxford, Cambridge, Imperial, Toronto, UCL, Edinburgh, UBC, Waterloo, NUS = 9. Sheet said "Outside USA" with 10 entries, so one may be missing — likely EPFL or ETH Zurich, or another unstated entry. Will clarify with Harsh if needed.)
 
@@ -99,7 +99,7 @@
 - **Yale University** — Hod Lipson (AI/robotics), Dragomir Radev (NLP), Smita Krishnaswamy (ML for health)
 - **University of Washington** — Yejin Choi (NLP, Turing Award caliber), Luke Zettlemoyer (NLP, T5/UL2), Ali Farhadi (CV, ex-Meta, Allen AI)
 - **University of Texas at Austin** — Adam Klivans (theory), Kristen Grauman (CV), Philipp Krähenbühl (CV), Qiang Liu (ML inference), Greg Durrett (NLP), Aditya Akella (systems), Keshav Pingali (compilers), Scott Niekum (RL), Nhat Ho (Sloan 2024), Lili Qiu (mobile/wireless) — **DONE 2026-07-24**
-- **Caltech** — Yisong Yue (ML), Pietro Perona (CV), Katie Bouman (CV)
+- **Caltech** — Yisong Yue (ML + DAgger/SEARN), Pietro Perona (CV + Caltech 101), Katie Bouman (EHT First Image of a Black Hole), Adam Wierman (online algorithms + Director of Caltech IST), Steven Low (FAST TCP), Venkat Chandrasekaran (Convex Geometry + Sloan 2014), Thomas Vidick (MIP*=RE), Rafail Ostrovsky (Micali Turing Award lineage), Aaron Ames (Cassie bipedal robot), Erik Winfree (DNA computing + MacArthur 2009), Alireza Marandi (Optical Ising Machine + Sloan 2020) — **DONE 2026-07-24**
 
 ### Tier 2 (strong for Harsh's profile)
 - **University of Michigan Ann Arbor** — Dragomir Radev (verify if moved), H. V. Jagadish (databases), Matthew Berland (verify)
