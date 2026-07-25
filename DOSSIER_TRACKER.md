@@ -1,9 +1,9 @@
 # Dossier Tracker — Universities to-do list
 
-**Last updated:** 2026-07-25 (post-UChicago)
+**Last updated:** 2026-07-25 (post-JHU)
 **Source:** Spreadsheet `00_Colleges/Masters.xlsx` (assembled by Harsh)
 **Total universities:** 49 (39 US + 10 international)
-**Done so far:** 24 of 49 (49%)
+**Done so far:** 25 of 49 (51%)
 **Format per university:** 20 faculty dossiers + 1 INDEX.md = 21 files; 22-section template; pushed to `github.com:Harsh23Kashyap/Masters` (private)
 
 ---
@@ -33,7 +33,7 @@
 | 19 | University of Michigan Ann Arbor | ⏳ Remaining | `00_Colleges/professor/UMich/` | — |
 | 20 | University of Chicago | ✅ Done 2026-07-25 | `00_Colleges/professor/UChicago/` | ✅ (commit `459abd3`) |
 | 21 | Purdue University | ✅ Done 2026-07-25 | `00_Colleges/professor/Purdue/` | ✅ (commit `6c9837c`) |
-| 22 | Johns Hopkins University | ⏳ Remaining | `00_Colleges/professor/JHU/` | — |
+| 22 | Johns Hopkins University | ✅ Done 2026-07-25 | `00_Colleges/professor/JHU/` | ✅ (commit `ed9710d`) |
 | 23 | University of Southern California | ⏳ Remaining | `00_Colleges/professor/USC/` | — |
 | 24 | University of Maryland College Park | ⏳ Remaining | `00_Colleges/professor/UMD/` | — |
 | 25 | Duke University | ⏳ Remaining | `00_Colleges/professor/Duke/` | — |
@@ -48,7 +48,7 @@
 | 34 | University of Massachusetts Amherst | ⏳ Remaining | `00_Colleges/professor/UMass/` | — |
 | 35 | University of Minnesota Twin Cities | ⏳ Remaining | `00_Colleges/professor/UMN/` | — |
 
-**US Total: 35 | Done: 19 | Remaining: 16**
+**US Total: 35 | Done: 20 | Remaining: 15**
 
 ---
 
@@ -75,9 +75,9 @@
 ## Grand Total
 
 - **Total:** 44 explicitly named (35 US + 9 international) — possibly 45 with the unstated 10th international
-- **Done:** 21 (19 US + 2 international)
-- **Remaining:** 23 (16 US + 7 international)
-- **Completion:** 47.7% complete
+- **Done:** 22 (20 US + 2 international)
+- **Remaining:** 22 (15 US + 7 international)
+- **Completion:** 50.0% complete
 
 (Wait — spreadsheet shows 10 international but only 9 named. Counting again: Oxford, Cambridge, Imperial, Toronto, UCL, Edinburgh, UBC, Waterloo, NUS = 9. Sheet said "Outside USA" with 10 entries, so one may be missing — likely EPFL or ETH Zurich, or another unstated entry. Will clarify with Harsh if needed.)
 
@@ -86,9 +86,9 @@
 ## Grand Total
 
 - **Total:** 44 explicitly named (35 US + 9 international) — possibly 45 with the unstated 10th international
-- **Done:** 21 (19 US + 2 international)
-- **Remaining:** 23 (16 US + 7 international)
-- **Completion:** 47.7% complete
+- **Done:** 22 (20 US + 2 international)
+- **Remaining:** 22 (15 US + 7 international)
+- **Completion:** 50.0% complete
 
 ---
 
@@ -106,7 +106,7 @@
 ### Tier 2 (strong for Harsh's profile)
 - **University of Michigan Ann Arbor** — Dragomir Radev (verify if moved), H. V. Jagadish (databases), Matthew Berland (verify)
 - **Cornell** (already tier 1)
-- **Johns Hopkins** — Jason Eisner (NLP, ex-CMU), Mark Dredze (NLP, health), Ben Van Durme (NLP)
+- **Johns Hopkins** — Jason Eisner (NLP, ex-CMU, ACL Lifetime Achievement Award 2024), Mark Dredze (NLP, health, ex-Microsoft), Ben Van Durme (NLP, ex-Microsoft Research 8 years), Suchi Saria (ML for healthcare, Bayesian Health, ACM Fellow 2023), Daniel Khashabi (QA + commonsense, UNIFIEDQA, HotpotQA, Dan Roth lineage), Philipp Koehn (MT + Moses toolkit + ACL Fellow), René Vidal (CV + subspace clustering + MINDS, IEEE Fellow 2014), Alan Yuille (CV + deep learning theory, IEEE Fellow 2012), Russell Taylor (Medical robotics + da Vinci + LCSR, IEEE Fellow 2002), Gregory Hager (CV + medical image + LCSR, IEEE Fellow 2014), Vladimir Braverman (Streaming algorithms, Ostrovsky → Micali lineage, Sloan), David Yarowsky (Multilingual NLP + ACL Fellow 2012), Steven Salzberg (Bowtie + TopHat + Bloomberg Distinguished), Rama Chellappa (Face recognition + IEEE Fellow 1993 + Azriel Rosenfeld lineage), Amitabh Varshney (Computer graphics + QEM + Dean of Whiting), Joshua T. Vogelstein (NWB standard + connectomics), Carey Priebe (Manifold learning + ASA/IMS/IEEE Fellow triple), James Foulds (Probabilistic ML + fairness, Padhraic Smyth lineage), Nirupam Roy (IoT + audio sensing, Choudhury lineage), S. Rao Kosaraju (Algorithms + Kosaraju-Sharir's SCC + Huffman coding lineage, ACM Fellow) — **DONE 2026-07-25**
 - **Brown University** — Michael Littman (RL, ex-Meta, ex-AAAI president), Ellie Pavlick (NLP)
 - **UC San Diego (done)** — already covered
 - **Northwestern** — assigned 30
