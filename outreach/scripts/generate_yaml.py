@@ -654,6 +654,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--school', help='Generate only for this school (default: all)')
     ap.add_argument('--force', action='store_true', help='Overwrite existing YAMLs')
+    ap.add_argument('--no-skip-hand-tuned', action='store_true',
+                    help='Also overwrite HAND-TUNED entries (default: skip them)')
     args = ap.parse_args()
 
     schools = sorted([d.name for d in DOSSIER_DIR.iterdir() if d.is_dir()])
@@ -679,9 +681,34 @@ def main():
                 profs.append(p)
             except Exception as e:
                 print(f"  [warn] {pf.name}: {e}")
+
+        # Preserve HAND-TUNED entries from the existing YAML
+        if not args.no_skip_hand_tuned and out_path.exists():
+            try:
+                with open(out_path) as fp:
+                    existing = yaml.safe_load(fp)
+                if existing and 'professors' in existing:
+                    hand_tuned_by_id = {
+                        p['id']: p for p in existing['professors']
+                        if any('HAND-TUNED' in n for n in p.get('notes', []))
+                    }
+                    if hand_tuned_by_id:
+                        kept = 0
+                        for new_p in profs:
+                            if new_p['id'] in hand_tuned_by_id:
+                                # Preserve the hand-tuned entry as-is
+                                idx = profs.index(new_p)
+                                profs[idx] = hand_tuned_by_id[new_p['id']]
+                                kept += 1
+                        if kept:
+                            print(f"  [preserve] {school}: {kept} hand-tuned entries kept")
+            except Exception as e:
+                print(f"  [warn] could not preserve hand-tuned for {school}: {e}")
+
         out = write_school_yaml(school, profs)
         n_tbd = sum(1 for p in profs if p['email'] == 'TBD')
-        print(f"  [ok] {school}: {len(profs)} profs, {n_tbd} emails missing -> {out.name}")
+        n_hand = sum(1 for p in profs if any('HAND-TUNED' in n for n in p.get('notes', [])))
+        print(f"  [ok] {school}: {len(profs)} profs, {n_tbd} emails missing, {n_hand} hand-tuned -> {out.name}")
 
 
 if __name__ == '__main__':
