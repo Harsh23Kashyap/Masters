@@ -64,21 +64,21 @@ COMMON = {
     },
     'salutation': "Dear Professor {last_name},",
     'signature': (
-        "Harsh Kashyap\n"
+        "**Harsh Kashyap**\n"
         "Software Development Engineer II, Amazon\n"
-        "Email: harsh.kashyap2001@gmail.com\n"
-        "LinkedIn: https://linkedin.com/in/harsh-kashyap\n"
-        "GitHub: https://github.com/Harsh23Kashyap\n"
-        "Resume: https://drive.google.com/file/d/1AfuFxxgtOrAm24jCmc8R3HjMmOsBcRip/view?usp=sharing"
+        "**Email:** harsh.kashyap2001@gmail.com\n"
+        "**LinkedIn:** https://linkedin.com/in/harsh-kashyap\n"
+        "**GitHub:** https://github.com/Harsh23Kashyap\n"
+        "**Resume:** https://drive.google.com/file/d/1AfuFxxgtOrAm24jCmc8R3HjMmOsBcRip/view?usp=sharing"
     ),
-    'hope_line': "**I hope you are doing well.**",
+    'hope_line': "I hope you are doing well.",
     'background': (
-        "My name is Harsh Kashyap, and I am currently a Software Development "
-        "Engineer II at Amazon. Before joining Amazon, I spent nearly three years "
-        "at Apple building AI-powered developer tools and large-scale cellular "
-        "systems. I graduated from Thapar Institute of Engineering and Technology "
-        "with a CGPA of 9.71/10, and I plan to apply for the MS in Computer Science "
-        "program for Fall 2027."
+        "My name is Harsh Kashyap, and I am currently a **Software Development "
+        "Engineer II at Amazon**. Before joining Amazon, I spent **nearly three "
+        "years at Apple** building **AI-powered developer tools** and "
+        "**large-scale cellular systems**. I graduated from **Thapar Institute "
+        "of Engineering and Technology** with a **CGPA of 9.71/10**, and I plan "
+        "to apply for the **MS in Computer Science** program for **Fall 2027**."
     ),
     'closing': (
         "Given the overlap between your group's research and my background, I was "
@@ -89,51 +89,50 @@ COMMON = {
     'resume_prompt': (
         "I have attached my resume for your reference. If the attachment does not "
         "come through, you may also view it here:\n\n"
-        "Resume: https://drive.google.com/file/d/1AfuFxxgtOrAm24jCmc8R3HjMmOsBcRip/view?usp=sharing"
+        "**Resume:** https://drive.google.com/file/d/1AfuFxxgtOrAm24jCmc8R3HjMmOsBcRip/view?usp=sharing"
     ),
-    'thank_you': "**Thank you very much for your time and consideration. I look forward to hearing from you.**",
-    'sign_off': "**Best regards,**",
+    'thank_you': "Thank you very much for your time and consideration. I look forward to hearing from you.",
+    'sign_off': "Best regards,",
     'bullets_by_template': {
         'ml_systems': [
-            "Research lies at the intersection of machine learning and systems",
-            "Built retrieval systems, optimized large-scale data processing, and deployed AI-powered platforms across projects at *NYU*, *Apple*, and the *University of Edinburgh*",
-            "These experiences strengthened my interest in efficient ML infrastructure, scalable training and inference systems, and production AI platforms",
+            "Research lies at the intersection of **machine learning** and **systems**",
+            "Built retrieval systems, optimized large-scale data processing, and deployed **AI-powered platforms** across projects at *NYU*, *Apple*, and the *University of Edinburgh*",
+            "These experiences strengthened my interest in **efficient ML infrastructure**, **scalable training and inference systems**, and **production AI platforms**",
         ],
         'computer_vision': [
-            "Broader interests include machine learning and computer vision",
-            "Academic and industrial experience has given me a strong foundation in deploying ML systems at scale",
-            "Excited by opportunities to apply these techniques to visual understanding and multimodal learning",
+            "Broader interests include **machine learning** and **computer vision**",
+            "Academic and industrial experience has given me a strong foundation in **deploying ML systems at scale**",
+            "Excited by opportunities to apply these techniques to **visual understanding** and **multimodal learning**",
         ],
         'genai_llms': [
-            "Built a configurable framework for deploying domain-specific RAG assistants at *NYU*",
-            "Developed LLM-powered debugging and knowledge-retrieval systems for large engineering teams at *Apple*",
-            "Contributed to open-source LLM platforms including *Dify* and *RAGFlow*, strengthening my interest in scalable AI systems and model infrastructure",
+            "Built a configurable framework for deploying **domain-specific RAG assistants** at *NYU*",
+            "Developed **LLM-powered debugging** and **knowledge-retrieval systems** for large engineering teams at *Apple*",
+            "Contributed to open-source LLM platforms including *Dify* and *RAGFlow*, strengthening my interest in **scalable AI systems** and **model infrastructure**",
         ],
         'networking': [
-            "At *Apple*, worked on LTE and 5G protocol development, cellular testing infrastructure, and telecom knowledge systems",
-            "Contributed to *Named Data Networking* (NDN) research at *UCLA*: implemented certificate revocation and trust-validation mechanisms",
-            "These projects inspired my interest in future network architectures and reliable distributed communication systems",
+            "At *Apple*, worked on **LTE and 5G protocol development**, **cellular testing infrastructure**, and **telecom knowledge systems**",
+            "Contributed to **Named Data Networking (NDN)** research at *UCLA*: implemented **certificate revocation** and **trust-validation mechanisms**",
+            "These projects inspired my interest in **future network architectures** and **reliable distributed communication systems**",
         ],
         'systems_distributed': [
-            "Cost-aware query optimization for *Apache DataFusion* at the *University of Edinburgh*",
-            "Built large-scale engineering infrastructure and automation platforms used across hundreds of engineers at *Apple*",
-            "These experiences motivated my interest in distributed systems, storage, and performance optimization",
+            "**Cost-aware query optimization** for *Apache DataFusion* at the *University of Edinburgh*",
+            "Built **large-scale engineering infrastructure** and **automation platforms** used across hundreds of engineers at *Apple*",
+            "These experiences motivated my interest in **distributed systems**, **storage**, and **performance optimization**",
         ],
         'databases': [
-            "Developed an explainable runtime cost model for *Apache DataFusion* at the *University of Edinburgh*",
-            "Other projects involved vector databases, retrieval systems, and large-scale information retrieval pipelines",
-            "These experiences sparked my interest in modern database and data-management systems",
+            "Developed an **explainable runtime cost model** for *Apache DataFusion* at the *University of Edinburgh*",
+            "Other projects involved **vector databases**, **retrieval systems**, and **large-scale information retrieval pipelines**",
+            "These experiences sparked my interest in **modern database** and **data-management systems**",
         ],
-        # Not used in UT Austin (no prof fits)
         'se_pl': [
-            "Built production backends on Java/Spring Boot and C++",
-            "Worked on compiler-adjacent tools and program analysis at *Apple*",
-            "These experiences motivated my interest in PL design and formal methods",
+            "Built **production backends** on Java/Spring Boot and C++",
+            "Worked on **compiler-adjacent tools** and **program analysis** at *Apple*",
+            "These experiences motivated my interest in **PL design** and **formal methods**",
         ],
         'security': [
-            "Built systems at *Apple* where privacy is a core value",
-            "Worked on cellular and network security at *Apple*",
-            "These experiences motivated my interest in applied security and cryptography",
+            "Built systems at *Apple* where **privacy** is a core value",
+            "Worked on **cellular** and **network security** at *Apple*",
+            "These experiences motivated my interest in **applied security** and **cryptography**",
         ],
     },
     'pacing': {
@@ -167,9 +166,27 @@ def extract_field(body: str, label: str) -> str:
 
 
 def extract_subject(body: str) -> str:
-    """Extract the subject line from `**Subject**\n\n**Subject:** *...*`."""
-    m = re.search(r'\*\*Subject:\*\*\s*(\*[^\n]+\*)', body)
-    return m.group(1).strip() if m else ''
+    """Extract the subject line and rewrite to a shorter, natural form.
+
+    The source doc has long, formulaic subjects like
+        Prospective Fall 2027 MS Applicant – ML Theory + Hardness of Learning
+        + Kernel Methods (UT Austin CS)
+    We strip the "Prospective ... Applicant – " prefix and the " (UT Austin CS)"
+    suffix, then reformat as "[research area] — research inquiry" which is
+    4-7 words and reads more naturally.
+    """
+    m = re.search(r'\*\*Subject:\*\*\s*\*([^\n]+)\*', body)
+    if not m:
+        return ''
+    raw = m.group(1).strip()
+    # Strip the "Prospective Fall 2027 MS Applicant – " prefix
+    raw = re.sub(r'^Prospective\s+Fall\s+\d+\s+MS\s+Applicant\s+[—\-–]\s*', '', raw, flags=re.IGNORECASE)
+    # Strip the " (UT Austin CS)" or "(UT Austin)" suffix
+    raw = re.sub(r'\s*\((UT Austin[^)]*)\)\s*$', '', raw, flags=re.IGNORECASE)
+    raw = raw.strip()
+    if not raw:
+        return ''
+    return f"{raw} — research inquiry"
 
 
 def extract_intro_and_bullets(body: str) -> tuple[str, list[str]]:

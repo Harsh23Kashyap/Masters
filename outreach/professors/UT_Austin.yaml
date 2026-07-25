@@ -33,19 +33,19 @@ common:
 
   # 6-line signature block (literal block scalar)
   signature: |
-    Harsh Kashyap
+    **Harsh Kashyap**
     Software Development Engineer II, Amazon
-    Email: harsh.kashyap2001@gmail.com
-    LinkedIn: https://linkedin.com/in/harsh-kashyap
-    GitHub: https://github.com/Harsh23Kashyap
-    Resume: https://drive.google.com/file/d/1AfuFxxgtOrAm24jCmc8R3HjMmOsBcRip/view?usp=sharing
+    **Email:** harsh.kashyap2001@gmail.com
+    **LinkedIn:** https://linkedin.com/in/harsh-kashyap
+    **GitHub:** https://github.com/Harsh23Kashyap
+    **Resume:** https://drive.google.com/file/d/1AfuFxxgtOrAm24jCmc8R3HjMmOsBcRip/view?usp=sharing
 
   # === v2 sections (shared by all 20 profs) ===
   hope_line: |
-    **I hope you are doing well.**
+    I hope you are doing well.
 
   background: |
-    My name is Harsh Kashyap, and I am currently a Software Development Engineer II at Amazon. Before joining Amazon, I spent nearly three years at Apple building AI-powered developer tools and large-scale cellular systems. I graduated from Thapar Institute of Engineering and Technology with a CGPA of 9.71/10, and I plan to apply for the MS in Computer Science program for Fall 2027.
+    My name is Harsh Kashyap, and I am currently a **Software Development Engineer II at Amazon**. Before joining Amazon, I spent **nearly three years at Apple** building **AI-powered developer tools** and **large-scale cellular systems**. I graduated from **Thapar Institute of Engineering and Technology** with a **CGPA of 9.71/10**, and I plan to apply for the **MS in Computer Science** program for **Fall 2027**.
 
   closing: |
     Given the overlap between your group's research and my background, I was wondering whether you expect to supervise Master's students for Fall 2027. If so, I would greatly appreciate the opportunity to discuss whether my background could be a good fit for your lab.
@@ -53,48 +53,48 @@ common:
   resume_prompt: |
     I have attached my resume for your reference. If the attachment does not come through, you may also view it here:
     
-    Resume: https://drive.google.com/file/d/1AfuFxxgtOrAm24jCmc8R3HjMmOsBcRip/view?usp=sharing
+    **Resume:** https://drive.google.com/file/d/1AfuFxxgtOrAm24jCmc8R3HjMmOsBcRip/view?usp=sharing
 
   thank_you: |
-    **Thank you very much for your time and consideration. I look forward to hearing from you.**
+    Thank you very much for your time and consideration. I look forward to hearing from you.
 
   sign_off: |
-    **Best regards,**
+    Best regards,
 
   # 8 alignment-template bullet sets — shared by all profs at that template
   bullets_by_template:
     ml_systems:
-      - "Research lies at the intersection of machine learning and systems"
-      - "Built retrieval systems, optimized large-scale data processing, and deployed AI-powered platforms across projects at *NYU*, *Apple*, and the *University of Edinburgh*"
-      - "These experiences strengthened my interest in efficient ML infrastructure, scalable training and inference systems, and production AI platforms"
+      - "Research lies at the intersection of **machine learning** and **systems**"
+      - "Built retrieval systems, optimized large-scale data processing, and deployed **AI-powered platforms** across projects at *NYU*, *Apple*, and the *University of Edinburgh*"
+      - "These experiences strengthened my interest in **efficient ML infrastructure**, **scalable training and inference systems**, and **production AI platforms**"
     computer_vision:
-      - "Broader interests include machine learning and computer vision"
-      - "Academic and industrial experience has given me a strong foundation in deploying ML systems at scale"
-      - "Excited by opportunities to apply these techniques to visual understanding and multimodal learning"
+      - "Broader interests include **machine learning** and **computer vision**"
+      - "Academic and industrial experience has given me a strong foundation in **deploying ML systems at scale**"
+      - "Excited by opportunities to apply these techniques to **visual understanding** and **multimodal learning**"
     genai_llms:
-      - "Built a configurable framework for deploying domain-specific RAG assistants at *NYU*"
-      - "Developed LLM-powered debugging and knowledge-retrieval systems for large engineering teams at *Apple*"
-      - "Contributed to open-source LLM platforms including *Dify* and *RAGFlow*, strengthening my interest in scalable AI systems and model infrastructure"
+      - "Built a configurable framework for deploying **domain-specific RAG assistants** at *NYU*"
+      - "Developed **LLM-powered debugging** and **knowledge-retrieval systems** for large engineering teams at *Apple*"
+      - "Contributed to open-source LLM platforms including *Dify* and *RAGFlow*, strengthening my interest in **scalable AI systems** and **model infrastructure**"
     networking:
-      - "At *Apple*, worked on LTE and 5G protocol development, cellular testing infrastructure, and telecom knowledge systems"
-      - "Contributed to *Named Data Networking* (NDN) research at *UCLA*: implemented certificate revocation and trust-validation mechanisms"
-      - "These projects inspired my interest in future network architectures and reliable distributed communication systems"
+      - "At *Apple*, worked on **LTE and 5G protocol development**, **cellular testing infrastructure**, and **telecom knowledge systems**"
+      - "Contributed to **Named Data Networking (NDN)** research at *UCLA*: implemented **certificate revocation** and **trust-validation mechanisms**"
+      - "These projects inspired my interest in **future network architectures** and **reliable distributed communication systems**"
     systems_distributed:
-      - "Cost-aware query optimization for *Apache DataFusion* at the *University of Edinburgh*"
-      - "Built large-scale engineering infrastructure and automation platforms used across hundreds of engineers at *Apple*"
-      - "These experiences motivated my interest in distributed systems, storage, and performance optimization"
+      - "**Cost-aware query optimization** for *Apache DataFusion* at the *University of Edinburgh*"
+      - "Built **large-scale engineering infrastructure** and **automation platforms** used across hundreds of engineers at *Apple*"
+      - "These experiences motivated my interest in **distributed systems**, **storage**, and **performance optimization**"
     databases:
-      - "Developed an explainable runtime cost model for *Apache DataFusion* at the *University of Edinburgh*"
-      - "Other projects involved vector databases, retrieval systems, and large-scale information retrieval pipelines"
-      - "These experiences sparked my interest in modern database and data-management systems"
+      - "Developed an **explainable runtime cost model** for *Apache DataFusion* at the *University of Edinburgh*"
+      - "Other projects involved **vector databases**, **retrieval systems**, and **large-scale information retrieval pipelines**"
+      - "These experiences sparked my interest in **modern database** and **data-management systems**"
     se_pl:
-      - "Built production backends on Java/Spring Boot and C++"
-      - "Worked on compiler-adjacent tools and program analysis at *Apple*"
-      - "These experiences motivated my interest in PL design and formal methods"
+      - "Built **production backends** on Java/Spring Boot and C++"
+      - "Worked on **compiler-adjacent tools** and **program analysis** at *Apple*"
+      - "These experiences motivated my interest in **PL design** and **formal methods**"
     security:
-      - "Built systems at *Apple* where privacy is a core value"
-      - "Worked on cellular and network security at *Apple*"
-      - "These experiences motivated my interest in applied security and cryptography"
+      - "Built systems at *Apple* where **privacy** is a core value"
+      - "Worked on **cellular** and **network security** at *Apple*"
+      - "These experiences motivated my interest in **applied security** and **cryptography**"
 
   pacing:
     send_window: "Tue–Thu morning US Central (9-11 AM)"
@@ -112,7 +112,7 @@ professors:
     response_likelihood: "Very High"
     alignment_template: ml_systems
 
-    subject: "*Prospective Fall 2027 MS Applicant – ML Theory + Hardness of Learning + Kernel Methods (UT Austin CS)*"
+    subject: "ML Theory + Hardness of Learning + Kernel Methods — research inquiry"
 
     intro: |
       I recently came across your work on **ML theory and hardness of learning**. In particular, I found your paper/project on **Hardness of Learning Halfspaces with Massart Noise** especially interesting because it showed that even Massart-noise-tolerant learners can't escape cryptographic hardness, and that lower-bound framing is the one modern robust-ML work keeps rediscovering. I was particularly intrigued by *how you have extended the PAC learning lineage into deep learning theory*, and **I would love to explore similar research problems during my master's.**
@@ -134,7 +134,7 @@ professors:
     response_likelihood: "Very High"
     alignment_template: computer_vision
 
-    subject: "*Prospective Fall 2027 MS Applicant – CV + Video Understanding + Ego4D (UT Austin CS)*"
+    subject: "CV + Video Understanding + Ego4D — research inquiry"
 
     intro: |
       I recently came across your work on **CV and video understanding**. In particular, I found your paper/project on **Ego4D: Around the World in 3,000 Hours of Egocentric Video** especially interesting because it turned egocentric video into a community benchmark, and that same "data-as-commons" framing is what VLM evaluation is now rediscovering. I was particularly intrigued by *how you have extended the video-understanding lineage into self-supervised learning*, and **I would love to explore similar research problems during my master's.**
@@ -156,7 +156,7 @@ professors:
     response_likelihood: "Very High"
     alignment_template: computer_vision
 
-    subject: "*Prospective Fall 2027 MS Applicant – CV + Mask R-CNN + Pose Estimation (UT Austin CS)*"
+    subject: "CV + Mask R-CNN + Pose Estimation — research inquiry"
 
     intro: |
       I recently came across your work on **CV and instance segmentation**. In particular, I found your paper/project on **Mask R-CNN** especially interesting because it added a parallel mask head to a detection network and made instance segmentation a single-stage problem, and that same "minimal modification, big gain" framing is what modern VLM researchers keep rediscovering. I was particularly intrigued by *how you have extended the segmentation lineage into bottom-up pose estimation used in Meta's products*, and **I would love to explore similar research problems during my master's.**
@@ -178,7 +178,7 @@ professors:
     response_likelihood: "Very High"
     alignment_template: ml_systems
 
-    subject: "*Prospective Fall 2027 MS Applicant – ML + MCMC + Stein's Method + Diffusion Models (UT Austin CS)*"
+    subject: "ML + MCMC + Stein's Method + Diffusion Models — research inquiry"
 
     intro: |
       I recently came across your work on **ML inference and MCMC**. In particular, I found your paper/project on **Stein's Method** especially interesting because it made Stein's discrepancy into a tractable variational bound on divergence, and that same discrepancy-as-bound framing is what modern diffusion-model samplers are now using. I was particularly intrigued by *how you have extended Stein's method into diffusion models and LLMs*, and **I would love to explore similar research problems during my master's.**
@@ -200,7 +200,7 @@ professors:
     response_likelihood: "High"
     alignment_template: genai_llms
 
-    subject: "*Prospective Fall 2027 MS Applicant – NLP + FactScore + Hallucination in LLMs (UT Austin CS)*"
+    subject: "NLP + FactScore + Hallucination in LLMs — research inquiry"
 
     intro: |
       I recently came across your work on **NLP and factuality**. In particular, I found your paper/project on **FactScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation** especially interesting because it decomposed long-form factuality into atomic claims that can be verified independently, and that same atomic-claim framing is what RAG evaluation is now trying to make first-class. I was particularly intrigued by *how you have extended the factuality lineage into hallucination in LLMs*, and **I would love to explore similar research problems during my master's.**
@@ -222,7 +222,7 @@ professors:
     response_likelihood: "High"
     alignment_template: networking
 
-    subject: "*Prospective Fall 2027 MS Applicant – Networking + Stochastic Networks + Online Learning (UT Austin CS)*"
+    subject: "Networking + Stochastic Networks + Online Learning — research inquiry"
 
     intro: |
       I recently came across your work on **networking and stochastic networks**. In particular, I found your paper/project on **Network Optimization** (with Srikant) especially interesting because it framed congestion control as a constrained optimization problem and made rate control a tractable distributed algorithm, and that same convex-optimization framing is what modern LLM-serving schedulers are now trying to recover. I was particularly intrigued by *how you have extended the optimization lineage into ML for networking and generative AI for networking*, and **I would love to explore similar research problems during my master's.**
@@ -244,7 +244,7 @@ professors:
     response_likelihood: "High"
     alignment_template: ml_systems
 
-    subject: "*Prospective Fall 2027 MS Applicant – ML Theory + Robust Statistics + Trustworthy AI (UT Austin CS)*"
+    subject: "ML Theory + Robust Statistics + Trustworthy AI — research inquiry"
 
     intro: |
       I recently came across your work on **ML theory and robust statistics**. In particular, I found your paper/project on **Robust Statistics** (with Klivans and Meka) especially interesting because it bounded the sample complexity of learning under heavy-tailed noise, and that same robustness-bounded framing is what modern LLM safety work is now trying to make principled. I was particularly intrigued by *how you have extended the robust-statistics lineage into trustworthy AI*, and **I would love to explore similar research problems during my master's.**
@@ -266,7 +266,7 @@ professors:
     response_likelihood: "High"
     alignment_template: ml_systems
 
-    subject: "*Prospective Fall 2027 MS Applicant – ML Theory + Matrix Completion + Sparse PCA (UT Austin CS)*"
+    subject: "ML Theory + Matrix Completion + Sparse PCA — research inquiry"
 
     intro: |
       I recently came across your work on **ML theory and matrix completion**. In particular, I found your paper/project on **Matrix Completion** (with Recht) especially interesting because it showed that the nuclear-norm relaxation is tight for almost-all low-rank matrices, and that same convex-relaxation framing is what modern LLM compression is now trying to recover. I was particularly intrigued by *how you have extended the matrix completion lineage into network optimization*, and **I would love to explore similar research problems during my master's.**
@@ -288,7 +288,7 @@ professors:
     response_likelihood: "High"
     alignment_template: ml_systems
 
-    subject: "*Prospective Fall 2027 MS Applicant – Algorithms + Sparse Fourier Transform + Compressed Sensing (UT Austin CS)*"
+    subject: "Algorithms + Sparse Fourier Transform + Compressed Sensing — research inquiry"
 
     intro: |
       I recently came across your work on **algorithms and the sparse Fourier transform**. In particular, I found your paper/project on **Sparse Fourier Transform** (with Hassanieh, Indyk, Katabi) especially interesting because it showed that the FFT's O(N log N) bound is loose when the signal is sparse, and that same "exploit-sparsity-before-asymptotic" framing is what modern retrieval systems now use. I was particularly intrigued by *how you have extended the sparse-Fourier lineage into sublinear and streaming algorithms*, and **I would love to explore similar research problems during my master's.**
@@ -310,7 +310,7 @@ professors:
     response_likelihood: "High"
     alignment_template: systems_distributed
 
-    subject: "*Prospective Fall 2027 MS Applicant – Systems Verification + Blockchain + Certified Systems (UT Austin CS)*"
+    subject: "Systems Verification + Blockchain + Certified Systems — research inquiry"
 
     intro: |
       I recently came across your work on **systems verification and certified systems**. In particular, I found your paper/project on **Certified Systems** (with Haeberlen, Adriaens, Li, Mazieres, Hunt) especially interesting because it tied system claims to machine-checkable proofs, and that same "make the system check itself" framing is what modern verifiable-AI work is now trying to recover. I was particularly intrigued by *how you have extended the certified-systems lineage into blockchain*, and **I would love to explore similar research problems during my master's.**
@@ -332,7 +332,7 @@ professors:
     response_likelihood: "Medium"
     alignment_template: systems_distributed
 
-    subject: "*Prospective Fall 2027 MS Applicant – Operating Systems + Memory Systems + Denali (UT Austin CS)*"
+    subject: "Operating Systems + Memory Systems + Denali — research inquiry"
 
     intro: |
       I recently came across your work on **operating systems and memory systems**. In particular, I found your paper/project on **Denali** (with Whitaker, Shaw, Gribble) especially interesting because it isolated untrusted guest workloads into their own lightweight address spaces, and that same "isolate-untrusted-workload" framing is what modern LLM sandboxing is now using. I was particularly intrigued by *how you have extended the memory-systems lineage into hardware security*, and **I would love to explore similar research problems during my master's.**
@@ -354,7 +354,7 @@ professors:
     response_likelihood: "Medium"
     alignment_template: computer_vision
 
-    subject: "*Prospective Fall 2027 MS Applicant – CV + RL + Embodied AI (UT Austin CS)*"
+    subject: "CV + RL + Embodied AI — research inquiry"
 
     intro: |
       I recently came across your work on **CV and embodied AI**. In particular, I found your paper/project on **Multisensory Perception** (with Li, Adelson) especially interesting because it treated audio, vision, and touch as a unified perceptual signal at training time, and that same "unified-modality" framing is what modern vision-language models are now trying to make end-to-end. I was particularly intrigued by *how you have extended the multisensory-perception lineage into embodied AI and robotic learning*, and **I would love to explore similar research problems during my master's.**
@@ -376,7 +376,7 @@ professors:
     response_likelihood: "Medium"
     alignment_template: computer_vision
 
-    subject: "*Prospective Fall 2027 MS Applicant – CV + Robotics + BEHAVIOR / ex-Amazon Robotics (UT Austin CS)*"
+    subject: "CV + Robotics + BEHAVIOR / ex-Amazon Robotics — research inquiry"
 
     intro: |
       I recently came across your work on **robotics and embodied AI simulation**. In particular, I found your paper/project on **BEHAVIOR** (with Srivastava, et al.) especially interesting because it built a household-task benchmark that required every skill a real robot needs, and that same "task-as-commons" framing is what modern VLM-evaluation work is now rediscovering. I was particularly intrigued by *how you have extended the BEHAVIOR lineage into Habitat 2.0 and vision-language models*, and **I would love to explore similar research problems during my master's.**
@@ -398,7 +398,7 @@ professors:
     response_likelihood: "Medium"
     alignment_template: ml_systems
 
-    subject: "*Prospective Fall 2027 MS Applicant – ML + Trustworthy AI + Model Compression (UT Austin CS)*"
+    subject: "ML + Trustworthy AI + Model Compression — research inquiry"
 
     intro: |
       I recently came across your work on **ML and model compression**. In particular, I found your paper/project on **Model Compression** (with Molchanov, Tyree, Karras, Aila, Kautz) especially interesting because it learned which channels in a CNN to prune by their statistical contribution, and that same learned-pruning framing is what modern LLM quantization is now trying to scale. I was particularly intrigued by *how you have extended the compression lineage into trustworthy AI and foundation models*, and **I would love to explore similar research problems during my master's.**
@@ -420,7 +420,7 @@ professors:
     response_likelihood: "Medium"
     alignment_template: networking
 
-    subject: "*Prospective Fall 2027 MS Applicant – Network Verification + Programmable Networks (UT Austin CS)*"
+    subject: "Network Verification + Programmable Networks — research inquiry"
 
     intro: |
       I recently came across your work on **network verification and programmable networks**. In particular, I found your paper/project on **Atomic Predicates** (with Zave and Rexford) especially interesting because it reduced BGP-configuration verification to a tractable boolean satisfiability problem, and that same "reduce-network-checks-to-bool-SAT" framing is what modern P4 control-plane verification is now trying to scale. I was particularly intrigued by *how you have extended the verification lineage into ML for systems and P4*, and **I would love to explore similar research problems during my master's.**
@@ -442,7 +442,7 @@ professors:
     response_likelihood: "Medium"
     alignment_template: databases
 
-    subject: "*Prospective Fall 2027 MS Applicant – Databases + Data Science + MCDB / SimSQL (UT Austin CS)*"
+    subject: "Databases + Data Science + MCDB / SimSQL — research inquiry"
 
     intro: |
       I recently came across your work on **databases and sampling-based query processing**. In particular, I found your paper/project on **MCDB: The Monte Carlo Database System** especially interesting because it made sampling a first-class primitive inside a SQL engine, and that same "approximate-via-sampling" framing is what modern probabilistic databases and vector DBs are now rediscovering. I was particularly intrigued by *how you have extended the sampling lineage into ML + databases and Bayesian data science*, and **I would love to explore similar research problems during my master's.**
@@ -464,7 +464,7 @@ professors:
     response_likelihood: "Medium"
     alignment_template: systems_distributed
 
-    subject: "*Prospective Fall 2027 MS Applicant – Parallel Computing + Compilers + Galois (UT Austin CS)*"
+    subject: "Parallel Computing + Compilers + Galois — research inquiry"
 
     intro: |
       I recently came across your work on **parallel computing and compilers**. In particular, I found your paper/project on **Galois** especially interesting because it treated parallelism as an algorithmic property rather than an implementation detail, and that same "parallelism-as-algorithm" framing is what modern LLM-serving schedulers are now trying to recover. I was particularly intrigued by *how you have extended the Galois lineage into AMR and the "Tao of Parallelism"*, and **I would love to explore similar research problems during my master's.**
@@ -486,7 +486,7 @@ professors:
     response_likelihood: "Medium"
     alignment_template: ml_systems
 
-    subject: "*Prospective Fall 2027 MS Applicant – RL + Robotics + Preference-Based Learning (UT Austin CS)*"
+    subject: "RL + Robotics + Preference-Based Learning — research inquiry"
 
     intro: |
       I recently came across your work on **preference-based RL and robotics**. In particular, I found your paper/project on **Active Preference-Based Learning of Reward Functions** (with Bagnell, Srinivasan, et al.) especially interesting because it made human preferences the source of truth for reward learning, and that same "preference-as-source-of-truth" framing is what modern RLHF for LLMs is now using. I was particularly intrigued by *how you have extended the preference-based lineage into safe RL and multi-modal RL*, and **I would love to explore similar research problems during my master's.**
@@ -508,7 +508,7 @@ professors:
     response_likelihood: "Medium"
     alignment_template: ml_systems
 
-    subject: "*Prospective Fall 2027 MS Applicant – Statistics + Wasserstein + ML Theory (UT Austin CS)*"
+    subject: "Statistics + Wasserstein + ML Theory — research inquiry"
 
     intro: |
       I recently came across your work on **statistics and Wasserstein distance estimation**. In particular, I found your paper/project on **Minimax Estimation of the Wasserstein Distance** (with Gonzalez, Rinaldo, Tibshirani) especially interesting because it gave the tight finite-sample rate for the empirical Wasserstein estimator, and that same finite-sample-rate framing is what modern LLM-distribution-comparison work is now using. I was particularly intrigued by *how you have extended the Wasserstein lineage into MCMC theory and generative modeling theory*, and **I would love to explore similar research problems during my master's.**
@@ -530,7 +530,7 @@ professors:
     response_likelihood: "Medium"
     alignment_template: networking
 
-    subject: "*Prospective Fall 2027 MS Applicant – Mobile Networking + Wireless + Video Streaming (UT Austin CS)*"
+    subject: "Mobile Networking + Wireless + Video Streaming — research inquiry"
 
     intro: |
       I recently came across your work on **mobile networking and wireless networks**. In particular, I found your paper/project on **TCP/Vegas over Wireless** especially interesting because it identified the wireless-loss-vs-congestion-loss ambiguity and built the first clean separation, and that same "loss-source disambiguation" framing is what modern LLM streaming-inference work is now using. I was particularly intrigued by *how you have extended the wireless lineage into video streaming and 5G*, and **I would love to explore similar research problems during my master's.**
