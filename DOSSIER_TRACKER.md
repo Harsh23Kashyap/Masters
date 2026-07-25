@@ -1,9 +1,9 @@
 # Dossier Tracker — Universities to-do list
 
-**Last updated:** 2026-07-25 (post-JHU)
+**Last updated:** 2026-07-25 (post-USC)
 **Source:** Spreadsheet `00_Colleges/Masters.xlsx` (assembled by Harsh)
 **Total universities:** 49 (39 US + 10 international)
-**Done so far:** 25 of 49 (51%)
+**Done so far:** 26 of 49 (53%)
 **Format per university:** 20 faculty dossiers + 1 INDEX.md = 21 files; 22-section template; pushed to `github.com:Harsh23Kashyap/Masters` (private)
 
 ---
@@ -34,7 +34,7 @@
 | 20 | University of Chicago | ✅ Done 2026-07-25 | `00_Colleges/professor/UChicago/` | ✅ (commit `459abd3`) |
 | 21 | Purdue University | ✅ Done 2026-07-25 | `00_Colleges/professor/Purdue/` | ✅ (commit `6c9837c`) |
 | 22 | Johns Hopkins University | ✅ Done 2026-07-25 | `00_Colleges/professor/JHU/` | ✅ (commit `ed9710d`) |
-| 23 | University of Southern California | ⏳ Remaining | `00_Colleges/professor/USC/` | — |
+| 23 | University of Southern California | ✅ Done 2026-07-25 | `00_Colleges/professor/USC/` | ✅ (commit `a62d800`) |
 | 24 | University of Maryland College Park | ⏳ Remaining | `00_Colleges/professor/UMD/` | — |
 | 25 | Duke University | ⏳ Remaining | `00_Colleges/professor/Duke/` | — |
 | 26 | Boston University | ⏳ Remaining | `00_Colleges/professor/BU/` | — |
@@ -48,7 +48,7 @@
 | 34 | University of Massachusetts Amherst | ⏳ Remaining | `00_Colleges/professor/UMass/` | — |
 | 35 | University of Minnesota Twin Cities | ⏳ Remaining | `00_Colleges/professor/UMN/` | — |
 
-**US Total: 35 | Done: 20 | Remaining: 15**
+**US Total: 35 | Done: 21 | Remaining: 14**
 
 ---
 
@@ -75,9 +75,9 @@
 ## Grand Total
 
 - **Total:** 44 explicitly named (35 US + 9 international) — possibly 45 with the unstated 10th international
-- **Done:** 22 (20 US + 2 international)
-- **Remaining:** 22 (15 US + 7 international)
-- **Completion:** 50.0% complete
+- **Done:** 23 (21 US + 2 international)
+- **Remaining:** 21 (14 US + 7 international)
+- **Completion:** 52.3% complete
 
 (Wait — spreadsheet shows 10 international but only 9 named. Counting again: Oxford, Cambridge, Imperial, Toronto, UCL, Edinburgh, UBC, Waterloo, NUS = 9. Sheet said "Outside USA" with 10 entries, so one may be missing — likely EPFL or ETH Zurich, or another unstated entry. Will clarify with Harsh if needed.)
 
@@ -86,9 +86,9 @@
 ## Grand Total
 
 - **Total:** 44 explicitly named (35 US + 9 international) — possibly 45 with the unstated 10th international
-- **Done:** 22 (20 US + 2 international)
-- **Remaining:** 22 (15 US + 7 international)
-- **Completion:** 50.0% complete
+- **Done:** 23 (21 US + 2 international)
+- **Remaining:** 21 (14 US + 7 international)
+- **Completion:** 52.3% complete
 
 ---
 
@@ -111,7 +111,7 @@
 - **UC San Diego (done)** — already covered
 - **Northwestern** — assigned 30
 - **University of Chicago (done)** — already covered
-- **USC** — assigned 23
+- **USC** — Yolanda Gil (Knowledge capture + AI for science + ACM/AAAI Fellow + ISI), Fei Sha (Deep learning + transfer learning + Google Brain + Pereira lineage), Kevin Knight (MT + Statistical MT textbook + AAAI Fellow + Tom Mitchell lineage + ISI), Jonathan May (NLP + parsing + Kevin Knight lineage), Nanyun Peng (Creative generation + multilingual NLP + Google Brain + FAIR + Florian lineage), Bhaskar Krishnamachari (IoT + USC IoT Lab), Maja Matarić (Socially assistive robotics + ACM/AAAI/IEEE Fellow triple + USC RASC + Brooks lineage), Laurent Itti (Visual attention + saliency + Itti-Koch-Niebur + Koch lineage), Vatsal Sharan (Foundations of ML + Valiant lineage), Yan Liu (Time series + GNN + healthcare AI + IBM Research + Domingos lineage), Sven Koenig (Multi-agent planning + AAAI Fellow + Reid Simmons lineage), David Kempe (Social networks + Algorithmic Game Theory textbook + Kleinberg lineage), Gérard Medioni (CV + Computer Vision textbook + IEEE Fellow + Microsoft Research), Gaurav Sukhatme (Mobile robot navigation + IEEE/AAAI Fellow), Jernej Barbič (Computer graphics + Doug James lineage), C.-C. Jay Kuo (Multimedia + IEEE Fellow 2000 + MIT Media Lab), Ramesh Govindan (Mobile systems + ACM/IEEE Fellow + Randy Katz lineage), Bistra Dilkina (AI for social good + USC CAIS + Gomes lineage), Stefanos Nikolaidis (HRI + shared autonomy + Matarić/Dragan lineage), Joseph Lim (Robot learning + VLM + Silvio Savarese lineage) — **DONE 2026-07-25**
 - **UMD** — Hal Daumé III (NLP, ex-Microsoft, ex-Amazon)
 
 ### Tier 3 (international + missing)
