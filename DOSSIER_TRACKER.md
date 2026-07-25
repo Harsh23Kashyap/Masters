@@ -1,9 +1,9 @@
 # Dossier Tracker — Universities to-do list
 
-**Last updated:** 2026-07-24 (post-Caltech)
+**Last updated:** 2026-07-25 (post-Purdue)
 **Source:** Spreadsheet `00_Colleges/Masters.xlsx` (assembled by Harsh)
 **Total universities:** 49 (39 US + 10 international)
-**Done so far:** 22 of 49 (45%)
+**Done so far:** 23 of 49 (47%)
 **Format per university:** 20 faculty dossiers + 1 INDEX.md = 21 files; 22-section template; pushed to `github.com:Harsh23Kashyap/Masters` (private)
 
 ---
@@ -32,7 +32,7 @@
 | 18 | University of California, San Diego | ✅ Done 2026-07-23 | `00_Colleges/professor/UCSD/` | ✅ |
 | 19 | University of Michigan Ann Arbor | ⏳ Remaining | `00_Colleges/professor/UMich/` | — |
 | 20 | University of Chicago | ⏳ Remaining | `00_Colleges/professor/UChicago/` | — |
-| 21 | Purdue University | ⏳ Remaining | `00_Colleges/professor/Purdue/` | — |
+| 21 | Purdue University | ✅ Done 2026-07-25 | `00_Colleges/professor/Purdue/` | ✅ (commit `6c9837c`) |
 | 22 | Johns Hopkins University | ⏳ Remaining | `00_Colleges/professor/JHU/` | — |
 | 23 | University of Southern California | ⏳ Remaining | `00_Colleges/professor/USC/` | — |
 | 24 | University of Maryland College Park | ⏳ Remaining | `00_Colleges/professor/UMD/` | — |
@@ -48,7 +48,7 @@
 | 34 | University of Massachusetts Amherst | ⏳ Remaining | `00_Colleges/professor/UMass/` | — |
 | 35 | University of Minnesota Twin Cities | ⏳ Remaining | `00_Colleges/professor/UMN/` | — |
 
-**US Total: 35 | Done: 17 | Remaining: 18**
+**US Total: 35 | Done: 18 | Remaining: 17**
 
 ---
 
@@ -75,9 +75,9 @@
 ## Grand Total
 
 - **Total:** 44 explicitly named (35 US + 9 international) — possibly 45 with the unstated 10th international
-- **Done:** 19 (17 US + 2 international)
-- **Remaining:** 25 (18 US + 7 international)
-- **Completion:** 43.2% complete
+- **Done:** 20 (18 US + 2 international)
+- **Remaining:** 24 (17 US + 7 international)
+- **Completion:** 45.5% complete
 
 (Wait — spreadsheet shows 10 international but only 9 named. Counting again: Oxford, Cambridge, Imperial, Toronto, UCL, Edinburgh, UBC, Waterloo, NUS = 9. Sheet said "Outside USA" with 10 entries, so one may be missing — likely EPFL or ETH Zurich, or another unstated entry. Will clarify with Harsh if needed.)
 
@@ -100,6 +100,7 @@
 - **University of Washington** — Yejin Choi (NLP, Turing Award caliber), Luke Zettlemoyer (NLP, T5/UL2), Ali Farhadi (CV, ex-Meta, Allen AI)
 - **University of Texas at Austin** — Adam Klivans (theory), Kristen Grauman (CV), Philipp Krähenbühl (CV), Qiang Liu (ML inference), Greg Durrett (NLP), Aditya Akella (systems), Keshav Pingali (compilers), Scott Niekum (RL), Nhat Ho (Sloan 2024), Lili Qiu (mobile/wireless) — **DONE 2026-07-24**
 - **Caltech** — Yisong Yue (ML + DAgger/SEARN), Pietro Perona (CV + Caltech 101), Katie Bouman (EHT First Image of a Black Hole), Adam Wierman (online algorithms + Director of Caltech IST), Steven Low (FAST TCP), Venkat Chandrasekaran (Convex Geometry + Sloan 2014), Thomas Vidick (MIP*=RE), Rafail Ostrovsky (Micali Turing Award lineage), Aaron Ames (Cassie bipedal robot), Erik Winfree (DNA computing + MacArthur 2009), Alireza Marandi (Optical Ising Machine + Sloan 2020) — **DONE 2026-07-24**
+- **Purdue** — Luo Si (ML/IR/NLP), Saurabh Bagchi (DCSL + dependable computing), Eugene Spafford (Cybersecurity + CERIAS + ACM/IEEE Fellow), Douglas Comer (Internetworking with TCP/IP + Xinu + Cerf lineage), Chris Clifton (k-Anonymity), Sunil Prabhakar (Purdue Cone), Aniket Kate (Dissent + Waidner lineage), Ninghui Li (RBAC + Mitchell lineage), Tiark Rompf (Scala/LMS + Odersky lineage), Bruno Ribeiro (GNN + Gil/Faloutsos lineages), Patrick Eugster (Pub/Sub), David Gleich (Personalized PageRank + Getoor lineage), Jennifer Neville (Statistical Relational Learning textbook), Hemanta Maji (Cryptography + Zuckerman/Sahai lineages), Lin Tan (ML for Code + Zhou lineage), Sanjay Rao (Network Measurement + Anderson lineage), Antonio Bianchi (Mobile Security + Vigna/McDaniel lineages), Samuel Midkiff (Java Compiler), Muhammad Shahbaz (P4 + Rexford lineage) — **DONE 2026-07-25**
 
 ### Tier 2 (strong for Harsh's profile)
 - **University of Michigan Ann Arbor** — Dragomir Radev (verify if moved), H. V. Jagadish (databases), Matthew Berland (verify)
