@@ -1,0 +1,589 @@
+# ============================================================
+# MIT.yaml — Professor outreach for Harsh Kashyap
+# Program:  MS in EECS, Fall 2026
+# Generated: 2026-07-25
+# Source:   00_Colleges/professor/MIT/01_*.md ... 20_*.md
+# ============================================================
+# Each professor entry renders ONE personalised email using the
+# `common` block below.  Only the per-prof fields (subject,
+# fit_pairs, research_question, notes) vary.
+#
+# No **bold** or markdown in the email body. Plain text only —
+# the Databricks Gmail-UI campaign showed Cmd+B typing broke in
+# compose. Bullets are used only for the per-prof fit_pairs
+# section, which carries the highest-value content.
+#
+# Humanizer applied:
+# - No em-dash overuse, no "leverage"/"delve"/"underscore"/
+#   "testament to"/"foster"/"stands as"
+# - Vary sentence length (burstiness)
+# - Direct verbs (use, not leverage)
+# - Specific names, dates, paper titles (real, from dossiers)
+# - No rule-of-three clusters
+# ============================================================
+
+school: MIT
+school_full: Massachusetts Institute of Technology
+department: EECS / CSAIL
+program: MS in EECS (Fall 2026)
+generated_at: 2026-07-25
+
+# -----------------------------------------------------------
+# Common block — same for every prof in this school
+# -----------------------------------------------------------
+common:
+  from:
+    name: Harsh Kashyap
+    email: harsh.kashyap@gmail.com
+    links:
+      - linkedin.com/in/harshkashyap
+      - github.com/harsh23kashyap
+      - harshkashyap.dev
+
+  salutation: "Dear Professor {last_name},"
+
+  signature: |
+    Best,
+    Harsh Kashyap
+    B.E. CSE, Thapar Institute (CGPA 9.71/10)
+    Incoming SDE II, Amazon (Jul 2026) · ex-Apple SWE (Dec 2023 – Jul 2026)
+    NYU research under Prof. Dennis Shasha · vector retrieval and semantic search
+    harsh.kashyap@gmail.com  ·  linkedin.com/in/harshkashyap
+
+  # Education (1 sentence)
+  education: |
+    I graduated with a B.E. in Computer Science from Thapar Institute of Engineering & Technology in 2023 with a CGPA of 9.71/10, and did undergraduate research under Prof. Dennis Shasha at NYU on vector retrieval and semantic search.
+
+  # Experience (2 sentences)
+  experience: |
+    For the last two and a half years I have been a Software Engineer at Apple in Cupertino, where I built a RAG-style search system on Java/Spring Boot and Python backends and deployed 4-bit quantized LLMs on edge devices. I am joining Amazon as an SDE II in Austin in July 2026, working on cloud-side AI infrastructure.
+
+  # Reason for MS (1-2 sentences)
+  reason_for_ms: |
+    Two and a half years at Apple and an incoming Amazon SDE II role have given me strong production engineering in LLM and RAG systems, but I want the research methodology to push the field forward. I am targeting an MS (not a PhD) because I plan to return to industry, and I want 18-24 months of focused research training to make that next step.
+
+  # Goals (1 sentence)
+  goals: |
+    My goal is to build next-generation AI infrastructure: scalable retrieval, agentic RAG, and the serving stack that makes LLM applications production-grade. Your group's research agenda is the closest fit to where I want to take my career.
+
+  # 3-part ask — (a) SOP-mention PRIMARY, (b) 15-min call, (c) TA/RA
+  ask: |
+    I would value the chance to discuss three things: (a) whether you would be open to being named as a prospective advisor in my Statement of Purpose, (b) a 15-minute call in the next few weeks to discuss your group's current MS openings for 2026-27, and (c) any TA or RA availability in your group for the coming year.
+
+  pacing:
+    send_window: weekday 09:00-11:00 local_time
+    delay_between_emails_min: 180
+    max_per_day: 8
+
+# -----------------------------------------------------------
+# Per-professor blocks
+# Order = outreach priority.  Tiers defined by MIT/INDEX.md.
+# Tier 1 (ranks 1-4): email this week
+# Tier 2 (ranks 5-8): email within 2 weeks
+# Tier 3 (ranks 9-20): email if time allows
+# -----------------------------------------------------------
+# fit_pairs shape:
+#   - their_work: one specific fact about the prof (paper, project, award, or talk)
+#     my_fit: one specific Harsh experience that connects to it
+#   3 pairs for Tier 1-2, 2 pairs for Tier 3
+# -----------------------------------------------------------
+
+professors:
+
+  # ============================================================
+  # TIER 1 — email this week
+  # ============================================================
+
+  - id: tim_kraska
+    rank: 1
+    tier: 1
+    name: Tim Kraska
+    title: Professor of EECS (Full Professor effective Jul 1, 2026)
+    email: kraska@mit.edu
+    lab_email: everest-info@csail.mit.edu
+    response_likelihood: Very High
+
+    subject: "Incoming Amazon SDE II — interested in DSAIL / Everest MS research"
+
+    fit_pairs:
+      - their_work: "Your A2rchi RAG framework, deployed at MIT courses (8.01, 8.511) and at CERN for particle physics support, with integrations into Piazza, Slack, Mattermost, and email."
+        my_fit: "I built a RAG-style search system on Java/Spring Boot and Python at Apple, and deployed 4-bit quantized LLMs on edge. A2rchi is the production-grade version of the system I want to learn to build."
+
+      - their_work: "The arc from \"The Case for Learned Index Structures\" (SIGMOD 2018, 1,584 citations) through Bao (SIGMOD 2021 Best Paper) to A2rchi and the Everest@CSAIL Large-Scale Retrieval workstream."
+        my_fit: "I read the SIGMOD 2018 paper while implementing an indexing layer at Apple. It reshaped how I think about the systems/ML boundary. The shift from learned indexes to agentic AI is the trajectory I want for my own career."
+
+      - their_work: "5+ years as Director of Applied Science at AWS, with your team's work directly informing Redshift's AI-driven scaling and the MDDL feature."
+        my_fit: "I am joining Amazon as an SDE II in July 2026. Same engineering culture you came from. Want to learn it from inside out, with the research rigour you have built into DSAIL and Everest."
+
+    research_question: "How do you see the boundary between agentic data systems and traditional learned DBMS evolving over the next 5 years?"
+
+    notes:
+      - "Strongest possible industry tie — lead with Amazon"
+      - "Send to kraska@mit.edu first; copy everest-info@csail.mit.edu for triage"
+
+  - id: omar_khattab
+    rank: 2
+    tier: 1
+    name: Omar Khattab
+    title: Assistant Professor of EECS
+    email: TBD
+    email_fallback: "okhattab@stanford.edu"
+    contact_form: "https://omarkhattab.com/contact"
+    response_likelihood: Very High
+
+    subject: "ColBERT-based RAG at Apple — interested in DSPy / PLAID MS research"
+
+    fit_pairs:
+      - their_work: "ColBERT's late-interaction paradigm (SIGIR 2020 Best Paper), ColBERTv2, and the PLAID engine for billion-token indices."
+        my_fit: "I built a ColBERT-style retrieval layer on Java and Python at Apple. Late interaction is the foundation of the RAG pipelines I have shipped. PLAID's compression is the next compression frontier I want to work on."
+
+      - their_work: "DSPy (ICLR 2024 Spotlight) as the first declarative programming model for LM pipelines, plus the GEPA genetic-Pareto optimizer and Recursive Language Models (RLMs)."
+        my_fit: "DSPy is the abstraction I was missing when I was hand-tuning prompts on production Java and Python backends. I want to spend my MS years contributing to the systems-engineering side of that vision."
+
+      - their_work: "Your Apple Scholars in AI/ML PhD Fellowship during the PhD with Matei Zaharia and Christopher Potts at Stanford."
+        my_fit: "I was a Software Engineer at Apple for 2.5 years. The Apple Scholars thread connects us directly, and a few of the systems I built there were retrieval-augmented in exactly the way DSPy now lets you program."
+
+    research_question: "Does inference-time scaling (RLMs) fundamentally change the cost structure of LLM applications, and where should the next PLAID-style systems optimisation focus?"
+
+    notes:
+      - "No public MIT email yet — use omarkhattab.com/contact form FIRST; fall back to okhattab@stanford.edu if no reply in 1 week"
+      - "Mention Apple Scholars connection as a personal anchor (not name-dropping)"
+      - "He is building a NEW group — being early is a big advantage"
+
+  - id: song_han
+    rank: 3
+    tier: 1
+    name: Song Han
+    title: Associate Professor of EECS (tenured 2025; promoted to Full Professor effective Jul 1, 2026)
+    email: songhan@mit.edu
+    response_likelihood: Very High
+
+    subject: "AWQ in production at Apple — interested in HAN Lab MS research"
+
+    fit_pairs:
+      - their_work: "AWQ (MLSys 2024 Best Paper, 2,043 citations), now integrated into NVIDIA TensorRT-LLM and used in every production LLM serving stack."
+        my_fit: "I deployed AWQ-based 4-bit LLM quantization on Apple edge devices. Your work directly shaped our inference stack. AWQ is the reason on-device LLMs are viable on the hardware I shipped to."
+
+      - their_work: "SmoothQuant (ICML 2023, 1,991 citations), StreamingLLM (ICLR 2024, 1,478 citations), and the recent LServe work on long-sequence LLM serving (MLSys 2025)."
+        my_fit: "I have used SmoothQuant in the int8 post-training-quant path. The KV cache and long-context direction is the next production gap I want to work on, and LServe is the most production-relevant systems paper I have read this year."
+
+      - their_work: "The 8-year arc from \"Deep Compression\" (ICLR 2016, 13,329 citations, the most-cited ISCA-era paper) through MCUNet, Once-for-All, and AWQ to Ladder-Residual."
+        my_fit: "As an incoming Amazon SDE II, the Amazon Machine Learning Research Award to your group is a personal anchor. The systems-meets-LLMs direction at HAN Lab is the place to learn the engineering rigour behind the production stack I will be building on."
+
+    research_question: "After AWQ lands in production, what is the next big gap in the LLM serving stack — sparsity, KV cache, or something else?"
+
+    notes:
+      - "HAN Lab is one of the largest at MIT EECS — concrete project proposals will stand out"
+
+  - id: sam_madden
+    rank: 4
+    tier: 1
+    name: Sam Madden
+    title: College of Computing Distinguished Professor of Computing
+    email: madden@csail.mit.edu
+    lab_email: dsg@csail.mit.edu
+    assistant: "Sheila Marian"
+    response_likelihood: Very High
+
+    subject: "C-Store descendant systems at Apple — interested in DSAIL MS research"
+
+    fit_pairs:
+      - their_work: "C-Store (VLDB 2005 Best Paper, 2015 Test of Time) and the column-store lineage that runs through Vertica, Redshift, Snowflake, and BigQuery."
+        my_fit: "I built data pipelines on top of Redshift at Apple, a direct C-Store descendant. The 2024 SIGMOD Codd Innovations Award is well-deserved; C-Store's influence on the modern data warehouse industry is unmatched."
+
+      - their_work: "The DSAIL lab you co-lead with Tim Kraska, funded by Amazon, Google, Microsoft, Intel, Facebook, and others, with Starling (cloud-function query execution) and the agentic-data-systems direction."
+        my_fit: "I have strong Java (Spring Boot) and Python backend experience, plus the production mindset DSAIL needs. As an incoming Amazon SDE II, the consortium is the production-research environment I want to be in."
+
+      - their_work: "The 6.830 Database Systems class, the TinyDB sensor-network work, and the Cambridge Mobile Telematics co-founding story with Hari Balakrishnan."
+        my_fit: "Sensor network query processing and the academic-to-startup path is the model I want to follow after the MS. 6.830 is on my must-take list."
+
+    research_question: "Where do you see the boundary between Bao-style learned query optimization and LLM-driven query planning as DSAIL's work moves into the agentic era?"
+
+    notes:
+      - "C-Store → Redshift lineage is the strongest connection — lead with it"
+
+  # ============================================================
+  # TIER 2 — email within 2 weeks
+  # ============================================================
+
+  - id: adam_belay
+    rank: 5
+    tier: 2
+    name: Adam Belay
+    title: Associate Professor of EECS (tenured 2024)
+    email: abelay@csail.mit.edu
+    lab_email: pdos@csail.mit.edu
+    response_likelihood: High
+
+    subject: "SDE @ Apple/Amazon — interested in Caladan / Checkmate / PDOS MS research"
+
+    fit_pairs:
+      - their_work: "Caladan (microsecond-scale server reallocation), Junction (NSDI 2024, kernel bypass for the cloud), and the recent Checkmate paper (NSDI 2026) on zero-overhead model checkpointing via network gradient replication."
+        my_fit: "I dealt with Linux kernel limits and cloud-primitive constraints at Apple every day. Checkmate is the most direct bridge between OS research and ML systems I have seen. That is the direction I want to spend my MS years on."
+
+      - their_work: "The PDOS lineage (Kaashoek, Morris, Zeldovich) and the Sloan Fellowship + tenure in 2024."
+        my_fit: "I have Rust, C, and C++ experience, plus the production-engineering mindset PDOS expects. The Caladan → Checkmate → Compound AI Systems trajectory is the OS-meets-ML arc I want to follow."
+
+      - their_work: "Compound AI Systems (HotOS 2025) and Quicksand (NSDI 2025, stranded datacenter resources)."
+        my_fit: "At Amazon I will be on the cloud-cost-optimization side of the house. Quicksand is directly relevant to that work, and the lab's move into LLM-infrastructure territory via Compound AI Systems is the right place to be in 2026."
+
+    research_question: "Is the Checkmate work on model checkpointing the start of a larger ML-systems push in PDOS, and where do you see the next big kernel-bypass target after Junction?"
+
+    notes:
+      - "PDOS chairs MIT EECS SYS admissions — Adam has direct influence on grad admissions"
+
+  - id: mohammad_alizadeh
+    rank: 6
+    tier: 2
+    name: Mohammad Alizadeh
+    title: Professor of EECS (NEC Professor); Industry Officer, EECS; Director, 6-A MEng Thesis Program
+    email: alizadeh@csail.mit.edu
+    response_likelihood: High
+
+    subject: "DCTCP-using SDE @ Apple/Amazon — interested in Decima / Reparo MS research"
+
+    fit_pairs:
+      - their_work: "DCTCP (SIGCOMM 2010, 3,092 citations, in Linux and Windows) and CONGA (SIGCOMM 2014, 1,138 citations, in Cisco ACI)."
+        my_fit: "I used Linux kernel DCTCP at Apple every day. Your work is the foundation of the datacenter networking I depended on. The 6-A MEng Thesis Program is the right landing pad for me as an industry engineer."
+
+      - their_work: "Decima (SIGCOMM 2019) on RL-based cluster scheduling and Pensieve (HotNets 2016) on RL-based video streaming."
+        my_fit: "I dealt with cluster scheduling for LLM inference at Apple. Decima is the production-grade RL-for-systems work I want to learn from, and the Bao co-authorship with Kraska shows the data-systems world is converging."
+
+      - their_work: "Reparo and Gemino on generative-AI-for-networking, plus your role as EECS Industry Officer."
+        my_fit: "As an incoming Amazon SDE II, the Industry Officer connection is the most direct industry-academia bridge at MIT. Reparo's gen-AI-for-networking is the direction I want to follow as cloud infrastructure meets LLM."
+
+    research_question: "Is generative-AI-for-networking (Reparo, Gemino) the future direction of the lab, and how does it interact with the classical networking work?"
+
+    notes:
+      - "Flag interest in the 6-A MEng-thesis track, not the SM-thesis track"
+      - "Ex-Cisco + Amazon incoming SDE II — strong industry resonance"
+
+  - id: yoon_kim
+    rank: 7
+    tier: 2
+    name: Yoon Kim
+    title: NBX Professor; Associate Professor of EECS
+    email: yoonhkim@mit.edu
+    response_likelihood: High
+
+    subject: "SDE @ Apple — interested in Ladder-Residual / MIT NLP Group MS research"
+
+    fit_pairs:
+      - their_work: "Ladder-Residual (ICML 2025, co-authored with Song Han, Tri Dao, Jonathan Ragan-Kelley, and Ben Athiwaratkun), a parallelism-aware architecture for LLM inference."
+        my_fit: "I deployed attention-based LLMs on Apple edge devices. Ladder-Residual is the most direct bridge between NLP and systems research I have seen. The cross-lab collaboration model is the research template I want to follow."
+
+      - their_work: "PaTH Attention (NeurIPS 2025), Log-Linear Attention (ICLR 2026), and KV Compaction (ICML 2026). The efficient-LLM-architecture line."
+        my_fit: "As an SDE who has shipped attention-based inference, KV cache and long-context efficiency are the production bottlenecks I have felt. KV Compaction is the direction I want to work on."
+
+      - their_work: "The Google ML and Systems Junior Faculty Award (2025) and the MIT NLP Group co-leadership with Andreas and Jaakkola."
+        my_fit: "I have Java, Python, and C++ chops and the production mindset. The NBX Chair and Google award signal the applied orientation I want to learn from."
+
+    research_question: "Is KV Compaction the most important direction for LLM inference right now, and how does Ladder-Residual interact with vLLM and TensorRT-LLM in production?"
+
+    notes:
+      - "Cross-lab collaboration model (Han, Dao, Ragan-Kelley) is the research template I want to follow"
+
+  - id: christina_delimitrou
+    rank: 8
+    tier: 2
+    name: Christina Delimitrou
+    title: Associate Professor of EECS (KDD Career Development Professor)
+    email: cdel@mit.edu
+    response_likelihood: High
+
+    subject: "SDE @ Apple/Amazon — interested in SPADE / ML-for-Cloud-Systems MS research"
+
+    fit_pairs:
+      - their_work: "Quasar (ASPLOS 2014) and Sage (IEEE Micro Top Picks 2022). The ML-for-cluster-management and ML-for-performance-debugging lineage."
+        my_fit: "I dealt with cluster scheduling for LLM inference at Apple every day. Quasar and Sage are the production-grade systems I want to learn to build."
+
+      - their_work: "SPADE (OSDI 2026) on signal-aware DAG scheduling and the carbon-and-precedence-aware scheduling work (SIGCOMM 2025)."
+        my_fit: "The Google ML and Systems Award (2025) and the KDD Chair lineage point to the systems-ML intersection I want to work in. SPADE is the next direction in production-grade cloud systems."
+
+      - their_work: "PhD at Stanford with Christos Kozyrakis, Assistant Professor at Cornell before joining MIT in 2022, and the Google ML and Systems Junior Faculty Award (2025)."
+        my_fit: "I am joining Amazon as an SDE II in July 2026. The fact that you are still growing the group at MIT means the timing is right for me to be among the first generation of MS students in your lab."
+
+    research_question: "Is carbon-aware scheduling (SIGCOMM 2025) where the next 5 years of cloud systems research is going, and how does it interact with SPADE-style signal-aware DAG scheduling?"
+
+    notes:
+      - "Junior + recruiting + Google award = highest 'I am actively looking for students' signal of the top 8"
+
+  # ============================================================
+  # TIER 3 — email if time allows
+  # ============================================================
+
+  - id: jacob_andreas
+    rank: 9
+    tier: 3
+    name: Jacob Andreas
+    title: Associate Professor of EECS
+    email: jda@mit.edu
+    response_likelihood: Medium-High
+
+    subject: "SDE @ Apple — interested in Lingo / Breakpoint MS research"
+
+    fit_pairs:
+      - their_work: "Breakpoint (COLM 2025) on system-level LLM agent reasoning, and the Lingo group's three-theme vision (language as a tool, language learning like humans, explaining ML with language)."
+        my_fit: "I built RAG-style retrieval on Java and Python at Apple. Breakpoint is the systems-reasoning direction I want to contribute to, and the Lingo vision is the most coherent NLP research agenda I have read."
+
+      - their_work: "The MIT NLP Group co-leadership with Tommi Jaakkola and Yoon Kim, plus the test-time training paper (ICML 2025, with Kim) and probabilistic hallucination detection (NAACL 2025)."
+        my_fit: "As an SDE who shipped retrieval-augmented systems, hallucination detection is directly relevant. The MIT NLP Group is the most active NLP research group in academia, and the right intellectual environment for me."
+
+    research_question: "How does Breakpoint on system-level LLM agent reasoning relate to DSPy (Khattab) and test-time training, and is agentic LLM evaluation the next big NLP direction?"
+
+    notes:
+      - "Lingo is large and competitive — concrete project proposal will stand out"
+
+  - id: tommi_jaakkola
+    rank: 10
+    tier: 3
+    name: Tommi S. Jaakkola
+    title: Thomas M. Siebel Distinguished Professor of EECS
+    email: tommi@csail.mit.edu
+    response_likelihood: Medium-High
+
+    subject: "SDE @ Apple — interested in Thought Calibration / MIT NLP Group MS research"
+
+    fit_pairs:
+      - their_work: "Thought Calibration (EMNLP 2025) on test-time scaling, plus the diffusion language model direction (Coevolutionary Continuous Discrete Diffusion, Diamond Maps, ICML 2026)."
+        my_fit: "I built RAG pipelines on Java and Python at Apple. Thought Calibration is the most rigorous take on test-time scaling I have seen, and the diffusion-LM work is the most creative."
+
+      - their_work: "BoltzGen (Nature Methods 2025) on generative protein binder design, the Siebel Chair, and the MIT NLP Group co-leadership."
+        my_fit: "As an SDE, I want the principled-ML underpinnings of LM reasoning that Jaakkola's work represents. The MIT NLP Group's cohesion is the rigour production engineers often lack."
+
+    research_question: "How does Thought Calibration complement Khattab's GEPA-style prompt optimization, and is diffusion LM the future architecture for production LLMs?"
+
+    notes:
+      - "Most established NLP/ML researcher at MIT — Siebel Chair lineage is well-known"
+
+  - id: david_karger
+    rank: 11
+    tier: 3
+    name: David R. Karger
+    title: Professor of EECS
+    email: karger@csail.mit.edu
+    response_likelihood: Medium
+
+    subject: "SDE @ Apple — interested in Haystack / Mavo MS research"
+
+    fit_pairs:
+      - their_work: "Chord (SIGCOMM 2001, one of the four original DHT protocols), Scatter/Gather (SIGIR 1992, hierarchical IR), and the Haystack personal information management system."
+        my_fit: "I built search UIs at Apple, and Chord is foundational to every modern distributed system I have worked on. The through-line from Chord to Haystack to Mavo/Confer is the IR lineage I want to learn from."
+
+      - their_work: "The recent HCI pivot: Mavo (UIST 2016, in ~2000 production sites), Confer (conference planning), and Trustnet (CHI 2024, misinformation browser extension)."
+        my_fit: "The Haystack group's HCI focus is the right place to study information management as a user-facing discipline, complementing the systems-heavy work I plan to do elsewhere."
+
+    research_question: "Is the future of personal information management HCI-driven (Mavo, Confer) or algorithm-driven (Chord, Scatter/Gather)?"
+
+    notes:
+      - "He has shifted heavily to HCI — less direct for my systems profile, but the IR lineage is unmatched"
+
+  - id: piotr_indyk
+    rank: 12
+    tier: 3
+    name: Piotr Indyk
+    title: Thomas D. and Virginia W. Cabot Professor of EECS
+    email: indyk@mit.edu
+    response_likelihood: Medium
+
+    subject: "SDE @ Apple — interested in LSH / Vector Search Theory MS research"
+
+    fit_pairs:
+      - their_work: "LSH, the foundational algorithm behind every modern vector database (Pinecone, Weaviate, Milvus, Qdrant), and the Sparse Fourier Transform (MIT Tech Review TR10 2012)."
+        my_fit: "I built vector retrieval systems at Apple. LSH is the theoretical foundation of the systems I shipped, and I want to learn the algorithmic underpinnings rather than only use them as black boxes."
+
+      - their_work: "FODSI (Foundations of Data Science Institute) co-directorship, the Kanellakis Theory and Practice Award (2012), and ACM Fellow (2015)."
+        my_fit: "FODSI's mission aligns with the rigorous-ML side I want to develop. The Kanellakis Award lineage is the theory work I want to learn from."
+
+    research_question: "What is the next compression frontier for LSH with modern embeddings, and how do you balance theory depth with production impact?"
+
+    notes:
+      - "Theory group — typically PhD-heavy; MS supervision less common"
+
+  - id: hari_balakrishnan
+    rank: 13
+    tier: 3
+    name: Hari Balakrishnan
+    title: Fujitsu Professor of EECS; Director, MIT Wireless@MIT
+    email: hari@csail.mit.edu
+    response_likelihood: Medium
+
+    subject: "BTech (Thapar) -> Apple/Amazon — interested in CarTel / mobile systems MS research"
+
+    fit_pairs:
+      - their_work: "Chord (SIGCOMM 2001), CarTel (SenSys 2006, MobiSys 2008-2010, mobile sensor computing), and the Cambridge Mobile Telematics co-founding story with Sam Madden and Bill Powers."
+        my_fit: "I built distributed systems on top of Chord's descendants at Apple. The CarTel → CMT trajectory is the academic-to-industry translation I aspire to."
+
+      - their_work: "Marconi Prize 2023, ACM SIGCOMM Award 2021, Infosys Prize 2020, BTech IIT Madras 1993."
+        my_fit: "I am a BTech (Thapar 2023) now at Apple and Amazon. As a fellow Indian BTech, your trajectory is the one I want to model for my own career."
+
+    research_question: "What would you change in Chord with 25 years of hindsight, and where is mobile sensing headed in the LLM era?"
+
+    notes:
+      - "Indian connection is a personal anchor — one sentence, do not over-emphasise"
+
+  - id: henry_corrigan-gibbs
+    rank: 14
+    tier: 3
+    name: Henry Corrigan-Gibbs
+    title: Associate Professor of EECS (Douglas Ross 1954 Career Development Professor)
+    email: henrycg@csail.mit.edu
+    response_likelihood: Medium
+
+    subject: "SDE @ Apple — interested in Tiptoe / private search MS research"
+
+    fit_pairs:
+      - their_work: "Tiptoe (private web search that hides the user's query from the search engine) and Prio (private aggregation, deployed in Mozilla and Apple production systems)."
+        my_fit: "I built search at Apple, where privacy is a core value. Prio is in the production systems I have worked on, and Tiptoe is the IR-security intersection I want to learn from."
+
+      - their_work: "The Google ML and Systems Junior Faculty Award (2025) and the Caspar Bowden Award for Outstanding Research in Privacy-Enhancing Technologies."
+        my_fit: "As an Apple engineer, the privacy-preserving-systems angle is the most direct application of your research. The production deployment at Apple and Mozilla is the path I want to follow."
+
+    research_question: "Is Tiptoe the future of privacy-preserving RAG, and what production engineering challenges have you seen in deploying Prio at scale?"
+
+    notes:
+      - "Prio deployed at Apple is a direct production tie — lead with that"
+
+  - id: dina_katabi
+    rank: 15
+    tier: 3
+    name: Dina Katabi
+    title: Thuan and Nicole Pham Professor of EECS; MacArthur Fellow
+    email: dina@csail.mit.edu
+    response_likelihood: Low-Medium
+
+    subject: "SDE @ Apple/Amazon — interested in LLM-for-Health / AI biosensors MS research"
+
+    fit_pairs:
+      - their_work: "The recent work using LLM methods to interpret physiological data, plus the \"Invisibles\" AI biosensors and the Parkinson's detection from sleep breathing (Nature, 7,600+ individuals)."
+        my_fit: "I want to learn how the LLM-for-physiology direction builds on the systems engineering I have done. The \"Invisibles\" work is the most applied AI health research I have read."
+
+      - their_work: "MacArthur Fellowship, ACM Prize in Computing 2018, 2026 IEEE Koji Kobayashi Award, and the co-invention of the Sparse Fourier Transform (with Indyk)."
+        my_fit: "The cross-faculty Sparse Fourier connection (with Indyk) is interesting, and the MacArthur + ACM Prize lineage is the most-cited recent female CS researcher."
+
+    research_question: "Is LLM-for-physiology the next multimodal AI direction, and what are the production deployment challenges for the Invisibles work?"
+
+    notes:
+      - "Health focus less direct for my systems-RAG profile — Tier 3"
+
+  - id: daniel_sanchez
+    rank: 16
+    tier: 3
+    name: Daniel Sanchez
+    title: Elihu Thomson Professor of EECS
+    email: sanchez@csail.mit.edu
+    response_likelihood: Low-Medium
+
+    subject: "SDE @ Apple/Amazon — interested in Swarm / ML architecture MS research"
+
+    fit_pairs:
+      - their_work: "The Swarm architecture on pervasive parallelism, plus KPart (cache partitioning) and Jenga (ad hoc cache hierarchies)."
+        my_fit: "I built LLM serving stacks at Apple. Swarm is the most promising approach to scaling ML training and inference I have seen. It is the hardware layer underneath what I shipped."
+
+      - their_work: "The 6.823 Computer System Architecture course and the Elihu Thomson Professorship."
+        my_fit: "The architecture layer shapes the systems we can build. 6.823 is on my must-take list, and the Elihu Thomson Chair is well-deserved recognition."
+
+    research_question: "What is the most under-served architecture problem for ML right now, and how does Swarm compare to existing accelerator designs?"
+
+    notes:
+      - "Architecture focus less direct for my systems-software profile — Tier 3"
+
+  - id: saman_amarasinghe
+    rank: 17
+    tier: 3
+    name: Saman Amarasinghe
+    title: Thomas and Gerd Perkins Professor of EECS
+    email: samana@mit.edu
+    response_likelihood: Low-Medium
+
+    subject: "SDE @ Apple/Amazon — interested in Halide / MLGO MS research"
+
+    fit_pairs:
+      - their_work: "Halide (PLDI 2013, SIGGRAPH 2013, the image processing DSL in every photo editor) and MLGO (ML-guided compiler optimization)."
+        my_fit: "Halide is in every photo editor I used at Apple. MLGO is the most applied ML-for-compilers work, and the applied-compiler perspective is what I want to learn."
+
+      - their_work: "Tensor Comprehensions (MAPL 2018, deep learning compilers) and the Ladder-Residual collaboration with Ragan-Kelley, Han, and Kim."
+        my_fit: "The compiler-systems-LLMs intersection is converging. Tensor Comprehensions is foundational for the systems I want to build."
+
+    research_question: "What is the next compiler optimisation to be ML-driven after MLGO, and how does it apply to LLM inference?"
+
+    notes:
+      - "Compiler focus less direct for my systems-RAG profile — Tier 3"
+
+  - id: regina_barzilay
+    rank: 18
+    tier: 3
+    name: Regina Barzilay
+    title: School of Engineering Distinguished Professor for AI and Health; MacArthur Fellow
+    email: regina@csail.mit.edu
+    response_likelihood: Low-Medium
+
+    subject: "SDE @ Apple/Amazon — interested in BoltzGen / Jameel Clinic MS research"
+
+    fit_pairs:
+      - their_work: "BoltzGen (Nature Methods 2025) on generative protein binder design, and the Mirai breast cancer risk prediction model."
+        my_fit: "I have built production ML systems; the systems engineering of the underlying stack for BoltzGen and Mirai is similar to what I shipped. BoltzGen is the cross-domain AI I admire."
+
+      - their_work: "AAAI Squirrel AI Award for AI for the Benefit of Humanity ($1M), TIME 2025 TIME100 AI, MIT Jameel Clinic AI Faculty Lead, MacArthur Fellowship."
+        my_fit: "The Jameel Clinic's industry funding is the production-research bridge I want. The Squirrel AI Award and TIME100 AI are well-deserved."
+
+    research_question: "What is the next biomolecular direction after BoltzGen, and what production deployment challenges does Mirai face in clinical settings?"
+
+    notes:
+      - "Healthcare focus less direct for my systems-RAG profile — Tier 3"
+
+  - id: michael_carbin
+    rank: 19
+    tier: 3
+    name: Michael Carbin
+    title: Associate Professor of EECS
+    email: mcarbin@csail.mit.edu
+    response_likelihood: Low-Medium
+
+    subject: "SDE @ Apple/Amazon — interested in differentiable programming MS research"
+
+    fit_pairs:
+      - their_work: "Differentiable programming for ML, plus program synthesis for ML pipelines and energy-aware computing."
+        my_fit: "I have built ML systems in production. The PL+ML intersection is what I want to learn. It is the compiler and PL side of the ML stack I shipped."
+
+      - their_work: "The ex-Microsoft Research background, the stochastic computing work on energy efficiency, and the PLDI/POPL/OOPSLA paper line."
+        my_fit: "The ex-Microsoft Research background gives a production perspective I want to learn from, and stochastic computing is the most applied energy-efficiency work in PL."
+
+    research_question: "What is the next differentiable programming direction, and is program synthesis the future of MLOps?"
+
+    notes:
+      - "PL focus less direct for my systems-RAG profile — Tier 3"
+
+  - id: jonathan_ragan-kelley
+    rank: 20
+    tier: 3
+    name: Jonathan Ragan-Kelley
+    title: Associate Professor of EECS
+    email: UNKNOWN
+    email_to_verify: "https://people.csail.mit.edu/jrk/"
+    response_likelihood: Low-Medium
+
+    subject: "SDE @ Apple/Amazon — interested in Halide / Ladder-Residual MS research"
+
+    fit_pairs:
+      - their_work: "Halide (PLDI 2013, SIGGRAPH 2013) and the Ladder-Residual paper (ICML 2025, with Song Han, Yoon Kim, Tri Dao, and Ben Athiwaratkun)."
+        my_fit: "Halide is in every photo editor I used at Apple. Ladder-Residual is the most applied ML-systems research I have seen, and the cross-lab collaboration is the model I want to follow."
+
+      - their_work: "Tenured 2024 (along with Belay, Mueller, Shun) and the graphics + PL + systems intersection."
+        my_fit: "As an SDE at Apple/Amazon, the systems engineering of the underlying ML stack is similar to what I have shipped. The Halide-to-Ladder-Residual lineage is where compiler + systems rigour meets production AI."
+
+    research_question: "How does Ladder-Residual compare to vLLM and TensorRT-LLM in production, and how do you coordinate cross-lab collaborations of this scale?"
+
+    notes:
+      - "Email NOT in dossier — verify on https://people.csail.mit.edu/jrk/ before sending"
+
+# -----------------------------------------------------------
+# Send summary (filled in by send_professor.py later)
+# -----------------------------------------------------------
+send_summary:
+  total_profs: 20
+  tier_1: 4
+  tier_2: 4
+  tier_3: 12
+  emails_missing: 2
+  emails_to_verify: 1

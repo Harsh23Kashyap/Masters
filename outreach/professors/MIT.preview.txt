@@ -1,0 +1,769 @@
+====================================================================================================
+MIT PROFESSOR OUTREACH — 20 emails, all rendered for review
+Each email is plain text, ~400-515 words, with per-prof fit_pairs and a research question hint
+====================================================================================================
+
+====================================================================================================
+# 1  TIER 1  |  Tim Kraska  (Professor of EECS (Full Professor effective Jul 1, 2026))
+      Email: kraska@mit.edu  |  Likelihood: Very High
+====================================================================================================
+
+Subject: Incoming Amazon SDE II — interested in DSAIL / Everest MS research
+
+Dear Professor Kraska,
+
+I graduated with a B.E. in Computer Science from Thapar Institute of Engineering & Technology in 2023 with a CGPA of 9.71/10, and did undergraduate research under Prof. Dennis Shasha at NYU on vector retrieval and semantic search.
+
+For the last two and a half years I have been a Software Engineer at Apple in Cupertino, where I built a RAG-style search system on Java/Spring Boot and Python backends and deployed 4-bit quantized LLMs on edge devices. I am joining Amazon as an SDE II in Austin in July 2026, working on cloud-side AI infrastructure.
+
+Two and a half years at Apple and an incoming Amazon SDE II role have given me strong production engineering in LLM and RAG systems, but I want the research methodology to push the field forward. I am targeting an MS (not a PhD) because I plan to return to industry, and I want 18-24 months of focused research training to make that next step.
+
+Three things stand out about your work, and why I think I'd fit:
+
+* Your A2rchi RAG framework, deployed at MIT courses (8.01, 8.511) and at CERN for particle physics support, with integrations into Piazza, Slack, Mattermost, and email.
+  My fit: I built a RAG-style search system on Java/Spring Boot and Python at Apple, and deployed 4-bit quantized LLMs on edge. A2rchi is the production-grade version of the system I want to learn to build.
+
+* The arc from "The Case for Learned Index Structures" (SIGMOD 2018, 1,584 citations) through Bao (SIGMOD 2021 Best Paper) to A2rchi and the Everest@CSAIL Large-Scale Retrieval workstream.
+  My fit: I read the SIGMOD 2018 paper while implementing an indexing layer at Apple. It reshaped how I think about the systems/ML boundary. The shift from learned indexes to agentic AI is the trajectory I want for my own career.
+
+* 5+ years as Director of Applied Science at AWS, with your team's work directly informing Redshift's AI-driven scaling and the MDDL feature.
+  My fit: I am joining Amazon as an SDE II in July 2026. Same engineering culture you came from. Want to learn it from inside out, with the research rigour you have built into DSAIL and Everest.
+
+My goal is to build next-generation AI infrastructure: scalable retrieval, agentic RAG, and the serving stack that makes LLM applications production-grade. Your group's research agenda is the closest fit to where I want to take my career.
+
+I would value the chance to discuss three things: (a) whether you would be open to being named as a prospective advisor in my Statement of Purpose, (b) a 15-minute call in the next few weeks to discuss your group's current MS openings for 2026-27, and (c) any TA or RA availability in your group for the coming year.
+
+Best,
+Harsh Kashyap
+B.E. CSE, Thapar Institute (CGPA 9.71/10)
+Incoming SDE II, Amazon (Jul 2026) · ex-Apple SWE (Dec 2023 – Jul 2026)
+NYU research under Prof. Dennis Shasha · vector retrieval and semantic search
+harsh.kashyap@gmail.com  ·  linkedin.com/in/harshkashyap
+
+[If they reply, ask: How do you see the boundary between agentic data systems and traditional learned DBMS evolving over the next 5 years?]
+
+
+====================================================================================================
+# 2  TIER 1  |  Omar Khattab  (Assistant Professor of EECS)
+      Email: TBD  |  Likelihood: Very High
+====================================================================================================
+
+Subject: ColBERT-based RAG at Apple — interested in DSPy / PLAID MS research
+
+Dear Professor Khattab,
+
+I graduated with a B.E. in Computer Science from Thapar Institute of Engineering & Technology in 2023 with a CGPA of 9.71/10, and did undergraduate research under Prof. Dennis Shasha at NYU on vector retrieval and semantic search.
+
+For the last two and a half years I have been a Software Engineer at Apple in Cupertino, where I built a RAG-style search system on Java/Spring Boot and Python backends and deployed 4-bit quantized LLMs on edge devices. I am joining Amazon as an SDE II in Austin in July 2026, working on cloud-side AI infrastructure.
+
+Two and a half years at Apple and an incoming Amazon SDE II role have given me strong production engineering in LLM and RAG systems, but I want the research methodology to push the field forward. I am targeting an MS (not a PhD) because I plan to return to industry, and I want 18-24 months of focused research training to make that next step.
+
+Three things stand out about your work, and why I think I'd fit:
+
+* ColBERT's late-interaction paradigm (SIGIR 2020 Best Paper), ColBERTv2, and the PLAID engine for billion-token indices.
+  My fit: I built a ColBERT-style retrieval layer on Java and Python at Apple. Late interaction is the foundation of the RAG pipelines I have shipped. PLAID's compression is the next compression frontier I want to work on.
+
+* DSPy (ICLR 2024 Spotlight) as the first declarative programming model for LM pipelines, plus the GEPA genetic-Pareto optimizer and Recursive Language Models (RLMs).
+  My fit: DSPy is the abstraction I was missing when I was hand-tuning prompts on production Java and Python backends. I want to spend my MS years contributing to the systems-engineering side of that vision.
+
+* Your Apple Scholars in AI/ML PhD Fellowship during the PhD with Matei Zaharia and Christopher Potts at Stanford.
+  My fit: I was a Software Engineer at Apple for 2.5 years. The Apple Scholars thread connects us directly, and a few of the systems I built there were retrieval-augmented in exactly the way DSPy now lets you program.
+
+My goal is to build next-generation AI infrastructure: scalable retrieval, agentic RAG, and the serving stack that makes LLM applications production-grade. Your group's research agenda is the closest fit to where I want to take my career.
+
+I would value the chance to discuss three things: (a) whether you would be open to being named as a prospective advisor in my Statement of Purpose, (b) a 15-minute call in the next few weeks to discuss your group's current MS openings for 2026-27, and (c) any TA or RA availability in your group for the coming year.
+
+Best,
+Harsh Kashyap
+B.E. CSE, Thapar Institute (CGPA 9.71/10)
+Incoming SDE II, Amazon (Jul 2026) · ex-Apple SWE (Dec 2023 – Jul 2026)
+NYU research under Prof. Dennis Shasha · vector retrieval and semantic search
+harsh.kashyap@gmail.com  ·  linkedin.com/in/harshkashyap
+
+[If they reply, ask: Does inference-time scaling (RLMs) fundamentally change the cost structure of LLM applications, and where should the next PLAID-style systems optimisation focus?]
+
+
+====================================================================================================
+# 3  TIER 1  |  Song Han  (Associate Professor of EECS (tenured 2025; promoted to Full Professor effective Jul 1, 2026))
+      Email: songhan@mit.edu  |  Likelihood: Very High
+====================================================================================================
+
+Subject: AWQ in production at Apple — interested in HAN Lab MS research
+
+Dear Professor Han,
+
+I graduated with a B.E. in Computer Science from Thapar Institute of Engineering & Technology in 2023 with a CGPA of 9.71/10, and did undergraduate research under Prof. Dennis Shasha at NYU on vector retrieval and semantic search.
+
+For the last two and a half years I have been a Software Engineer at Apple in Cupertino, where I built a RAG-style search system on Java/Spring Boot and Python backends and deployed 4-bit quantized LLMs on edge devices. I am joining Amazon as an SDE II in Austin in July 2026, working on cloud-side AI infrastructure.
+
+Two and a half years at Apple and an incoming Amazon SDE II role have given me strong production engineering in LLM and RAG systems, but I want the research methodology to push the field forward. I am targeting an MS (not a PhD) because I plan to return to industry, and I want 18-24 months of focused research training to make that next step.
+
+Three things stand out about your work, and why I think I'd fit:
+
+* AWQ (MLSys 2024 Best Paper, 2,043 citations), now integrated into NVIDIA TensorRT-LLM and used in every production LLM serving stack.
+  My fit: I deployed AWQ-based 4-bit LLM quantization on Apple edge devices. Your work directly shaped our inference stack. AWQ is the reason on-device LLMs are viable on the hardware I shipped to.
+
+* SmoothQuant (ICML 2023, 1,991 citations), StreamingLLM (ICLR 2024, 1,478 citations), and the recent LServe work on long-sequence LLM serving (MLSys 2025).
+  My fit: I have used SmoothQuant in the int8 post-training-quant path. The KV cache and long-context direction is the next production gap I want to work on, and LServe is the most production-relevant systems paper I have read this year.
+
+* The 8-year arc from "Deep Compression" (ICLR 2016, 13,329 citations, the most-cited ISCA-era paper) through MCUNet, Once-for-All, and AWQ to Ladder-Residual.
+  My fit: As an incoming Amazon SDE II, the Amazon Machine Learning Research Award to your group is a personal anchor. The systems-meets-LLMs direction at HAN Lab is the place to learn the engineering rigour behind the production stack I will be building on.
+
+My goal is to build next-generation AI infrastructure: scalable retrieval, agentic RAG, and the serving stack that makes LLM applications production-grade. Your group's research agenda is the closest fit to where I want to take my career.
+
+I would value the chance to discuss three things: (a) whether you would be open to being named as a prospective advisor in my Statement of Purpose, (b) a 15-minute call in the next few weeks to discuss your group's current MS openings for 2026-27, and (c) any TA or RA availability in your group for the coming year.
+
+Best,
+Harsh Kashyap
+B.E. CSE, Thapar Institute (CGPA 9.71/10)
+Incoming SDE II, Amazon (Jul 2026) · ex-Apple SWE (Dec 2023 – Jul 2026)
+NYU research under Prof. Dennis Shasha · vector retrieval and semantic search
+harsh.kashyap@gmail.com  ·  linkedin.com/in/harshkashyap
+
+[If they reply, ask: After AWQ lands in production, what is the next big gap in the LLM serving stack — sparsity, KV cache, or something else?]
+
+
+====================================================================================================
+# 4  TIER 1  |  Sam Madden  (College of Computing Distinguished Professor of Computing)
+      Email: madden@csail.mit.edu  |  Likelihood: Very High
+====================================================================================================
+
+Subject: C-Store descendant systems at Apple — interested in DSAIL MS research
+
+Dear Professor Madden,
+
+I graduated with a B.E. in Computer Science from Thapar Institute of Engineering & Technology in 2023 with a CGPA of 9.71/10, and did undergraduate research under Prof. Dennis Shasha at NYU on vector retrieval and semantic search.
+
+For the last two and a half years I have been a Software Engineer at Apple in Cupertino, where I built a RAG-style search system on Java/Spring Boot and Python backends and deployed 4-bit quantized LLMs on edge devices. I am joining Amazon as an SDE II in Austin in July 2026, working on cloud-side AI infrastructure.
+
+Two and a half years at Apple and an incoming Amazon SDE II role have given me strong production engineering in LLM and RAG systems, but I want the research methodology to push the field forward. I am targeting an MS (not a PhD) because I plan to return to industry, and I want 18-24 months of focused research training to make that next step.
+
+Three things stand out about your work, and why I think I'd fit:
+
+* C-Store (VLDB 2005 Best Paper, 2015 Test of Time) and the column-store lineage that runs through Vertica, Redshift, Snowflake, and BigQuery.
+  My fit: I built data pipelines on top of Redshift at Apple, a direct C-Store descendant. The 2024 SIGMOD Codd Innovations Award is well-deserved; C-Store's influence on the modern data warehouse industry is unmatched.
+
+* The DSAIL lab you co-lead with Tim Kraska, funded by Amazon, Google, Microsoft, Intel, Facebook, and others, with Starling (cloud-function query execution) and the agentic-data-systems direction.
+  My fit: I have strong Java (Spring Boot) and Python backend experience, plus the production mindset DSAIL needs. As an incoming Amazon SDE II, the consortium is the production-research environment I want to be in.
+
+* The 6.830 Database Systems class, the TinyDB sensor-network work, and the Cambridge Mobile Telematics co-founding story with Hari Balakrishnan.
+  My fit: Sensor network query processing and the academic-to-startup path is the model I want to follow after the MS. 6.830 is on my must-take list.
+
+My goal is to build next-generation AI infrastructure: scalable retrieval, agentic RAG, and the serving stack that makes LLM applications production-grade. Your group's research agenda is the closest fit to where I want to take my career.
+
+I would value the chance to discuss three things: (a) whether you would be open to being named as a prospective advisor in my Statement of Purpose, (b) a 15-minute call in the next few weeks to discuss your group's current MS openings for 2026-27, and (c) any TA or RA availability in your group for the coming year.
+
+Best,
+Harsh Kashyap
+B.E. CSE, Thapar Institute (CGPA 9.71/10)
+Incoming SDE II, Amazon (Jul 2026) · ex-Apple SWE (Dec 2023 – Jul 2026)
+NYU research under Prof. Dennis Shasha · vector retrieval and semantic search
+harsh.kashyap@gmail.com  ·  linkedin.com/in/harshkashyap
+
+[If they reply, ask: Where do you see the boundary between Bao-style learned query optimization and LLM-driven query planning as DSAIL's work moves into the agentic era?]
+
+
+====================================================================================================
+# 5  TIER 2  |  Adam Belay  (Associate Professor of EECS (tenured 2024))
+      Email: abelay@csail.mit.edu  |  Likelihood: High
+====================================================================================================
+
+Subject: SDE @ Apple/Amazon — interested in Caladan / Checkmate / PDOS MS research
+
+Dear Professor Belay,
+
+I graduated with a B.E. in Computer Science from Thapar Institute of Engineering & Technology in 2023 with a CGPA of 9.71/10, and did undergraduate research under Prof. Dennis Shasha at NYU on vector retrieval and semantic search.
+
+For the last two and a half years I have been a Software Engineer at Apple in Cupertino, where I built a RAG-style search system on Java/Spring Boot and Python backends and deployed 4-bit quantized LLMs on edge devices. I am joining Amazon as an SDE II in Austin in July 2026, working on cloud-side AI infrastructure.
+
+Two and a half years at Apple and an incoming Amazon SDE II role have given me strong production engineering in LLM and RAG systems, but I want the research methodology to push the field forward. I am targeting an MS (not a PhD) because I plan to return to industry, and I want 18-24 months of focused research training to make that next step.
+
+Three things stand out about your work, and why I think I'd fit:
+
+* Caladan (microsecond-scale server reallocation), Junction (NSDI 2024, kernel bypass for the cloud), and the recent Checkmate paper (NSDI 2026) on zero-overhead model checkpointing via network gradient replication.
+  My fit: I dealt with Linux kernel limits and cloud-primitive constraints at Apple every day. Checkmate is the most direct bridge between OS research and ML systems I have seen. That is the direction I want to spend my MS years on.
+
+* The PDOS lineage (Kaashoek, Morris, Zeldovich) and the Sloan Fellowship + tenure in 2024.
+  My fit: I have Rust, C, and C++ experience, plus the production-engineering mindset PDOS expects. The Caladan → Checkmate → Compound AI Systems trajectory is the OS-meets-ML arc I want to follow.
+
+* Compound AI Systems (HotOS 2025) and Quicksand (NSDI 2025, stranded datacenter resources).
+  My fit: At Amazon I will be on the cloud-cost-optimization side of the house. Quicksand is directly relevant to that work, and the lab's move into LLM-infrastructure territory via Compound AI Systems is the right place to be in 2026.
+
+My goal is to build next-generation AI infrastructure: scalable retrieval, agentic RAG, and the serving stack that makes LLM applications production-grade. Your group's research agenda is the closest fit to where I want to take my career.
+
+I would value the chance to discuss three things: (a) whether you would be open to being named as a prospective advisor in my Statement of Purpose, (b) a 15-minute call in the next few weeks to discuss your group's current MS openings for 2026-27, and (c) any TA or RA availability in your group for the coming year.
+
+Best,
+Harsh Kashyap
+B.E. CSE, Thapar Institute (CGPA 9.71/10)
+Incoming SDE II, Amazon (Jul 2026) · ex-Apple SWE (Dec 2023 – Jul 2026)
+NYU research under Prof. Dennis Shasha · vector retrieval and semantic search
+harsh.kashyap@gmail.com  ·  linkedin.com/in/harshkashyap
+
+[If they reply, ask: Is the Checkmate work on model checkpointing the start of a larger ML-systems push in PDOS, and where do you see the next big kernel-bypass target after Junction?]
+
+
+====================================================================================================
+# 6  TIER 2  |  Mohammad Alizadeh  (Professor of EECS (NEC Professor); Industry Officer, EECS; Director, 6-A MEng Thesis Program)
+      Email: alizadeh@csail.mit.edu  |  Likelihood: High
+====================================================================================================
+
+Subject: DCTCP-using SDE @ Apple/Amazon — interested in Decima / Reparo MS research
+
+Dear Professor Alizadeh,
+
+I graduated with a B.E. in Computer Science from Thapar Institute of Engineering & Technology in 2023 with a CGPA of 9.71/10, and did undergraduate research under Prof. Dennis Shasha at NYU on vector retrieval and semantic search.
+
+For the last two and a half years I have been a Software Engineer at Apple in Cupertino, where I built a RAG-style search system on Java/Spring Boot and Python backends and deployed 4-bit quantized LLMs on edge devices. I am joining Amazon as an SDE II in Austin in July 2026, working on cloud-side AI infrastructure.
+
+Two and a half years at Apple and an incoming Amazon SDE II role have given me strong production engineering in LLM and RAG systems, but I want the research methodology to push the field forward. I am targeting an MS (not a PhD) because I plan to return to industry, and I want 18-24 months of focused research training to make that next step.
+
+Three things stand out about your work, and why I think I'd fit:
+
+* DCTCP (SIGCOMM 2010, 3,092 citations, in Linux and Windows) and CONGA (SIGCOMM 2014, 1,138 citations, in Cisco ACI).
+  My fit: I used Linux kernel DCTCP at Apple every day. Your work is the foundation of the datacenter networking I depended on. The 6-A MEng Thesis Program is the right landing pad for me as an industry engineer.
+
+* Decima (SIGCOMM 2019) on RL-based cluster scheduling and Pensieve (HotNets 2016) on RL-based video streaming.
+  My fit: I dealt with cluster scheduling for LLM inference at Apple. Decima is the production-grade RL-for-systems work I want to learn from, and the Bao co-authorship with Kraska shows the data-systems world is converging.
+
+* Reparo and Gemino on generative-AI-for-networking, plus your role as EECS Industry Officer.
+  My fit: As an incoming Amazon SDE II, the Industry Officer connection is the most direct industry-academia bridge at MIT. Reparo's gen-AI-for-networking is the direction I want to follow as cloud infrastructure meets LLM.
+
+My goal is to build next-generation AI infrastructure: scalable retrieval, agentic RAG, and the serving stack that makes LLM applications production-grade. Your group's research agenda is the closest fit to where I want to take my career.
+
+I would value the chance to discuss three things: (a) whether you would be open to being named as a prospective advisor in my Statement of Purpose, (b) a 15-minute call in the next few weeks to discuss your group's current MS openings for 2026-27, and (c) any TA or RA availability in your group for the coming year.
+
+Best,
+Harsh Kashyap
+B.E. CSE, Thapar Institute (CGPA 9.71/10)
+Incoming SDE II, Amazon (Jul 2026) · ex-Apple SWE (Dec 2023 – Jul 2026)
+NYU research under Prof. Dennis Shasha · vector retrieval and semantic search
+harsh.kashyap@gmail.com  ·  linkedin.com/in/harshkashyap
+
+[If they reply, ask: Is generative-AI-for-networking (Reparo, Gemino) the future direction of the lab, and how does it interact with the classical networking work?]
+
+
+====================================================================================================
+# 7  TIER 2  |  Yoon Kim  (NBX Professor; Associate Professor of EECS)
+      Email: yoonhkim@mit.edu  |  Likelihood: High
+====================================================================================================
+
+Subject: SDE @ Apple — interested in Ladder-Residual / MIT NLP Group MS research
+
+Dear Professor Kim,
+
+I graduated with a B.E. in Computer Science from Thapar Institute of Engineering & Technology in 2023 with a CGPA of 9.71/10, and did undergraduate research under Prof. Dennis Shasha at NYU on vector retrieval and semantic search.
+
+For the last two and a half years I have been a Software Engineer at Apple in Cupertino, where I built a RAG-style search system on Java/Spring Boot and Python backends and deployed 4-bit quantized LLMs on edge devices. I am joining Amazon as an SDE II in Austin in July 2026, working on cloud-side AI infrastructure.
+
+Two and a half years at Apple and an incoming Amazon SDE II role have given me strong production engineering in LLM and RAG systems, but I want the research methodology to push the field forward. I am targeting an MS (not a PhD) because I plan to return to industry, and I want 18-24 months of focused research training to make that next step.
+
+Three things stand out about your work, and why I think I'd fit:
+
+* Ladder-Residual (ICML 2025, co-authored with Song Han, Tri Dao, Jonathan Ragan-Kelley, and Ben Athiwaratkun), a parallelism-aware architecture for LLM inference.
+  My fit: I deployed attention-based LLMs on Apple edge devices. Ladder-Residual is the most direct bridge between NLP and systems research I have seen. The cross-lab collaboration model is the research template I want to follow.
+
+* PaTH Attention (NeurIPS 2025), Log-Linear Attention (ICLR 2026), and KV Compaction (ICML 2026). The efficient-LLM-architecture line.
+  My fit: As an SDE who has shipped attention-based inference, KV cache and long-context efficiency are the production bottlenecks I have felt. KV Compaction is the direction I want to work on.
+
+* The Google ML and Systems Junior Faculty Award (2025) and the MIT NLP Group co-leadership with Andreas and Jaakkola.
+  My fit: I have Java, Python, and C++ chops and the production mindset. The NBX Chair and Google award signal the applied orientation I want to learn from.
+
+My goal is to build next-generation AI infrastructure: scalable retrieval, agentic RAG, and the serving stack that makes LLM applications production-grade. Your group's research agenda is the closest fit to where I want to take my career.
+
+I would value the chance to discuss three things: (a) whether you would be open to being named as a prospective advisor in my Statement of Purpose, (b) a 15-minute call in the next few weeks to discuss your group's current MS openings for 2026-27, and (c) any TA or RA availability in your group for the coming year.
+
+Best,
+Harsh Kashyap
+B.E. CSE, Thapar Institute (CGPA 9.71/10)
+Incoming SDE II, Amazon (Jul 2026) · ex-Apple SWE (Dec 2023 – Jul 2026)
+NYU research under Prof. Dennis Shasha · vector retrieval and semantic search
+harsh.kashyap@gmail.com  ·  linkedin.com/in/harshkashyap
+
+[If they reply, ask: Is KV Compaction the most important direction for LLM inference right now, and how does Ladder-Residual interact with vLLM and TensorRT-LLM in production?]
+
+
+====================================================================================================
+# 8  TIER 2  |  Christina Delimitrou  (Associate Professor of EECS (KDD Career Development Professor))
+      Email: cdel@mit.edu  |  Likelihood: High
+====================================================================================================
+
+Subject: SDE @ Apple/Amazon — interested in SPADE / ML-for-Cloud-Systems MS research
+
+Dear Professor Delimitrou,
+
+I graduated with a B.E. in Computer Science from Thapar Institute of Engineering & Technology in 2023 with a CGPA of 9.71/10, and did undergraduate research under Prof. Dennis Shasha at NYU on vector retrieval and semantic search.
+
+For the last two and a half years I have been a Software Engineer at Apple in Cupertino, where I built a RAG-style search system on Java/Spring Boot and Python backends and deployed 4-bit quantized LLMs on edge devices. I am joining Amazon as an SDE II in Austin in July 2026, working on cloud-side AI infrastructure.
+
+Two and a half years at Apple and an incoming Amazon SDE II role have given me strong production engineering in LLM and RAG systems, but I want the research methodology to push the field forward. I am targeting an MS (not a PhD) because I plan to return to industry, and I want 18-24 months of focused research training to make that next step.
+
+Three things stand out about your work, and why I think I'd fit:
+
+* Quasar (ASPLOS 2014) and Sage (IEEE Micro Top Picks 2022). The ML-for-cluster-management and ML-for-performance-debugging lineage.
+  My fit: I dealt with cluster scheduling for LLM inference at Apple every day. Quasar and Sage are the production-grade systems I want to learn to build.
+
+* SPADE (OSDI 2026) on signal-aware DAG scheduling and the carbon-and-precedence-aware scheduling work (SIGCOMM 2025).
+  My fit: The Google ML and Systems Award (2025) and the KDD Chair lineage point to the systems-ML intersection I want to work in. SPADE is the next direction in production-grade cloud systems.
+
+* PhD at Stanford with Christos Kozyrakis, Assistant Professor at Cornell before joining MIT in 2022, and the Google ML and Systems Junior Faculty Award (2025).
+  My fit: I am joining Amazon as an SDE II in July 2026. The fact that you are still growing the group at MIT means the timing is right for me to be among the first generation of MS students in your lab.
+
+My goal is to build next-generation AI infrastructure: scalable retrieval, agentic RAG, and the serving stack that makes LLM applications production-grade. Your group's research agenda is the closest fit to where I want to take my career.
+
+I would value the chance to discuss three things: (a) whether you would be open to being named as a prospective advisor in my Statement of Purpose, (b) a 15-minute call in the next few weeks to discuss your group's current MS openings for 2026-27, and (c) any TA or RA availability in your group for the coming year.
+
+Best,
+Harsh Kashyap
+B.E. CSE, Thapar Institute (CGPA 9.71/10)
+Incoming SDE II, Amazon (Jul 2026) · ex-Apple SWE (Dec 2023 – Jul 2026)
+NYU research under Prof. Dennis Shasha · vector retrieval and semantic search
+harsh.kashyap@gmail.com  ·  linkedin.com/in/harshkashyap
+
+[If they reply, ask: Is carbon-aware scheduling (SIGCOMM 2025) where the next 5 years of cloud systems research is going, and how does it interact with SPADE-style signal-aware DAG scheduling?]
+
+
+====================================================================================================
+# 9  TIER 3  |  Jacob Andreas  (Associate Professor of EECS)
+      Email: jda@mit.edu  |  Likelihood: Medium-High
+====================================================================================================
+
+Subject: SDE @ Apple — interested in Lingo / Breakpoint MS research
+
+Dear Professor Andreas,
+
+I graduated with a B.E. in Computer Science from Thapar Institute of Engineering & Technology in 2023 with a CGPA of 9.71/10, and did undergraduate research under Prof. Dennis Shasha at NYU on vector retrieval and semantic search.
+
+For the last two and a half years I have been a Software Engineer at Apple in Cupertino, where I built a RAG-style search system on Java/Spring Boot and Python backends and deployed 4-bit quantized LLMs on edge devices. I am joining Amazon as an SDE II in Austin in July 2026, working on cloud-side AI infrastructure.
+
+Two and a half years at Apple and an incoming Amazon SDE II role have given me strong production engineering in LLM and RAG systems, but I want the research methodology to push the field forward. I am targeting an MS (not a PhD) because I plan to return to industry, and I want 18-24 months of focused research training to make that next step.
+
+Two things stand out about your work, and why I think I'd fit:
+
+* Breakpoint (COLM 2025) on system-level LLM agent reasoning, and the Lingo group's three-theme vision (language as a tool, language learning like humans, explaining ML with language).
+  My fit: I built RAG-style retrieval on Java and Python at Apple. Breakpoint is the systems-reasoning direction I want to contribute to, and the Lingo vision is the most coherent NLP research agenda I have read.
+
+* The MIT NLP Group co-leadership with Tommi Jaakkola and Yoon Kim, plus the test-time training paper (ICML 2025, with Kim) and probabilistic hallucination detection (NAACL 2025).
+  My fit: As an SDE who shipped retrieval-augmented systems, hallucination detection is directly relevant. The MIT NLP Group is the most active NLP research group in academia, and the right intellectual environment for me.
+
+My goal is to build next-generation AI infrastructure: scalable retrieval, agentic RAG, and the serving stack that makes LLM applications production-grade. Your group's research agenda is the closest fit to where I want to take my career.
+
+I would value the chance to discuss three things: (a) whether you would be open to being named as a prospective advisor in my Statement of Purpose, (b) a 15-minute call in the next few weeks to discuss your group's current MS openings for 2026-27, and (c) any TA or RA availability in your group for the coming year.
+
+Best,
+Harsh Kashyap
+B.E. CSE, Thapar Institute (CGPA 9.71/10)
+Incoming SDE II, Amazon (Jul 2026) · ex-Apple SWE (Dec 2023 – Jul 2026)
+NYU research under Prof. Dennis Shasha · vector retrieval and semantic search
+harsh.kashyap@gmail.com  ·  linkedin.com/in/harshkashyap
+
+[If they reply, ask: How does Breakpoint on system-level LLM agent reasoning relate to DSPy (Khattab) and test-time training, and is agentic LLM evaluation the next big NLP direction?]
+
+
+====================================================================================================
+#10  TIER 3  |  Tommi S. Jaakkola  (Thomas M. Siebel Distinguished Professor of EECS)
+      Email: tommi@csail.mit.edu  |  Likelihood: Medium-High
+====================================================================================================
+
+Subject: SDE @ Apple — interested in Thought Calibration / MIT NLP Group MS research
+
+Dear Professor Jaakkola,
+
+I graduated with a B.E. in Computer Science from Thapar Institute of Engineering & Technology in 2023 with a CGPA of 9.71/10, and did undergraduate research under Prof. Dennis Shasha at NYU on vector retrieval and semantic search.
+
+For the last two and a half years I have been a Software Engineer at Apple in Cupertino, where I built a RAG-style search system on Java/Spring Boot and Python backends and deployed 4-bit quantized LLMs on edge devices. I am joining Amazon as an SDE II in Austin in July 2026, working on cloud-side AI infrastructure.
+
+Two and a half years at Apple and an incoming Amazon SDE II role have given me strong production engineering in LLM and RAG systems, but I want the research methodology to push the field forward. I am targeting an MS (not a PhD) because I plan to return to industry, and I want 18-24 months of focused research training to make that next step.
+
+Two things stand out about your work, and why I think I'd fit:
+
+* Thought Calibration (EMNLP 2025) on test-time scaling, plus the diffusion language model direction (Coevolutionary Continuous Discrete Diffusion, Diamond Maps, ICML 2026).
+  My fit: I built RAG pipelines on Java and Python at Apple. Thought Calibration is the most rigorous take on test-time scaling I have seen, and the diffusion-LM work is the most creative.
+
+* BoltzGen (Nature Methods 2025) on generative protein binder design, the Siebel Chair, and the MIT NLP Group co-leadership.
+  My fit: As an SDE, I want the principled-ML underpinnings of LM reasoning that Jaakkola's work represents. The MIT NLP Group's cohesion is the rigour production engineers often lack.
+
+My goal is to build next-generation AI infrastructure: scalable retrieval, agentic RAG, and the serving stack that makes LLM applications production-grade. Your group's research agenda is the closest fit to where I want to take my career.
+
+I would value the chance to discuss three things: (a) whether you would be open to being named as a prospective advisor in my Statement of Purpose, (b) a 15-minute call in the next few weeks to discuss your group's current MS openings for 2026-27, and (c) any TA or RA availability in your group for the coming year.
+
+Best,
+Harsh Kashyap
+B.E. CSE, Thapar Institute (CGPA 9.71/10)
+Incoming SDE II, Amazon (Jul 2026) · ex-Apple SWE (Dec 2023 – Jul 2026)
+NYU research under Prof. Dennis Shasha · vector retrieval and semantic search
+harsh.kashyap@gmail.com  ·  linkedin.com/in/harshkashyap
+
+[If they reply, ask: How does Thought Calibration complement Khattab's GEPA-style prompt optimization, and is diffusion LM the future architecture for production LLMs?]
+
+
+====================================================================================================
+#11  TIER 3  |  David R. Karger  (Professor of EECS)
+      Email: karger@csail.mit.edu  |  Likelihood: Medium
+====================================================================================================
+
+Subject: SDE @ Apple — interested in Haystack / Mavo MS research
+
+Dear Professor Karger,
+
+I graduated with a B.E. in Computer Science from Thapar Institute of Engineering & Technology in 2023 with a CGPA of 9.71/10, and did undergraduate research under Prof. Dennis Shasha at NYU on vector retrieval and semantic search.
+
+For the last two and a half years I have been a Software Engineer at Apple in Cupertino, where I built a RAG-style search system on Java/Spring Boot and Python backends and deployed 4-bit quantized LLMs on edge devices. I am joining Amazon as an SDE II in Austin in July 2026, working on cloud-side AI infrastructure.
+
+Two and a half years at Apple and an incoming Amazon SDE II role have given me strong production engineering in LLM and RAG systems, but I want the research methodology to push the field forward. I am targeting an MS (not a PhD) because I plan to return to industry, and I want 18-24 months of focused research training to make that next step.
+
+Two things stand out about your work, and why I think I'd fit:
+
+* Chord (SIGCOMM 2001, one of the four original DHT protocols), Scatter/Gather (SIGIR 1992, hierarchical IR), and the Haystack personal information management system.
+  My fit: I built search UIs at Apple, and Chord is foundational to every modern distributed system I have worked on. The through-line from Chord to Haystack to Mavo/Confer is the IR lineage I want to learn from.
+
+* The recent HCI pivot: Mavo (UIST 2016, in ~2000 production sites), Confer (conference planning), and Trustnet (CHI 2024, misinformation browser extension).
+  My fit: The Haystack group's HCI focus is the right place to study information management as a user-facing discipline, complementing the systems-heavy work I plan to do elsewhere.
+
+My goal is to build next-generation AI infrastructure: scalable retrieval, agentic RAG, and the serving stack that makes LLM applications production-grade. Your group's research agenda is the closest fit to where I want to take my career.
+
+I would value the chance to discuss three things: (a) whether you would be open to being named as a prospective advisor in my Statement of Purpose, (b) a 15-minute call in the next few weeks to discuss your group's current MS openings for 2026-27, and (c) any TA or RA availability in your group for the coming year.
+
+Best,
+Harsh Kashyap
+B.E. CSE, Thapar Institute (CGPA 9.71/10)
+Incoming SDE II, Amazon (Jul 2026) · ex-Apple SWE (Dec 2023 – Jul 2026)
+NYU research under Prof. Dennis Shasha · vector retrieval and semantic search
+harsh.kashyap@gmail.com  ·  linkedin.com/in/harshkashyap
+
+[If they reply, ask: Is the future of personal information management HCI-driven (Mavo, Confer) or algorithm-driven (Chord, Scatter/Gather)?]
+
+
+====================================================================================================
+#12  TIER 3  |  Piotr Indyk  (Thomas D. and Virginia W. Cabot Professor of EECS)
+      Email: indyk@mit.edu  |  Likelihood: Medium
+====================================================================================================
+
+Subject: SDE @ Apple — interested in LSH / Vector Search Theory MS research
+
+Dear Professor Indyk,
+
+I graduated with a B.E. in Computer Science from Thapar Institute of Engineering & Technology in 2023 with a CGPA of 9.71/10, and did undergraduate research under Prof. Dennis Shasha at NYU on vector retrieval and semantic search.
+
+For the last two and a half years I have been a Software Engineer at Apple in Cupertino, where I built a RAG-style search system on Java/Spring Boot and Python backends and deployed 4-bit quantized LLMs on edge devices. I am joining Amazon as an SDE II in Austin in July 2026, working on cloud-side AI infrastructure.
+
+Two and a half years at Apple and an incoming Amazon SDE II role have given me strong production engineering in LLM and RAG systems, but I want the research methodology to push the field forward. I am targeting an MS (not a PhD) because I plan to return to industry, and I want 18-24 months of focused research training to make that next step.
+
+Two things stand out about your work, and why I think I'd fit:
+
+* LSH, the foundational algorithm behind every modern vector database (Pinecone, Weaviate, Milvus, Qdrant), and the Sparse Fourier Transform (MIT Tech Review TR10 2012).
+  My fit: I built vector retrieval systems at Apple. LSH is the theoretical foundation of the systems I shipped, and I want to learn the algorithmic underpinnings rather than only use them as black boxes.
+
+* FODSI (Foundations of Data Science Institute) co-directorship, the Kanellakis Theory and Practice Award (2012), and ACM Fellow (2015).
+  My fit: FODSI's mission aligns with the rigorous-ML side I want to develop. The Kanellakis Award lineage is the theory work I want to learn from.
+
+My goal is to build next-generation AI infrastructure: scalable retrieval, agentic RAG, and the serving stack that makes LLM applications production-grade. Your group's research agenda is the closest fit to where I want to take my career.
+
+I would value the chance to discuss three things: (a) whether you would be open to being named as a prospective advisor in my Statement of Purpose, (b) a 15-minute call in the next few weeks to discuss your group's current MS openings for 2026-27, and (c) any TA or RA availability in your group for the coming year.
+
+Best,
+Harsh Kashyap
+B.E. CSE, Thapar Institute (CGPA 9.71/10)
+Incoming SDE II, Amazon (Jul 2026) · ex-Apple SWE (Dec 2023 – Jul 2026)
+NYU research under Prof. Dennis Shasha · vector retrieval and semantic search
+harsh.kashyap@gmail.com  ·  linkedin.com/in/harshkashyap
+
+[If they reply, ask: What is the next compression frontier for LSH with modern embeddings, and how do you balance theory depth with production impact?]
+
+
+====================================================================================================
+#13  TIER 3  |  Hari Balakrishnan  (Fujitsu Professor of EECS; Director, MIT Wireless@MIT)
+      Email: hari@csail.mit.edu  |  Likelihood: Medium
+====================================================================================================
+
+Subject: BTech (Thapar) -> Apple/Amazon — interested in CarTel / mobile systems MS research
+
+Dear Professor Balakrishnan,
+
+I graduated with a B.E. in Computer Science from Thapar Institute of Engineering & Technology in 2023 with a CGPA of 9.71/10, and did undergraduate research under Prof. Dennis Shasha at NYU on vector retrieval and semantic search.
+
+For the last two and a half years I have been a Software Engineer at Apple in Cupertino, where I built a RAG-style search system on Java/Spring Boot and Python backends and deployed 4-bit quantized LLMs on edge devices. I am joining Amazon as an SDE II in Austin in July 2026, working on cloud-side AI infrastructure.
+
+Two and a half years at Apple and an incoming Amazon SDE II role have given me strong production engineering in LLM and RAG systems, but I want the research methodology to push the field forward. I am targeting an MS (not a PhD) because I plan to return to industry, and I want 18-24 months of focused research training to make that next step.
+
+Two things stand out about your work, and why I think I'd fit:
+
+* Chord (SIGCOMM 2001), CarTel (SenSys 2006, MobiSys 2008-2010, mobile sensor computing), and the Cambridge Mobile Telematics co-founding story with Sam Madden and Bill Powers.
+  My fit: I built distributed systems on top of Chord's descendants at Apple. The CarTel → CMT trajectory is the academic-to-industry translation I aspire to.
+
+* Marconi Prize 2023, ACM SIGCOMM Award 2021, Infosys Prize 2020, BTech IIT Madras 1993.
+  My fit: I am a BTech (Thapar 2023) now at Apple and Amazon. As a fellow Indian BTech, your trajectory is the one I want to model for my own career.
+
+My goal is to build next-generation AI infrastructure: scalable retrieval, agentic RAG, and the serving stack that makes LLM applications production-grade. Your group's research agenda is the closest fit to where I want to take my career.
+
+I would value the chance to discuss three things: (a) whether you would be open to being named as a prospective advisor in my Statement of Purpose, (b) a 15-minute call in the next few weeks to discuss your group's current MS openings for 2026-27, and (c) any TA or RA availability in your group for the coming year.
+
+Best,
+Harsh Kashyap
+B.E. CSE, Thapar Institute (CGPA 9.71/10)
+Incoming SDE II, Amazon (Jul 2026) · ex-Apple SWE (Dec 2023 – Jul 2026)
+NYU research under Prof. Dennis Shasha · vector retrieval and semantic search
+harsh.kashyap@gmail.com  ·  linkedin.com/in/harshkashyap
+
+[If they reply, ask: What would you change in Chord with 25 years of hindsight, and where is mobile sensing headed in the LLM era?]
+
+
+====================================================================================================
+#14  TIER 3  |  Henry Corrigan-Gibbs  (Associate Professor of EECS (Douglas Ross 1954 Career Development Professor))
+      Email: henrycg@csail.mit.edu  |  Likelihood: Medium
+====================================================================================================
+
+Subject: SDE @ Apple — interested in Tiptoe / private search MS research
+
+Dear Professor Corrigan-Gibbs,
+
+I graduated with a B.E. in Computer Science from Thapar Institute of Engineering & Technology in 2023 with a CGPA of 9.71/10, and did undergraduate research under Prof. Dennis Shasha at NYU on vector retrieval and semantic search.
+
+For the last two and a half years I have been a Software Engineer at Apple in Cupertino, where I built a RAG-style search system on Java/Spring Boot and Python backends and deployed 4-bit quantized LLMs on edge devices. I am joining Amazon as an SDE II in Austin in July 2026, working on cloud-side AI infrastructure.
+
+Two and a half years at Apple and an incoming Amazon SDE II role have given me strong production engineering in LLM and RAG systems, but I want the research methodology to push the field forward. I am targeting an MS (not a PhD) because I plan to return to industry, and I want 18-24 months of focused research training to make that next step.
+
+Two things stand out about your work, and why I think I'd fit:
+
+* Tiptoe (private web search that hides the user's query from the search engine) and Prio (private aggregation, deployed in Mozilla and Apple production systems).
+  My fit: I built search at Apple, where privacy is a core value. Prio is in the production systems I have worked on, and Tiptoe is the IR-security intersection I want to learn from.
+
+* The Google ML and Systems Junior Faculty Award (2025) and the Caspar Bowden Award for Outstanding Research in Privacy-Enhancing Technologies.
+  My fit: As an Apple engineer, the privacy-preserving-systems angle is the most direct application of your research. The production deployment at Apple and Mozilla is the path I want to follow.
+
+My goal is to build next-generation AI infrastructure: scalable retrieval, agentic RAG, and the serving stack that makes LLM applications production-grade. Your group's research agenda is the closest fit to where I want to take my career.
+
+I would value the chance to discuss three things: (a) whether you would be open to being named as a prospective advisor in my Statement of Purpose, (b) a 15-minute call in the next few weeks to discuss your group's current MS openings for 2026-27, and (c) any TA or RA availability in your group for the coming year.
+
+Best,
+Harsh Kashyap
+B.E. CSE, Thapar Institute (CGPA 9.71/10)
+Incoming SDE II, Amazon (Jul 2026) · ex-Apple SWE (Dec 2023 – Jul 2026)
+NYU research under Prof. Dennis Shasha · vector retrieval and semantic search
+harsh.kashyap@gmail.com  ·  linkedin.com/in/harshkashyap
+
+[If they reply, ask: Is Tiptoe the future of privacy-preserving RAG, and what production engineering challenges have you seen in deploying Prio at scale?]
+
+
+====================================================================================================
+#15  TIER 3  |  Dina Katabi  (Thuan and Nicole Pham Professor of EECS; MacArthur Fellow)
+      Email: dina@csail.mit.edu  |  Likelihood: Low-Medium
+====================================================================================================
+
+Subject: SDE @ Apple/Amazon — interested in LLM-for-Health / AI biosensors MS research
+
+Dear Professor Katabi,
+
+I graduated with a B.E. in Computer Science from Thapar Institute of Engineering & Technology in 2023 with a CGPA of 9.71/10, and did undergraduate research under Prof. Dennis Shasha at NYU on vector retrieval and semantic search.
+
+For the last two and a half years I have been a Software Engineer at Apple in Cupertino, where I built a RAG-style search system on Java/Spring Boot and Python backends and deployed 4-bit quantized LLMs on edge devices. I am joining Amazon as an SDE II in Austin in July 2026, working on cloud-side AI infrastructure.
+
+Two and a half years at Apple and an incoming Amazon SDE II role have given me strong production engineering in LLM and RAG systems, but I want the research methodology to push the field forward. I am targeting an MS (not a PhD) because I plan to return to industry, and I want 18-24 months of focused research training to make that next step.
+
+Two things stand out about your work, and why I think I'd fit:
+
+* The recent work using LLM methods to interpret physiological data, plus the "Invisibles" AI biosensors and the Parkinson's detection from sleep breathing (Nature, 7,600+ individuals).
+  My fit: I want to learn how the LLM-for-physiology direction builds on the systems engineering I have done. The "Invisibles" work is the most applied AI health research I have read.
+
+* MacArthur Fellowship, ACM Prize in Computing 2018, 2026 IEEE Koji Kobayashi Award, and the co-invention of the Sparse Fourier Transform (with Indyk).
+  My fit: The cross-faculty Sparse Fourier connection (with Indyk) is interesting, and the MacArthur + ACM Prize lineage is the most-cited recent female CS researcher.
+
+My goal is to build next-generation AI infrastructure: scalable retrieval, agentic RAG, and the serving stack that makes LLM applications production-grade. Your group's research agenda is the closest fit to where I want to take my career.
+
+I would value the chance to discuss three things: (a) whether you would be open to being named as a prospective advisor in my Statement of Purpose, (b) a 15-minute call in the next few weeks to discuss your group's current MS openings for 2026-27, and (c) any TA or RA availability in your group for the coming year.
+
+Best,
+Harsh Kashyap
+B.E. CSE, Thapar Institute (CGPA 9.71/10)
+Incoming SDE II, Amazon (Jul 2026) · ex-Apple SWE (Dec 2023 – Jul 2026)
+NYU research under Prof. Dennis Shasha · vector retrieval and semantic search
+harsh.kashyap@gmail.com  ·  linkedin.com/in/harshkashyap
+
+[If they reply, ask: Is LLM-for-physiology the next multimodal AI direction, and what are the production deployment challenges for the Invisibles work?]
+
+
+====================================================================================================
+#16  TIER 3  |  Daniel Sanchez  (Elihu Thomson Professor of EECS)
+      Email: sanchez@csail.mit.edu  |  Likelihood: Low-Medium
+====================================================================================================
+
+Subject: SDE @ Apple/Amazon — interested in Swarm / ML architecture MS research
+
+Dear Professor Sanchez,
+
+I graduated with a B.E. in Computer Science from Thapar Institute of Engineering & Technology in 2023 with a CGPA of 9.71/10, and did undergraduate research under Prof. Dennis Shasha at NYU on vector retrieval and semantic search.
+
+For the last two and a half years I have been a Software Engineer at Apple in Cupertino, where I built a RAG-style search system on Java/Spring Boot and Python backends and deployed 4-bit quantized LLMs on edge devices. I am joining Amazon as an SDE II in Austin in July 2026, working on cloud-side AI infrastructure.
+
+Two and a half years at Apple and an incoming Amazon SDE II role have given me strong production engineering in LLM and RAG systems, but I want the research methodology to push the field forward. I am targeting an MS (not a PhD) because I plan to return to industry, and I want 18-24 months of focused research training to make that next step.
+
+Two things stand out about your work, and why I think I'd fit:
+
+* The Swarm architecture on pervasive parallelism, plus KPart (cache partitioning) and Jenga (ad hoc cache hierarchies).
+  My fit: I built LLM serving stacks at Apple. Swarm is the most promising approach to scaling ML training and inference I have seen. It is the hardware layer underneath what I shipped.
+
+* The 6.823 Computer System Architecture course and the Elihu Thomson Professorship.
+  My fit: The architecture layer shapes the systems we can build. 6.823 is on my must-take list, and the Elihu Thomson Chair is well-deserved recognition.
+
+My goal is to build next-generation AI infrastructure: scalable retrieval, agentic RAG, and the serving stack that makes LLM applications production-grade. Your group's research agenda is the closest fit to where I want to take my career.
+
+I would value the chance to discuss three things: (a) whether you would be open to being named as a prospective advisor in my Statement of Purpose, (b) a 15-minute call in the next few weeks to discuss your group's current MS openings for 2026-27, and (c) any TA or RA availability in your group for the coming year.
+
+Best,
+Harsh Kashyap
+B.E. CSE, Thapar Institute (CGPA 9.71/10)
+Incoming SDE II, Amazon (Jul 2026) · ex-Apple SWE (Dec 2023 – Jul 2026)
+NYU research under Prof. Dennis Shasha · vector retrieval and semantic search
+harsh.kashyap@gmail.com  ·  linkedin.com/in/harshkashyap
+
+[If they reply, ask: What is the most under-served architecture problem for ML right now, and how does Swarm compare to existing accelerator designs?]
+
+
+====================================================================================================
+#17  TIER 3  |  Saman Amarasinghe  (Thomas and Gerd Perkins Professor of EECS)
+      Email: samana@mit.edu  |  Likelihood: Low-Medium
+====================================================================================================
+
+Subject: SDE @ Apple/Amazon — interested in Halide / MLGO MS research
+
+Dear Professor Amarasinghe,
+
+I graduated with a B.E. in Computer Science from Thapar Institute of Engineering & Technology in 2023 with a CGPA of 9.71/10, and did undergraduate research under Prof. Dennis Shasha at NYU on vector retrieval and semantic search.
+
+For the last two and a half years I have been a Software Engineer at Apple in Cupertino, where I built a RAG-style search system on Java/Spring Boot and Python backends and deployed 4-bit quantized LLMs on edge devices. I am joining Amazon as an SDE II in Austin in July 2026, working on cloud-side AI infrastructure.
+
+Two and a half years at Apple and an incoming Amazon SDE II role have given me strong production engineering in LLM and RAG systems, but I want the research methodology to push the field forward. I am targeting an MS (not a PhD) because I plan to return to industry, and I want 18-24 months of focused research training to make that next step.
+
+Two things stand out about your work, and why I think I'd fit:
+
+* Halide (PLDI 2013, SIGGRAPH 2013, the image processing DSL in every photo editor) and MLGO (ML-guided compiler optimization).
+  My fit: Halide is in every photo editor I used at Apple. MLGO is the most applied ML-for-compilers work, and the applied-compiler perspective is what I want to learn.
+
+* Tensor Comprehensions (MAPL 2018, deep learning compilers) and the Ladder-Residual collaboration with Ragan-Kelley, Han, and Kim.
+  My fit: The compiler-systems-LLMs intersection is converging. Tensor Comprehensions is foundational for the systems I want to build.
+
+My goal is to build next-generation AI infrastructure: scalable retrieval, agentic RAG, and the serving stack that makes LLM applications production-grade. Your group's research agenda is the closest fit to where I want to take my career.
+
+I would value the chance to discuss three things: (a) whether you would be open to being named as a prospective advisor in my Statement of Purpose, (b) a 15-minute call in the next few weeks to discuss your group's current MS openings for 2026-27, and (c) any TA or RA availability in your group for the coming year.
+
+Best,
+Harsh Kashyap
+B.E. CSE, Thapar Institute (CGPA 9.71/10)
+Incoming SDE II, Amazon (Jul 2026) · ex-Apple SWE (Dec 2023 – Jul 2026)
+NYU research under Prof. Dennis Shasha · vector retrieval and semantic search
+harsh.kashyap@gmail.com  ·  linkedin.com/in/harshkashyap
+
+[If they reply, ask: What is the next compiler optimisation to be ML-driven after MLGO, and how does it apply to LLM inference?]
+
+
+====================================================================================================
+#18  TIER 3  |  Regina Barzilay  (School of Engineering Distinguished Professor for AI and Health; MacArthur Fellow)
+      Email: regina@csail.mit.edu  |  Likelihood: Low-Medium
+====================================================================================================
+
+Subject: SDE @ Apple/Amazon — interested in BoltzGen / Jameel Clinic MS research
+
+Dear Professor Barzilay,
+
+I graduated with a B.E. in Computer Science from Thapar Institute of Engineering & Technology in 2023 with a CGPA of 9.71/10, and did undergraduate research under Prof. Dennis Shasha at NYU on vector retrieval and semantic search.
+
+For the last two and a half years I have been a Software Engineer at Apple in Cupertino, where I built a RAG-style search system on Java/Spring Boot and Python backends and deployed 4-bit quantized LLMs on edge devices. I am joining Amazon as an SDE II in Austin in July 2026, working on cloud-side AI infrastructure.
+
+Two and a half years at Apple and an incoming Amazon SDE II role have given me strong production engineering in LLM and RAG systems, but I want the research methodology to push the field forward. I am targeting an MS (not a PhD) because I plan to return to industry, and I want 18-24 months of focused research training to make that next step.
+
+Two things stand out about your work, and why I think I'd fit:
+
+* BoltzGen (Nature Methods 2025) on generative protein binder design, and the Mirai breast cancer risk prediction model.
+  My fit: I have built production ML systems; the systems engineering of the underlying stack for BoltzGen and Mirai is similar to what I shipped. BoltzGen is the cross-domain AI I admire.
+
+* AAAI Squirrel AI Award for AI for the Benefit of Humanity ($1M), TIME 2025 TIME100 AI, MIT Jameel Clinic AI Faculty Lead, MacArthur Fellowship.
+  My fit: The Jameel Clinic's industry funding is the production-research bridge I want. The Squirrel AI Award and TIME100 AI are well-deserved.
+
+My goal is to build next-generation AI infrastructure: scalable retrieval, agentic RAG, and the serving stack that makes LLM applications production-grade. Your group's research agenda is the closest fit to where I want to take my career.
+
+I would value the chance to discuss three things: (a) whether you would be open to being named as a prospective advisor in my Statement of Purpose, (b) a 15-minute call in the next few weeks to discuss your group's current MS openings for 2026-27, and (c) any TA or RA availability in your group for the coming year.
+
+Best,
+Harsh Kashyap
+B.E. CSE, Thapar Institute (CGPA 9.71/10)
+Incoming SDE II, Amazon (Jul 2026) · ex-Apple SWE (Dec 2023 – Jul 2026)
+NYU research under Prof. Dennis Shasha · vector retrieval and semantic search
+harsh.kashyap@gmail.com  ·  linkedin.com/in/harshkashyap
+
+[If they reply, ask: What is the next biomolecular direction after BoltzGen, and what production deployment challenges does Mirai face in clinical settings?]
+
+
+====================================================================================================
+#19  TIER 3  |  Michael Carbin  (Associate Professor of EECS)
+      Email: mcarbin@csail.mit.edu  |  Likelihood: Low-Medium
+====================================================================================================
+
+Subject: SDE @ Apple/Amazon — interested in differentiable programming MS research
+
+Dear Professor Carbin,
+
+I graduated with a B.E. in Computer Science from Thapar Institute of Engineering & Technology in 2023 with a CGPA of 9.71/10, and did undergraduate research under Prof. Dennis Shasha at NYU on vector retrieval and semantic search.
+
+For the last two and a half years I have been a Software Engineer at Apple in Cupertino, where I built a RAG-style search system on Java/Spring Boot and Python backends and deployed 4-bit quantized LLMs on edge devices. I am joining Amazon as an SDE II in Austin in July 2026, working on cloud-side AI infrastructure.
+
+Two and a half years at Apple and an incoming Amazon SDE II role have given me strong production engineering in LLM and RAG systems, but I want the research methodology to push the field forward. I am targeting an MS (not a PhD) because I plan to return to industry, and I want 18-24 months of focused research training to make that next step.
+
+Two things stand out about your work, and why I think I'd fit:
+
+* Differentiable programming for ML, plus program synthesis for ML pipelines and energy-aware computing.
+  My fit: I have built ML systems in production. The PL+ML intersection is what I want to learn. It is the compiler and PL side of the ML stack I shipped.
+
+* The ex-Microsoft Research background, the stochastic computing work on energy efficiency, and the PLDI/POPL/OOPSLA paper line.
+  My fit: The ex-Microsoft Research background gives a production perspective I want to learn from, and stochastic computing is the most applied energy-efficiency work in PL.
+
+My goal is to build next-generation AI infrastructure: scalable retrieval, agentic RAG, and the serving stack that makes LLM applications production-grade. Your group's research agenda is the closest fit to where I want to take my career.
+
+I would value the chance to discuss three things: (a) whether you would be open to being named as a prospective advisor in my Statement of Purpose, (b) a 15-minute call in the next few weeks to discuss your group's current MS openings for 2026-27, and (c) any TA or RA availability in your group for the coming year.
+
+Best,
+Harsh Kashyap
+B.E. CSE, Thapar Institute (CGPA 9.71/10)
+Incoming SDE II, Amazon (Jul 2026) · ex-Apple SWE (Dec 2023 – Jul 2026)
+NYU research under Prof. Dennis Shasha · vector retrieval and semantic search
+harsh.kashyap@gmail.com  ·  linkedin.com/in/harshkashyap
+
+[If they reply, ask: What is the next differentiable programming direction, and is program synthesis the future of MLOps?]
+
+
+====================================================================================================
+#20  TIER 3  |  Jonathan Ragan-Kelley  (Associate Professor of EECS)
+      Email: UNKNOWN  |  Likelihood: Low-Medium
+====================================================================================================
+
+Subject: SDE @ Apple/Amazon — interested in Halide / Ladder-Residual MS research
+
+Dear Professor Ragan-Kelley,
+
+I graduated with a B.E. in Computer Science from Thapar Institute of Engineering & Technology in 2023 with a CGPA of 9.71/10, and did undergraduate research under Prof. Dennis Shasha at NYU on vector retrieval and semantic search.
+
+For the last two and a half years I have been a Software Engineer at Apple in Cupertino, where I built a RAG-style search system on Java/Spring Boot and Python backends and deployed 4-bit quantized LLMs on edge devices. I am joining Amazon as an SDE II in Austin in July 2026, working on cloud-side AI infrastructure.
+
+Two and a half years at Apple and an incoming Amazon SDE II role have given me strong production engineering in LLM and RAG systems, but I want the research methodology to push the field forward. I am targeting an MS (not a PhD) because I plan to return to industry, and I want 18-24 months of focused research training to make that next step.
+
+Two things stand out about your work, and why I think I'd fit:
+
+* Halide (PLDI 2013, SIGGRAPH 2013) and the Ladder-Residual paper (ICML 2025, with Song Han, Yoon Kim, Tri Dao, and Ben Athiwaratkun).
+  My fit: Halide is in every photo editor I used at Apple. Ladder-Residual is the most applied ML-systems research I have seen, and the cross-lab collaboration is the model I want to follow.
+
+* Tenured 2024 (along with Belay, Mueller, Shun) and the graphics + PL + systems intersection.
+  My fit: As an SDE at Apple/Amazon, the systems engineering of the underlying ML stack is similar to what I have shipped. The Halide-to-Ladder-Residual lineage is where compiler + systems rigour meets production AI.
+
+My goal is to build next-generation AI infrastructure: scalable retrieval, agentic RAG, and the serving stack that makes LLM applications production-grade. Your group's research agenda is the closest fit to where I want to take my career.
+
+I would value the chance to discuss three things: (a) whether you would be open to being named as a prospective advisor in my Statement of Purpose, (b) a 15-minute call in the next few weeks to discuss your group's current MS openings for 2026-27, and (c) any TA or RA availability in your group for the coming year.
+
+Best,
+Harsh Kashyap
+B.E. CSE, Thapar Institute (CGPA 9.71/10)
+Incoming SDE II, Amazon (Jul 2026) · ex-Apple SWE (Dec 2023 – Jul 2026)
+NYU research under Prof. Dennis Shasha · vector retrieval and semantic search
+harsh.kashyap@gmail.com  ·  linkedin.com/in/harshkashyap
+
+[If they reply, ask: How does Ladder-Residual compare to vLLM and TensorRT-LLM in production, and how do you coordinate cross-lab collaborations of this scale?]
+
+
