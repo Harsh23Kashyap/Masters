@@ -66,7 +66,7 @@ COMMON = {
     'signature': (
         "Harsh Kashyap\n"
         "Software Development Engineer II, Amazon\n"
-        "Email: harsh.kashyap@gmail.com\n"
+        "Email: harsh.kashyap2001@gmail.com\n"
         "LinkedIn: https://linkedin.com/in/harsh-kashyap\n"
         "GitHub: https://github.com/Harsh23Kashyap\n"
         "Resume: https://drive.google.com/file/d/1AfuFxxgtOrAm24jCmc8R3HjMmOsBcRip/view?usp=sharing"
