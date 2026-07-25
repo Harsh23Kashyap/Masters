@@ -176,7 +176,7 @@ def extract_intro_and_bullets(body: str) -> tuple[str, list[str]]:
 
 def extract_priority_and_hook(body: str) -> tuple[int, str, str, str]:
     """From **Notes** block, extract priority rank, key hook, send window, summary."""
-    m_notes = re.search(r'\*\*Notes\*\*\s*\n\n(.*?)(?=\n---|\n##|\Z)', body, re.DOTALL)
+    m_notes = re.search(r'\*\*Notes\*\*\s*\n+(.*?)(?=\n---|\n##|\Z)', body, re.DOTALL)
     if not m_notes:
         return 99, '', '', ''
     notes = m_notes.group(1)
@@ -198,10 +198,15 @@ def make_id(name: str) -> str:
 def parse_doc(text: str) -> list[dict]:
     profs = []
     for rank, name, body in split_prof_blocks(text):
-        email = extract_field(body, 'Email').lower().strip()
+        raw_email = extract_field(body, 'Email').strip()
+        # Detect explicit SKIP in notes (e.g. "**SKIP** — Emeritus / Consulting Prof")
+        # Use \n+ to accept either \n (single) or \n\n (double) after **Notes** —
+        # the CMU doc has single-newline, UT Austin has double-newline.
+        notes_block = re.search(r'\*\*Notes\*\*\s*\n+(.*?)(?=\n---|\n##|\Z)', body, re.DOTALL)
+        is_skipped = bool(notes_block and re.search(r'\*\*SKIP\*\*', notes_block.group(1)))
+
         title = extract_field(body, 'Title')
         research_areas = extract_field(body, 'Research Areas')
-        # Alignment Template: "5. Machine Learning Systems"
         at = extract_field(body, 'Alignment Template')
         at_match = re.match(r'(\d+)\.\s*(.+)', at)
         template_num = int(at_match.group(1)) if at_match else 0
@@ -212,14 +217,30 @@ def parse_doc(text: str) -> list[dict]:
         # Title cleanup
         title_clean = re.sub(r'\*\*([^*]+)\*\*', r'\1', title)
         title_clean = re.sub(r'\s+', ' ', title_clean).strip().rstrip(';').strip()
-        # Tier: based on rank (1-4 = Tier 1, 5-10 = Tier 2, 11+ = Tier 3)
+
         if rank <= 4:
             tier = 1
         elif rank <= 10:
             tier = 2
         else:
             tier = 3
-        rq = f"What is the most leveraged research direction from your {research_areas.split(',')[0].strip()} work for the next 18-24 months?"
+
+        # If SKIP'd in the doc, set email to TBD so the existing
+        # filter_profs() in send_professor.py skips it by default.
+        email = '' if is_skipped else raw_email.lower().strip()
+        if is_skipped:
+            # Keep them in the YAML with email=TBD so the user can see
+            # the skip reason via --show-messaged / --include-missing.
+            email = 'TBD'
+
+        rq = f"What is the most leveraged research direction from your {research_areas.split(',')[0].strip()} work for the next 18-24 months?" if research_areas else ''
+
+        # For SKIP'd profs, intro is not required (and might not be parseable)
+        # but we still need it as a non-empty string for the v2 schema
+        # check in the renderer. Set a placeholder.
+        if is_skipped and not intro:
+            intro = f"(skipped — see notes) {prio_summary}"
+
         profs.append({
             'id': make_id(name),
             'rank': rank,
@@ -230,7 +251,7 @@ def parse_doc(text: str) -> list[dict]:
             'response_likelihood': 'Very High' if tier == 1 else 'High' if tier == 2 else 'Medium',
             'research_areas': research_areas,
             'alignment_template': alignment_template,
-            'subject': subject,
+            'subject': subject if not is_skipped else '(skipped)',
             'intro': intro,
             'bullets': bullets,
             'research_question': rq,
@@ -239,6 +260,7 @@ def parse_doc(text: str) -> list[dict]:
                 f"Priority: {prio_summary}" if prio_summary else f"Priority: #{rank}",
                 f"Key hook: {key_hook}" if key_hook else "",
                 f"Send window: {send_window}" if send_window else "",
+                "**SKIP** — marked skip in CMU_OUTREACH.md (Emeritus / Consulting / etc.)" if is_skipped else "",
             ],
         })
     return profs

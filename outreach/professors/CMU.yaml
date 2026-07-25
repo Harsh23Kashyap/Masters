@@ -92,7 +92,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: genai_llms)"
-      - "Priority: #1"
+      - "Priority: Tier 1 — THE Apple Director of AI Research → CMU → Meta VP of Research → Sooth Labs trajectory; direct Apple institutional tie"
+      - "Key hook: Direct Apple connection + Sooth Labs AI agents focus"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: chenyan_xiong
     rank: 2
@@ -118,7 +120,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: genai_llms)"
-      - "Priority: #2"
+      - "Priority: Tier 1 — THE LLM pretraining + IR person at CMU; ex-Microsoft Research; co-founder FLAME"
+      - "Key hook: *ANN-NCE* (ICLR 2021) is the algorithmic foundation of every RAG system I've built"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: graham_neubig
     rank: 3
@@ -144,7 +148,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: genai_llms)"
-      - "Priority: #3"
+      - "Priority: Tier 1 — THE applied NLP/LLM person at CMU; 19,556 citations; OpenHands Chief Scientist"
+      - "Key hook: *Active RAG* (EMNLP 2023) is the most directly relevant paper to my Apple RAG work"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: william_w_cohen
     rank: 4
@@ -170,7 +176,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: genai_llms)"
-      - "Priority: #4"
+      - "Priority: Tier 1 — ex-Google 6 years; *NELL* is the precedent for every modern RAG system"
+      - "Key hook: Direct Google connection + return to CMU in 2024 is a great moment to join"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: eric_xing
     rank: 5
@@ -195,7 +203,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: ml_systems)"
-      - "Priority: #5"
+      - "Priority: Tier 1 — Petuum founder + President of MBZUAI; *K2 Think* and *Jais* are open-source LLMs I want to learn from"
+      - "Key hook: Direct industry traction; administrative load as MBZUAI President"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: zico_kolter
     rank: 6
@@ -220,7 +230,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: ml_systems)"
-      - "Priority: #6"
+      - "Priority: Tier 1 — MLD Department Head; Bosch Chief Scientist; most-cited LLM safety work"
+      - "Key hook: *Universal Adversarial Attacks on Aligned LLMs* (3,094 citations) is the most-cited LLM safety work"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: ameet_talwalkar
     rank: 7
@@ -245,7 +257,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: ml_systems)"
-      - "Priority: #7"
+      - "Priority: Tier 1 — Datadog Chief Scientist; MLlib in Apache Spark; founded MLSys conference"
+      - "Key hook: *MLlib* + *Determined AI* + Datadog is the most applied ML systems career"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: tom_mitchell
     rank: 8
@@ -270,7 +284,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: ml_systems)"
-      - "Priority: #8"
+      - "Priority: Tier 1 — Founders University Professor; founding chair of CMU MLD; *Machine Learning* textbook (80,000+ citations)"
+      - "Key hook: *NELL* is the precedent for every modern RAG system"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: mona_diab
     rank: 9
@@ -296,7 +312,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: genai_llms)"
-      - "Priority: #9"
+      - "Priority: Tier 1 — LTI Director; the most influential applied NLP role at CMU"
+      - "Key hook: Trustworthy AI is the most production-relevant LLM research direction"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: matt_gormley
     rank: 10
@@ -321,7 +339,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: ml_systems)"
-      - "Priority: #10"
+      - "Priority: Tier 1 — Active RAG is the most directly relevant paper to my RAG work"
+      - "Key hook: *Active RAG* (EMNLP 2023) is the foundation of modern RAG systems"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: lei_li
     rank: 11
@@ -347,7 +367,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: genai_llms)"
-      - "Priority: #11"
+      - "Priority: Tier 1 — Junior; FLAME Center; multilingual LLM is a high-energy area"
+      - "Key hook: *FLAME Center* + multilingual LLM is the most under-served LLM direction"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: deva_ramanan
     rank: 12
@@ -372,7 +394,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: computer_vision)"
-      - "Priority: #12"
+      - "Priority: Tier 1 — THE computer vision + COCO person at CMU; CVPR 2027 lead general chair"
+      - "Key hook: *Microsoft COCO* (69,830 citations) is the most-cited CV paper"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: pradeep_ravikumar
     rank: 13
@@ -397,7 +421,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: ml_systems)"
-      - "Priority: #13"
+      - "Priority: Tier 1 — FLAME Center; LLM understanding is the most under-addressed direction"
+      - "Key hook: FLAME Center + neuro-symbolic is the most promising LLM direction"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: aditi_raghunathan
     rank: 14
@@ -422,7 +448,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: ml_systems)"
-      - "Priority: #14"
+      - "Priority: Tier 1 — FLAME Center; junior, actively recruiting"
+      - "Key hook: *SAM* + LLM robustness is the most production-relevant ML direction"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: aviral_kumar
     rank: 15
@@ -447,7 +475,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: ml_systems)"
-      - "Priority: #15"
+      - "Priority: Tier 1 — FLAME Center; junior, actively recruiting"
+      - "Key hook: *RL + Foundation Models* is the most applied modern RL"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: tim_dettmers
     rank: 16
@@ -472,7 +502,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: ml_systems)"
-      - "Priority: #16"
+      - "Priority: Tier 1 — Very junior (joined 2025); *bitsandbytes* is the industry standard for LLM quantization"
+      - "Key hook: New group + industry standard library = best time to join"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: tianqi_chen
     rank: 17
@@ -497,7 +529,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: ml_systems)"
-      - "Priority: #17"
+      - "Priority: Tier 1 — Creator of *XGBoost* (most-cited ML library) and *TVM* (most-used ML compiler)"
+      - "Key hook: XGBoost + TVM is the most applied ML systems career"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: david_andersen
     rank: 18
@@ -522,7 +556,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: systems_distributed)"
-      - "Priority: #18"
+      - "Priority: Tier 2 — *Chord DHT* co-inventor; CMU NSDI legacy"
+      - "Key hook: Chord is foundational to every modern distributed system"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: justine_sherry
     rank: 19
@@ -547,7 +583,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: systems_distributed)"
-      - "Priority: #19"
+      - "Priority: Tier 2 — CMU networking faculty; less direct LLM match"
+      - "Key hook: Datacenter networks + cloud computing is the most production-relevant networking"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: beidi_chen
     rank: 20
@@ -572,21 +610,23 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: ml_systems)"
-      - "Priority: #20"
+      - "Priority: Tier 1 — FLAME Center; junior, recruiting; long context is a hot area"
+      - "Key hook: Hardware algorithms for ML is the most applied systems work"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: manuel_blum
     rank: 21
     tier: 3
     name: "Manuel Blum"
     title: "University Professor Emeritus of Computer Science"
-    email: mblum@cs.cmu.edu
+    email: TBD
     response_likelihood: "Medium"
     alignment_template: se_pl
 
-    subject: ""
+    subject: "(skipped)"
 
     intro: |
-
+      (skipped — see notes) **SKIP** — Manuel Blum is **University Professor Emeritus of Computer Science** (per the dossier). The skip reason: **Emeritus status — no longer actively taking MS students**.
 
     bullets:
 
@@ -594,7 +634,10 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: se_pl)"
-      - "Priority: #21"
+      - "Priority: **SKIP** — Manuel Blum is **University Professor Emeritus of Computer Science** (per the dossier). The skip reason: **Emeritus status — no longer actively taking MS students**."
+      - "Key hook: N/A"
+      - "Send window: N/A"
+      - "**SKIP** — marked skip in CMU_OUTREACH.md (Emeritus / Consulting / etc.)"
 
   - id: christos_faloutsos
     rank: 22
@@ -619,7 +662,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: databases)"
-      - "Priority: #22"
+      - "Priority: Tier 1 — Fredkin Professor + Amazon Scholar + 8 test-of-time awards"
+      - "Key hook: Direct Amazon Scholar connection; CopyCatch fraud detection work"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: gregory_r_ganger
     rank: 23
@@ -644,7 +689,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: systems_distributed)"
-      - "Priority: #23"
+      - "Priority: Tier 1 — PDL Director (25 years) + Google Distinguished Engineer (Jan 2026)"
+      - "Key hook: *Exokernel* (SOSP 1995) is the most influential OS architecture of the 1990s"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: phillip_b_gibbons
     rank: 24
@@ -669,21 +716,23 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: systems_distributed)"
-      - "Priority: #24"
+      - "Priority: Tier 1 — Co-founder of streaming algorithms; 42,500+ citations; ACM Paris Kanellakis Award"
+      - "Key hook: Tracking join sizes (PODS 1999) is the foundational streaming paper"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: garth_a_gibson
     rank: 25
     tier: 3
     name: "Garth A. Gibson"
     title: "Consulting Professor of Computer Science; ex-President & CEO of Vector Institute (Toronto)"
-    email: garth@cmu.edu
+    email: TBD
     response_likelihood: "Medium"
     alignment_template: databases
 
-    subject: ""
+    subject: "(skipped)"
 
     intro: |
-
+      (skipped — see notes) **SKIP** — Garth Gibson is now a **Consulting Professor** and ex-President & CEO of the **Vector Institute in Toronto**. The skip reason: **mostly consulting and Vector-adjacent; not actively taking on CMU MS students from the Pittsburgh campus**.
 
     bullets:
 
@@ -691,7 +740,10 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: databases)"
-      - "Priority: #25"
+      - "Priority: **SKIP** — Garth Gibson is now a **Consulting Professor** and ex-President & CEO of the **Vector Institute in Toronto**. The skip reason: **mostly consulting and Vector-adjacent; not actively taking on CMU MS students from the Pittsburgh campus**."
+      - "Key hook: N/A"
+      - "Send window: N/A"
+      - "**SKIP** — marked skip in CMU_OUTREACH.md (Emeritus / Consulting / etc.)"
 
   - id: david_woodruff
     rank: 26
@@ -716,7 +768,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: ml_systems)"
-      - "Priority: #26"
+      - "Priority: Tier 1 — Simons Investigator; *Sketching* monograph is the textbook"
+      - "Key hook: I implement sketching-based systems at Apple/Amazon; the monograph is the foundation"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: mor_harchol_balter
     rank: 27
@@ -741,7 +795,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: systems_distributed)"
-      - "Priority: #27"
+      - "Priority: Tier 1 — Bruce J. Nelson Professor; *Performance Modeling* textbook; Manuel Blum (Turing laureate) PhD advisor lineage"
+      - "Key hook: Textbook is the graduate course standard; SIGMETRICS Test of Time (2015)"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: marijn_heule
     rank: 28
@@ -767,7 +823,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: se_pl)"
-      - "Priority: #28"
+      - "Priority: Tier 1 — World's leading SAT-solver researcher; *Boolean Pythagorean Triples* (200TB proof)"
+      - "Key hook: SAT + LLM 2025-2026 direction + ICIAM"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: tuomas_sandholm
     rank: 29
@@ -792,7 +850,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: ml_systems)"
-      - "Priority: #29"
+      - "Priority: Tier 1 — Angel Jordan Professor; Libratus + Pluribus; $60B+ combinatorial auctions"
+      - "Key hook: *Libratus* and *Pluribus* (Science 2017, 2019) are the most-impactful game-theoretic AI results"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: andrew_pavlo
     rank: 30
@@ -818,7 +878,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: databases)"
-      - "Priority: #30"
+      - "Priority: Tier 1 — THE database person at CMU; \"Databaseology\" title; Stonebraker/Zdonik lineage"
+      - "Key hook: *Self-Driving DBMS* (1,000+ citations) + *DataFusion* cost model is a direct tie"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: frank_pfenning
     rank: 31
@@ -844,7 +906,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: se_pl)"
-      - "Priority: #31"
+      - "Priority: Tier 1 — Joseph F. Traub Professor; ex-Head of CSD; ACM Fellow (2015); LICS Test of Time 2016"
+      - "Key hook: *Twelf* + *Linear Logical Framework* is foundational"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: todd_c_mowry
     rank: 32
@@ -869,7 +933,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: systems_distributed)"
-      - "Priority: #32"
+      - "Priority: Tier 1 — *Tolerating Latency* (PhD thesis 1994) is the most-cited prefetching work; ex-Director of Intel Research Pittsburgh"
+      - "Key hook: STAMPede + CRDB (with Pavlo) is the modern ML systems + database direction"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: swarun_kumar
     rank: 33
@@ -894,7 +960,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: networking)"
-      - "Priority: #33"
+      - "Priority: Tier 1 — Sprowls Award (best PhD thesis in CS at MIT); SIGBED Early Career Researcher (2021)"
+      - "Key hook: mmWave + low-power (NSDI 2020) is the most-influential modern wireless"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: srinivasan_seshan
     rank: 34
@@ -919,7 +987,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: networking)"
-      - "Priority: #34"
+      - "Priority: Tier 1 — Joseph F. Traub Professor + Department Head, CSD (2018-present)"
+      - "Key hook: *Reducing Handoff Latency* (PhD 1995) is foundational mobile networking"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: bryan_parno
     rank: 35
@@ -945,7 +1015,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: security)"
-      - "Priority: #35"
+      - "Priority: Tier 1 — 2010 ACM Doctoral Dissertation Award; Kavčić-Moura Professor; *Verus* (POPL 2024)"
+      - "Key hook: Verified Rust + verifiable computation is the most-modern formal verification"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: david_brumley
     rank: 36
@@ -971,7 +1043,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: security)"
-      - "Priority: #36"
+      - "Priority: Tier 1 — 2016 DARPA CGC $2M first prize; CEO of Mayhem Security; ex-Director of CyLab"
+      - "Key hook: *Mayhem* is the most-influential autonomous security system"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: maria_florina_nina_balcan
     rank: 37
@@ -996,7 +1070,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: ml_systems)"
-      - "Priority: #37"
+      - "Priority: Tier 1 — Cadence Design Systems Professor; *Agnostic Active Learning* (1,500+ citations); Avrim Blum PhD lineage"
+      - "Key hook: Modern learning theory is the most under-addressed ML direction"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: leman_akoglu
     rank: 38
@@ -1022,7 +1098,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: databases)"
-      - "Priority: #38"
+      - "Priority: Tier 1 — Heinz College Dean's Associate Professor; *OddBall* (1,000+ cites); Christos Faloutsos PhD lineage"
+      - "Key hook: Graph anomaly detection is the most-applied modern data mining"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: jun_yan_zhu
     rank: 39
@@ -1047,7 +1125,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: computer_vision)"
-      - "Priority: #39"
+      - "Priority: Tier 1 — 2023 Packard Fellowship; *CycleGAN* (10,000+ citations) and *Pix2Pix* (12,000+ citations)"
+      - "Key hook: CycleGAN + Pix2Pix are the foundation of generative AI tools at Adobe and NVIDIA"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: ryan_o_donnell
     rank: 40
@@ -1072,7 +1152,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: ml_systems)"
-      - "Priority: #40"
+      - "Priority: Tier 1 — Madhu Sudan (MIT) PhD lineage; *Analysis of Boolean Functions* textbook"
+      - "Key hook: R. Ryan Williams (MIT) advising lineage is the most-influential modern theory"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: keenan_crane
     rank: 41
@@ -1097,7 +1179,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: computer_vision)"
-      - "Priority: #41"
+      - "Priority: Tier 2 — Packard Fellowship; *Geodesics in Heat* (1,000+ citations); currently on sabbatical at Roblox Foundation AI"
+      - "Key hook: *Discrete Differential Geometry* textbook (free PDF) is the standard"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: jonathan_aldrich
     rank: 42
@@ -1123,7 +1207,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: se_pl)"
-      - "Priority: #42"
+      - "Priority: Tier 1 — Director of MSE program; UW (Craig Chambers) PhD lineage; DARPA CSSG member"
+      - "Key hook: Typestate verification is foundational to modern OOP verification"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: karl_crary
     rank: 43
@@ -1149,7 +1235,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: se_pl)"
-      - "Priority: #43"
+      - "Priority: Tier 1 — Director of Doctoral Programs, CSD; Cornell PhD lineage; Pfenning collaboration"
+      - "Key hook: *Type-Theoretic Methodology* (PhD 1998) is foundational"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: vyas_sekar
     rank: 44
@@ -1174,7 +1262,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: networking)"
-      - "Priority: #44"
+      - "Priority: Tier 2 — Tan Family Professor; CyLab co-director of Future of Enterprise Security; RSAC 2026 panelist"
+      - "Key hook: CMU CS PhD → faculty trajectory + enterprise security"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: umut_a_acar
     rank: 45
@@ -1199,7 +1289,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: ml_systems)"
-      - "Priority: #45"
+      - "Priority: Tier 2 — Amazon Scholar; 15-210 instructor; Guy Blelloch (CMU) PhD lineage"
+      - "Key hook: 15-210 is the most-cited CMU course"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: ruben_martins
     rank: 46
@@ -1225,7 +1317,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: se_pl)"
-      - "Priority: #46"
+      - "Priority: Tier 1 — MSCS Program Director; very MS-friendly; sat-group"
+      - "Key hook: MSCS Director role is the most-influential CMU MS program direction"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: james_jim_mccann
     rank: 47
@@ -1250,7 +1344,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: computer_vision)"
-      - "Priority: #47"
+      - "Priority: Tier 2 — Carnegie Mellon Textiles Lab leader; Adobe postdoc; Nancy Pollard (CMU) PhD lineage"
+      - "Key hook: Machine knitting is the most-applied modern creative-tools research"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: giulia_fanti
     rank: 48
@@ -1276,7 +1372,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: security)"
-      - "Priority: #48"
+      - "Priority: Tier 1 — Angel Jordan Associate Professor; Sloan + Intel Rising Star + ACM SIGMETRICS Rising Star; IC3 co-director"
+      - "Key hook: IC3 + Upanzi + CyLab-Africa leadership is the most-prestigious"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: mary_shaw
     rank: 49
@@ -1302,7 +1400,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: se_pl)"
-      - "Priority: #49"
+      - "Priority: Tier 2 — A.J. Perlis University Professor; co-founder of software architecture field; 50+ years on CMU faculty"
+      - "Key hook: *Software Architecture* textbook is the most-cited SE textbook"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: jan_hoffmann
     rank: 50
@@ -1328,7 +1428,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: se_pl)"
-      - "Priority: #50"
+      - "Priority: Tier 1 — *Types with Potential* (PhD thesis 2011); Martin Hofmann (LMU) PhD lineage; Yale FLINT postdoc"
+      - "Key hook: Resource-aware programming is the most-rigorous PL direction"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: david_garlan
     rank: 51
@@ -1354,7 +1456,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: se_pl)"
-      - "Priority: #51"
+      - "Priority: Tier 1 — Co-founder of software architecture field; CMU Outstanding Research Award (2011, with Shaw); 30+ years at CMU"
+      - "Key hook: *Software Architecture* textbook is the most-cited SE textbook"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: seth_copen_goldstein
     rank: 52
@@ -1379,7 +1483,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: systems_distributed)"
-      - "Priority: #52"
+      - "Priority: Tier 2 — *PipeRench* + Phoenix project; UC Berkeley PhD; 30+ years at CMU"
+      - "Key hook: Fast register allocation + reconfigurable computing is the most-modern compilers/architecture"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: khaled_harras
     rank: 53
@@ -1404,7 +1510,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: networking)"
-      - "Priority: #53"
+      - "Priority: Tier 2 — Senior Associate Dean, Faculty at CMU-Q; Director, HBJ Center for CS Education; founder/director of NSL; 120+ publications; 2 decades of research"
+      - "Key hook: Mobile + wireless + IoT is the most-modern networking; CS education is the most-impactful"
+      - "Send window: Tue–Thu morning US Eastern (note: based at CMU-Q, Qatar — adjust for time zone)"
 
   - id: reid_simmons
     rank: 54
@@ -1429,7 +1537,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: ml_systems)"
-      - "Priority: #54"
+      - "Priority: Tier 2 — Director of AI Major; MIT PhD (AI); NASA Mars rover post-doc; AAAI Fellow; 25 PhD students graduated"
+      - "Key hook: AI Major is the most-influential AI education innovation"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: tai_sing_lee
     rank: 55
@@ -1454,7 +1564,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: computer_vision)"
-      - "Priority: #55"
+      - "Priority: Tier 2 — Founder of Active Perception Laboratory (1997); CMU Neuroscience Institute founding member"
+      - "Key hook: *Hierarchical Bayesian Inference* (Lee & Mumford) is foundational for visual cortex computation"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: brandon_lucia
     rank: 56
@@ -1479,7 +1591,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: systems_distributed)"
-      - "Priority: #56"
+      - "Priority: Tier 1 — 2015 Bell Labs Prize; Kavčić-Moura Professor; People of ACM (2017); founder/pioneer of intermittent computing"
+      - "Key hook: *Chain* (SPLASH/OOPSLA 2015) is the foundation of intermittent computing"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: an_l_ada
     rank: 57
@@ -1504,7 +1618,9 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: ml_systems)"
-      - "Priority: #57"
+      - "Priority: Tier 1 — Associate Teaching Professor; co-teaches CS251; very MS-friendly; McGill PhD (Thérien + Hatami)"
+      - "Key hook: CS251 is the most-prestigious CMU theory course"
+      - "Send window: Tue–Thu morning US Eastern"
 
   - id: nihar_b_shah
     rank: 58
@@ -1529,14 +1645,16 @@ professors:
 
     notes:
       - "HAND-TUNED v2 — full body (alignment template: ml_systems)"
-      - "Priority: #58"
+      - "Priority: Tier 1 — JP Morgan + Google + NSF CAREER; David J. Sakrison Memorial Prize (UC Berkeley); MLD + CSD joint"
+      - "Key hook: Peer-review algorithms deployed for tens of thousands of submissions is the most-real-world-impact ML theory"
+      - "Send window: Tue–Thu morning US Eastern"
 
 send_summary:
   total_profs: 58
   tier_1: 4
   tier_2: 6
   tier_3: 48
-  emails_missing: 0
+  emails_missing: 2
   alignment_distribution:
     ml_systems: 19
     se_pl: 9
