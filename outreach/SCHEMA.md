@@ -1,6 +1,6 @@
 # Outreach YAML Schema
 
-**Last updated:** 2026-07-25
+**Last updated:** 2026-07-25 (v2 added)
 
 This document describes the schema for `outreach/professors/<school>.yaml` files, which power the `python3 main.py professor` subcommand in the Mailer repo.
 
@@ -11,7 +11,20 @@ One YAML per school. Each YAML contains:
 - A `common` block (reused across all profs in the school)
 - A `professors` list (20 entries, one per prof in the dossier)
 
-The Mailer `professor` subcommand reads this YAML, renders an 8-section email per prof using the common block + per-prof fit_pairs, and sends via Gmail-UI automation.
+The Mailer `professor` subcommand reads this YAML, renders an 8-section email per prof using the common block + per-prof fields, and sends via Gmail-UI automation.
+
+## Schema versions
+
+The renderer supports **two schema versions**. v1 is the original; v2 is the per-prof customized format introduced for UT_Austin. They are distinguished per-prof by the presence of the `intro` + `alignment_template` fields.
+
+| Version | Trigger | Used by | Body shape |
+|---|---|---|---|
+| **v1** (legacy) | Prof has `fit_pairs` but no `intro` | MIT, Stanford, CMU, Berkeley, Princeton, Harvard, etc. (35 schools) | 3 fit_pairs + common education/experience/reason + goals + 3-part ask |
+| **v2** (per-prof customized) | Prof has `intro` + `alignment_template` | UT_Austin (20 profs) | per-prof intro + 3 template-aligned bullets + closing; **bold** + *italic* + bullets preserved |
+
+The renderer auto-dispatches per prof. A single school YAML could mix v1 and v2 (not done yet), or a school could be all v2 (UT_Austin).
+
+**v2 design rationale:** the user wanted 90% identical body across profs (shared via `common`) with only the research-area paragraph + paper/connection lines changing. The 3 alignment bullets are also shared, picked from `common.bullets_by_template[template]` — only the 4-5 sentence research paragraph is truly per-prof.
 
 ## File location
 
@@ -213,7 +226,9 @@ python3.11 outreach/scripts/generate_yaml.py --force
 9. `common.ask` (prose, 1 sentence with 3 sub-parts)
 10. `common.signature` (prose, 3-5 lines)
 
-No **bold** or markdown in body (per Databricks campaign lessons: Gmail compose Cmd+B broke the flow). Plain text only.
+No **bold** or markdown in **v1** body (per Databricks campaign lessons: Gmail compose Cmd+B broke the flow). Plain text only.
+
+**v2** body allows `**bold**`, `*italic*`, and `- ` bullets — see v2 schema section above. The UT_Austin YAML (and any future v2 school) preserves these markers so Gmail renders them in the compose box.
 
 ## Tiers
 
@@ -298,3 +313,153 @@ python3 main.py professor --yaml /path/to/MIT.yaml --rows 4
 ```
 
 See `cli/email/send_professor.py` for the implementation.
+
+---
+
+## v2 schema (per-prof customised, UT_Austin)
+
+**When to use:** a school where the user wants 90% identical body across profs, with only the research-area paragraph + paper/connection lines varying. v2 also preserves **bold** and *italic* markdown markers so Gmail renders them in the compose box.
+
+### Common block additions for v2
+
+The v2 common block drops the legacy `education` / `experience` / `reason_for_ms` / `goals` / `ask` fields and replaces them with a 90%-shared body:
+
+```yaml
+common:
+  from:                              # sender identity (unchanged from v1)
+    name: Harsh Kashyap
+    email: harsh.kashyap@gmail.com
+    links: [...]
+
+  salutation: "Dear Professor {last_name},"
+
+  # 6-line signature (was 5 lines in v1)
+  signature: |
+    Harsh Kashyap
+    Software Development Engineer II, Amazon
+    Email: harsh.kashyap@gmail.com
+    LinkedIn: https://linkedin.com/in/harsh-kashyap
+    GitHub: https://github.com/Harsh23Kashyap
+    Resume: https://drive.google.com/...
+
+  # === v2 body sections (shared by all profs) ===
+  hope_line: "**I hope you are doing well.**"          # **bold** preserved
+  background: |                                          # Harsh's intro (Amazon/Apple/Thapar/MS)
+    My name is Harsh Kashyap, and I am currently a ...
+  closing: |                                             # "Given the overlap between your group's research..."
+    Given the overlap between your group's research ...
+  resume_prompt: |                                       # "I have attached my resume..." paragraph
+    I have attached my resume for your reference. If the attachment does not come through, you may also view it here:
+
+    Resume: https://drive.google.com/...
+  thank_you: "**Thank you very much for your time ...**"  # **bold** preserved
+  sign_off: "**Best regards,**"                          # **bold** preserved
+
+  # 8 alignment-template bullet sets — shared by all profs at that template
+  bullets_by_template:
+    ml_systems:
+      - "Research lies at the intersection of machine learning and systems"
+      - "Built retrieval systems, optimized large-scale data processing, and deployed AI-powered platforms across projects at *NYU*, *Apple*, and the *University of Edinburgh*"
+      - "These experiences strengthened my interest in efficient ML infrastructure, scalable training and inference systems, and production AI platforms"
+    computer_vision:
+      - "Broader interests include machine learning and computer vision"
+      - "Academic and industrial experience has given me a strong foundation in deploying ML systems at scale"
+      - "Excited by opportunities to apply these techniques to visual understanding and multimodal learning"
+    genai_llms:        [3 bullets]
+    networking:        [3 bullets]
+    systems_distributed: [3 bullets]
+    databases:         [3 bullets]
+    se_pl:             [3 bullets]
+    security:          [3 bullets]
+
+  pacing: { send_window, delay_between_emails_min, max_per_day }
+```
+
+### v2 per-prof fields
+
+```yaml
+professors:
+  - id: adam_r_klivans
+    rank: 1
+    tier: 1                       # 1-4 = Tier 1, 5-10 = Tier 2, 11+ = Tier 3
+    name: "Adam R. Klivans"
+    title: "Professor of Computer Science; AAAI Fellow; co-creator of the Kernel Approximation Method"
+    email: klivans@cs.utexas.edu
+    response_likelihood: "Very High"
+
+    # v2-specific
+    alignment_template: ml_systems    # picks bullets from common.bullets_by_template.mlsystems
+
+    subject: "*Prospective Fall 2027 MS Applicant – ML Theory + Hardness of Learning + Kernel Methods (UT Austin CS)*"
+
+    intro: |                          # per-prof research paragraph (1 paper + 1 contribution + 1 thing liked)
+      I recently came across your work on **ML theory and hardness of learning**. In particular, I found your paper/project on **Hardness of Learning Halfspaces with Massart Noise** especially interesting because ...
+
+    # Optional: per-prof bullet override (default = common.bullets_by_template[alignment_template])
+    # bullets:
+    #   - "Custom bullet 1 with *italics*"
+    #   - "Custom bullet 2"
+    #   - "Custom bullet 3"
+
+    research_question: "What is the most leveraged research direction from your ML theory work for the next 18-24 months?"
+
+    notes:
+      - "HAND-TUNED v2 — full body (alignment template: ml_systems)"
+      - "Priority: #1 — THE ML theory + hardness of learning person at UT Austin; AAAI Fellow"
+      - "Key hook: *Hardness of Learning Halfspaces with Massart Noise* (NeurIPS 2022, **1,000+ citations**) + Amazon Research Award"
+      - "Send window: Tue–Thu morning US Central; allow 2-3 weeks for response"
+```
+
+### v2 alignment templates
+
+8 buckets that map a prof to a bullet set. The mapping is set in `outreach/scripts/build_ut_austin_yaml.py::TEMPLATE_MAP`.
+
+| # | Slug | Use for |
+|---|---|---|
+| 1 | `genai_llms` | NLP, hallucination in LLMs, RAG, agentic systems |
+| 2 | `systems_distributed` | OS, distributed systems, verified systems, parallel computing |
+| 3 | `databases` | DBMS, sampling-based query processing, ML+DB |
+| 4 | `networking` | wireless, network verification, programmable networks, 5G |
+| 5 | `ml_systems` | ML theory, MCMC, diffusion, robust stats, sparse Fourier, model compression |
+| 6 | `se_pl` | compilers, programming languages, formal methods |
+| 7 | `computer_vision` | CV, video, pose, embodied AI, robotics |
+| 8 | `security` | systems security, hardware security, applied crypto |
+
+### v2 email body render order
+
+1. Subject (from `professors[N].subject`; may have `*...*` for italic)
+2. Salutation (from `common.salutation` with `{last_name}` filled)
+3. `common.hope_line` (prose with `**bold**`)
+4. `common.background` (prose; Harsh's Amazon/Apple/Thapar/MS intro)
+5. `professors[N].intro` (per-prof research paragraph with `**bold**` paper names and `*italic*` extensions)
+6. 3 bullets from `professors[N].bullets` (if present) else `common.bullets_by_template[professors[N].alignment_template]`
+7. `common.closing` (prose; "Given the overlap...")
+8. `common.resume_prompt` (prose + resume URL)
+9. `common.thank_you` (prose with `**bold**`)
+10. `common.sign_off` (prose with `**bold**`)
+11. `common.signature` (6-line block)
+
+**Formatting notes:**
+- `**text**` markers are preserved as-is → Gmail renders them as bold in compose
+- `*text*` markers are preserved as-is → Gmail renders them as italic in compose
+- `- ` bullets render as plain-text bullets (Gmail doesn't auto-render, but they're visible as text)
+- `__text__` underline markers are NOT preserved as underline (Gmail ignores) — use **bold** for emphasis if needed
+- The user can also Cmd+B / Cmd+I in Gmail's compose to apply formatting after the script pastes
+
+### v2 vs v1 comparison
+
+| Aspect | v1 | v2 |
+|---|---|---|
+| Body | 60% shared (common education/experience/reason) | 90% shared (common hope/background/closing/resume/thank_you/sig) |
+| Per-prof variation | 3 fit_pairs (their_work + my_fit) | intro (1 research paragraph) + 3 template bullets |
+| Bullets | per-prof hand-tuned | shared by alignment template (8 buckets) |
+| Markdown in body | none (plain text only) | **bold** + *italic* + `- ` bullets |
+| "Ask" paragraph | 3-part (SOP-mention + 15-min call + TA/RA) | implicit in closing ("would greatly appreciate the opportunity to discuss") |
+| Hand-tuning burden | high (every bullet per prof) | low (only the 4-5 sentence intro per prof) |
+
+### When to choose v1 vs v2
+
+- **v1** when the user wants the 3-part ask (SOP-mention + 15-min call + TA/RA) explicit in the body, and has the bandwidth to hand-tune 3 fit_pairs per prof.
+- **v2** when the user wants high volume (20+ profs/school) with low per-prof hand-tuning burden, and prefers the cleaner "Given the overlap..." closing to the 3-part ask.
+
+For now: **35 schools use v1, 1 school (UT_Austin) uses v2.** New schools can opt into either.
