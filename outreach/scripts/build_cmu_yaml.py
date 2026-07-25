@@ -143,9 +143,10 @@ def extract_intro_and_bullets(body: str) -> tuple[str, list[str]]:
     if not m:
         return '', []
     email_body = m.group(1)
-    # Find the Harsh background paragraph (starts with "My name is Harsh Kashyap")
+    # Find the Harsh background paragraph (starts with "My name is Harsh Kashyap").
+    # Allow optional **bold** markers around "MS in Computer Science" and "Fall 2027".
     bg_match = re.search(
-        r'My name is Harsh Kashyap.*?MS in Computer Science program for Fall 2027\.',
+        r'My name is Harsh Kashyap.*?\*?\*MS in Computer Science\*?\* program for \*?\*Fall 2027\*?\*\.',
         email_body, re.DOTALL
     )
     if not bg_match:
@@ -195,9 +196,28 @@ def make_id(name: str) -> str:
     return s
 
 
+def normalize_name(name: str) -> str:
+    """Convert ALL CAPS name to Title Case.
+
+    'RUSLAN SALAKHUTDINOV' -> 'Ruslan Salakhutdinov'
+    'Lei Li' -> 'Lei Li' (unchanged)
+    """
+    if not name:
+        return name
+    alpha = [c for c in name if c.isalpha()]
+    if not alpha:
+        return name
+    upper_count = sum(1 for c in alpha if c.isupper())
+    if upper_count / len(alpha) < 0.8:
+        return name
+    return ' '.join(w.capitalize() for w in name.split())
+
+
 def parse_doc(text: str) -> list[dict]:
     profs = []
     for rank, name, body in split_prof_blocks(text):
+        # Normalize ALL CAPS names
+        name = normalize_name(name.strip())
         raw_email = extract_field(body, 'Email').strip()
         # Detect explicit SKIP in notes (e.g. "**SKIP** — Emeritus / Consulting Prof")
         # Use \n+ to accept either \n (single) or \n\n (double) after **Notes** —
