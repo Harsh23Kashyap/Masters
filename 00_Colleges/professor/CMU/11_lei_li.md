@@ -1,4 +1,4 @@
-# #11 — LEI LI ★★★★
+# #1 — Lei LiLEI LI ★★★★
 
 **Title:** Assistant Professor, Language Technologies Institute
 **Department:** LTI, School of Computer Science, CMU
@@ -10,7 +10,7 @@
 - **University webpage:** https://lti.cs.cmu.edu/
 
 ## 2. Contact
-- **Email:** (LTI faculty directory)
+- **Email:** leili@cs.cmu.edu
 
 ## 3. Research Summary
 Lei Li is an **Assistant Professor at the Language Technologies Institute at CMU**. His research interests are in **Large Language Models, Multilingual NLP, and AI for Science (Drug Discovery, Protein Design)**.

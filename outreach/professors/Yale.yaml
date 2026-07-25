@@ -59,12 +59,12 @@ professors:
   - id: daniel_a__spielman
     rank: 1
     tier: 3
-    name: "DANIEL A. SPIELMAN"
+    name: "Daniel A. Spielman"
     title: "**Sterling Professor of Computer Science, Statistics, and Applied Mathematics** at Yale; **IEEE Fellow**; **ACM Fellow**; **IMU Abacus Medal (formerly Nevanlinna Prize) 2010** (for \"outstanding contributions to mathematics and theoretical computer science\"); **MacArthur Fellowship 2012**; **Gödel Prize 2015** (with Teng); **Fulkerson Prize 2024** (with Teng, Srisupakitch); **PhD MIT 1995** with Michael Sipser"
     email: spielman@cs.yale.edu
     response_likelihood: "**Medium** — he is busy as Sterling Professor; outreach should be brief and focused"
 
-    subject: "SDE @ Apple/Amazon — interested in Daniel Spielman is **THE algorithms, spectral graph theory, and smoothed analysis perso..."
+    subject: "SDE @ Apple/Amazon — interested in Daniel Spielman is THE algorithms, spectral graph theory, and smoothed analysis person ..."
 
     fit_pairs:
       - their_work: "Sterling Professor of CS, Statistics, and Applied Mathematics at Yale — your named chair"
@@ -80,12 +80,12 @@ professors:
   - id: dragomir_radev
     rank: 2
     tier: 2
-    name: "DRAGOMIR RADEV"
+    name: "Dragomir Radev"
     title: "**Professor** of Computer Science at Yale; **co-founder and former co-director of the Yale NLP Lab**; **AAAI Fellow**; **ex-Researcher at IBM TJ Watson**; **PhD University of Belgrade 1994** with D. Vitas"
     email: dragomir.radev@yale.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Dragomir Radev is **THE natural language processing, computational linguistics, and tex..."
+    subject: "SDE @ Apple/Amazon — interested in Dragomir Radev is THE natural language processing, computational linguistics, and text ..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Professor + Yale NLP Lab co-founder + AAAI Fellow + ex-IBM TJ Watson + \"LexRank\" (4,000+ citations) + \"MEAD\" (1,500+ citations) + Amazon Research Award lineage is **THE most direct NLP + summarizati..."
@@ -103,12 +103,12 @@ professors:
   - id: zhong_shao
     rank: 3
     tier: 2
-    name: "ZHONG SHAO"
+    name: "Zhong Shao"
     title: "**Professor** and **Chair of Computer Science** at Yale; **co-creator of the CertiKOS certified OS kernel**; **ACM Fellow** (2017); **PhD MIT 1994** with Zohar Manna"
     email: zhong.shao@yale.edu
     response_likelihood: "**Medium-High** — he is busy as CS Department Chair; outreach should be brief and focused"
 
-    subject: "SDE @ Apple/Amazon — interested in Zhong Shao is **THE certified software, formal verification, and programming languages ..."
+    subject: "SDE @ Apple/Amazon — interested in Zhong Shao is THE certified software, formal verification, and programming languages pe..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Professor + CS Department Chair + ACM Fellow + CertiKOS co-creator + PhD MIT (Manna) + \"CertiKOS\" (500+ citations) + Amazon Research Award lineage is **THE most direct certified software + PL tie at..."
@@ -126,12 +126,12 @@ professors:
   - id: hod_lipson
     rank: 4
     tier: 2
-    name: "HOD LIPSON"
+    name: "Hod Lipson"
     title: "**Professor** of Mechanical Engineering and Computer Science at Yale; **Director of the Creative Machines Lab**; **AAAI Fellow**; **ex-Professor at Cornell** (1998-2015); **PhD MIT 1999** with Rodney Brooks and Michael Erdmann"
     email: hod.lipson@yale.edu
     response_likelihood: "**High** — he is a public-facing AI figure and actively replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Hod Lipson is **THE robotics, AI, and self-replicating machines person at Yale** and on..."
+    subject: "SDE @ Apple/Amazon — interested in Hod Lipson is THE robotics, AI, and self-replicating machines person at Yale and one of..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Professor + Creative Machines Lab Director + AAAI Fellow + ex-Cornell + PhD MIT (Brooks) + \"Autonomous Self-Replicating Machines\" (1,500+ citations) + Amazon Research Award lineage is **THE most dir..."
@@ -149,12 +149,12 @@ professors:
   - id: smita_krishnaswamy
     rank: 5
     tier: 2
-    name: "SMITA KRISHNASWAMY"
+    name: "Smita Krishnaswamy"
     title: "**Professor** of Computer Science (and Statistics) at Yale; **co-director of the Yale Applied Mathematics and Computational Biology Lab**; **Sloan Research Fellowship 2018**; **PhD University of Pennsylvania 2008** with Lyle Ungar"
     email: smita.krishnaswamy@yale.edu
     response_likelihood: "**High** — she actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Smita Krishnaswamy is **THE geometric deep learning and ML for computational biology pe..."
+    subject: "SDE @ Apple/Amazon — interested in Smita Krishnaswamy is THE geometric deep learning and ML for computational biology pers..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Professor + Yale Computational Biology Lab co-director + Sloan 2018 + PhD UPenn (Ungar) + \"PHATE\" (1,500+ citations) + \"MAGIC\" (1,500+ citations) + Amazon Research Award lineage is **THE most direct..."
@@ -172,12 +172,12 @@ professors:
   - id: amin_karbasit
     rank: 6
     tier: 2
-    name: "AMIN KARBASIT"
+    name: "Amin Karbasit"
     title: "**Professor** of Computer Science (and Statistics) at Yale; **co-founder of Cortex Intelligence**; **ex-Researcher at ETH Zurich and IBM Research**; **PhD ETH Zurich 2010** with Andreas Krause"
     email: amin.karbasi@yale.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Amin Karbasi is **THE machine learning theory and combinatorial optimization person at ..."
+    subject: "SDE @ Apple/Amazon — interested in Amin Karbasi is THE machine learning theory and combinatorial optimization person at Ya..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Professor + co-founder Cortex Intelligence + ex-ETH/IBM + PhD ETH (Krause) + \"Submodular Optimization\" + Amazon/IBM Research Awards lineage is **THE most direct ML theory + submodular optimization t..."
@@ -195,12 +195,12 @@ professors:
   - id: ruzica_piskac
     rank: 7
     tier: 2
-    name: "RUZICA PISKAC"
+    name: "Ruzica Piskac"
     title: "**Professor** of Computer Science at Yale; **co-director of the Yale Verified Software Lab**; **NSF CAREER Award**; **Sloan Research Fellowship 2020**; **PhD EPFL 2011** with Viktor Kuncak"
     email: ruzica.piskac@yale.edu
     response_likelihood: "**High** — she actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Ruzica Piskac is **THE software verification, programming languages, and synthesis pers..."
+    subject: "SDE @ Apple/Amazon — interested in Ruzica Piskac is THE software verification, programming languages, and synthesis person..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Professor + Yale Verified Software Lab co-director + NSF CAREER + Sloan 2020 + PhD EPFL (Kuncak) + \"Synthesis of Regular Expressions from Examples\" (500+ citations) + Amazon Research Award lineage i..."
@@ -218,12 +218,12 @@ professors:
   - id: rex_ying
     rank: 8
     tier: 2
-    name: "REX YING"
+    name: "Rex Ying"
     title: "**Assistant Professor** of Computer Science at Yale; **ex-Assistant Professor at Stanford** (2019-2024); **co-founder of Kumo.ai** (acquired); **PhD Stanford 2019** with Jure Leskovec"
     email: rex.ying@yale.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Rex Ying is **THE graph neural networks, knowledge graphs, and geometric deep learning ..."
+    subject: "SDE @ Apple/Amazon — interested in Rex Ying is THE graph neural networks, knowledge graphs, and geometric deep learning pe..."
 
     fit_pairs:
       - their_work: "\"PinSage\" (KDD 2018, with He, Chen, Eksombatchai, Hamilton, Leskovec) — your 2,000+ citation paper (the foundational industrial-scale GNN paper used in Pinterest)"
@@ -241,12 +241,12 @@ professors:
   - id: tal_malkin
     rank: 9
     tier: 2
-    name: "TAL MALKIN"
+    name: "Tal Malkin"
     title: "**Professor** of Computer Science at Yale; **co-director of the Yale Center for Algorithms, Data, and Market Design**; **Sloan Research Fellowship 2008**; **PhD MIT 2001** with Shafi Goldwasser"
     email: tal.malkin@yale.edu
     response_likelihood: "**Medium-High** — she replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Tal Malkin is **THE cryptography, secure computation, and differential privacy person a..."
+    subject: "SDE @ Apple/Amazon — interested in Tal Malkin is THE cryptography, secure computation, and differential privacy person at ..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Professor + Yale Center co-director + Sloan 2008 + PhD MIT (Goldwasser, Turing) + \"Verifiable Random Functions\" (1,500+ citations) + \"Simplified VSS\" (1,000+ citations) + Amazon Research Award linea..."
@@ -264,12 +264,12 @@ professors:
   - id: dana_angluin
     rank: 10
     tier: 3
-    name: "DANA ANGLUIN"
+    name: "Dana Angluin"
     title: "**Professor** of Computer Science at Yale; **Founding Editor of Machine Learning journal**; **PhD University of California, Berkeley 1976** with Michael J. Fischer"
     email: dana.angluin@yale.edu
     response_likelihood: "**Medium** — she is busy with the journal; outreach should be brief and focused"
 
-    subject: "SDE @ Apple/Amazon — interested in Dana Angluin is **THE computational learning theory, inductive inference, and query lea..."
+    subject: "SDE @ Apple/Amazon — interested in Dana Angluin is THE computational learning theory, inductive inference, and query learn..."
 
     fit_pairs:
       - their_work: "\"Distributed Computing\" (foundational) — your work"
@@ -285,12 +285,12 @@ professors:
   - id: theodore_kim
     rank: 11
     tier: 2
-    name: "THEODORE KIM"
+    name: "Theodore Kim"
     title: "**Assistant Professor** of Computer Science at Yale; **co-creator of Pixar's FiztV2 and OpenSubdiv**; **ex-Senior Researcher at Pixar and Industrial Light & Magic**; **PhD UC San Diego 2006** with Henrik Wann Jensen"
     email: theodore.kim@yale.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Theodore Kim is **THE computer graphics, physics-based simulation, and hair simulation ..."
+    subject: "SDE @ Apple/Amazon — interested in Theodore Kim is THE computer graphics, physics-based simulation, and hair simulation pe..."
 
     fit_pairs:
       - their_work: "\"FiztV2\" (Pixar physics engine) — your system (used in Finding Dory, The Good Dinosaur, Coco)"
@@ -308,12 +308,12 @@ professors:
   - id: shuang_zhao
     rank: 12
     tier: 2
-    name: "SHUANG ZHAO"
+    name: "Shuang Zhao"
     title: "**Professor** of Computer Science at Yale; **co-creator of NeRF rendering techniques**; **PhD Cornell 2014** with Kavita Bala"
     email: shuang.zhao@yale.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Shuang Zhao is **THE computer graphics, neural rendering, and differentiable rendering ..."
+    subject: "SDE @ Apple/Amazon — interested in Shuang Zhao is THE computer graphics, neural rendering, and differentiable rendering pe..."
 
     fit_pairs:
       - their_work: "\"NeRF\" (related, co-author of related rendering techniques) — your related work"
@@ -331,12 +331,12 @@ professors:
   - id: fan_lai
     rank: 13
     tier: 2
-    name: "FAN LAI"
+    name: "Fan Lai"
     title: "**Assistant Professor** of Computer Science at Yale; **ex-Assistant Professor at UIUC**; **PhD UIUC 2023** with Indranil Gupta"
     email: fan.lai@yale.edu
     response_likelihood: "**High** — he is new to Yale and actively recruits"
 
-    subject: "SDE @ Apple/Amazon — interested in Fan Lai is **THE systems for ML, ML systems, and machine learning infrastructure person..."
+    subject: "SDE @ Apple/Amazon — interested in Fan Lai is THE systems for ML, ML systems, and machine learning infrastructure person a..."
 
     fit_pairs:
       - their_work: "\"Pathways: Asynchronous Distributed Dataflow for ML\" (OSDI 2022, related) — your related work"
@@ -354,12 +354,12 @@ professors:
   - id: tianshi_li
     rank: 14
     tier: 2
-    name: "TIANSHI LI"
+    name: "Tianshi Li"
     title: "**Assistant Professor** of Computer Science at Yale; **PhD Carnegie Mellon University 2019** with Yiran Chen"
     email: tianshi.li@yale.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Tianshi Li is **THE computer architecture, hardware for ML, and energy-efficient comput..."
+    subject: "SDE @ Apple/Amazon — interested in Tianshi Li is THE computer architecture, hardware for ML, and energy-efficient computin..."
 
     fit_pairs:
       - their_work: "\"ML Accelerator Design\" (ISCA 2021) — your paper"
@@ -377,12 +377,12 @@ professors:
   - id: anurag_anshu
     rank: 15
     tier: 2
-    name: "ANURAG ANSHU"
+    name: "Anurag Anshu"
     title: "**Assistant Professor** of Computer Science at Yale; **PhD University of Waterloo 2019** with David Touchette"
     email: anurag.anshu@yale.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Anurag Anshu is **THE quantum computing, quantum information, and quantum cryptography ..."
+    subject: "SDE @ Apple/Amazon — interested in Anurag Anshu is THE quantum computing, quantum information, and quantum cryptography pe..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Assistant Professor + PhD Waterloo (Touchette) + BSc IIT Kanpur + \"Sample-Optimal Tomography of Quantum States\" (STOC 2018) + \"Quantum Communication Complexity\" (2019) + Amazon Research Award lineag..."
@@ -400,12 +400,12 @@ professors:
   - id: steven_zucker
     rank: 16
     tier: 3
-    name: "STEVEN ZUCKER"
+    name: "Steven Zucker"
     title: "**Professor** of Computer Science (and Applied Mathematics) at Yale; **Director of the Yale Center for Computational Vision and Control**; **PhD University of Maryland 1975** with Azriel Rosenfeld"
     email: steven.zucker@yale.edu
     response_likelihood: "**Medium** — he is busy with the center; outreach should be brief and focused"
 
-    subject: "SDE @ Apple/Amazon — interested in Steven Zucker is **THE computer vision, computational neuroscience, and biological visi..."
+    subject: "SDE @ Apple/Amazon — interested in Steven Zucker is THE computer vision, computational neuroscience, and biological vision..."
 
     fit_pairs:
       - their_work: "Professor of CS and Applied Mathematics at Yale"
@@ -421,12 +421,12 @@ professors:
   - id: yuting__y_t___chen
     rank: 17
     tier: 2
-    name: "YUTING (Y.T.) CHEN"
+    name: "Yuting (y.t.) Chen"
     title: "**Assistant Professor** of Statistics (and Data Science, and Computer Science) at Yale; **PhD University of California, Berkeley 2019** with Martin Wainwright and Adityanand Guntuboyina"
     email: yuting.chen@yale.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Yuting Chen is **THE high-dimensional statistics, nonparametric statistics, and statist..."
+    subject: "SDE @ Apple/Amazon — interested in Yuting Chen is THE high-dimensional statistics, nonparametric statistics, and statistic..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Assistant Professor + PhD Berkeley (Wainwright, Guntuboyina) + BSc Tsinghua + \"Multivariate Convex Regression at Scale\" (2019) + \"Nonparametric Density Estimation\" (2020) + Amazon Research Award lin..."
@@ -444,12 +444,12 @@ professors:
   - id: martin_schultz
     rank: 18
     tier: 3
-    name: "MARTIN SCHULTZ"
+    name: "Martin Schultz"
     title: "**Sterling Professor** of Computer Science (and Applied Mathematics) at Yale; **co-founder of the Yale Applied Mathematics program**; **PhD Stanford 1973** with Joseph Keller"
     email: martin.schultz@yale.edu
     response_likelihood: "**Medium** — he is busy as Sterling Professor; outreach should be brief and focused"
 
-    subject: "SDE @ Apple/Amazon — interested in Martin Schultz is **THE numerical analysis, parallel computing, and scientific computin..."
+    subject: "SDE @ Apple/Amazon — interested in Martin Schultz is THE numerical analysis, parallel computing, and scientific computing ..."
 
     fit_pairs:
       - their_work: "Sterling Professor of CS and Applied Mathematics at Yale — your named chair"
@@ -465,12 +465,12 @@ professors:
   - id: andrew_r__barron
     rank: 19
     tier: 3
-    name: "ANDREW R. BARRON"
+    name: "Andrew R. Barron"
     title: "**Sterling Professor** of Statistics (and Data Science, and Computer Science) at Yale; **PhD Stanford 1985** with Donald Ylvisaker"
     email: andrew.barron@yale.edu
     response_likelihood: "**Medium** — he is busy as Sterling Professor; outreach should be brief and focused"
 
-    subject: "SDE @ Apple/Amazon — interested in Andrew Barron is **THE information theory, statistical learning theory, and approximati..."
+    subject: "SDE @ Apple/Amazon — interested in Andrew Barron is THE information theory, statistical learning theory, and approximation..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Sterling Professor + PhD Stanford (Ylvisaker) + BSc Oregon + \"Universal Approximation Bounds\" (IEEE TIT 1993, 5,000+ citations) + \"The Minimum Description Length Principle\" (1998) + Amazon Research ..."
@@ -486,12 +486,12 @@ professors:
   - id: harrison_zhou
     rank: 20
     tier: 2
-    name: "HARRISON ZHOU"
+    name: "Harrison Zhou"
     title: "**Professor** of Statistics (and Data Science) at Yale; **PhD Yale 2003** with Andrew Barron"
     email: harrison.zhou@yale.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Harrison Zhou is **THE high-dimensional statistics, random matrix theory, and network a..."
+    subject: "SDE @ Apple/Amazon — interested in Harrison Zhou is THE high-dimensional statistics, random matrix theory, and network ana..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Professor + PhD Yale (Barron, Sterling) + BSc Tsinghua + \"Spike and Slab Variable Selection\" (2007 Annals of Statistics) + \"Optimal Rates of Community Detection in Stochastic Block Models\" (2015) + ..."

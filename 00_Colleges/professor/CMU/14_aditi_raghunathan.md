@@ -1,4 +1,4 @@
-# #14 — ADITI RAGHUNATHAN ★★★★
+# #1 — Aditi RaghunathanADITI RAGHUNATHAN ★★★★
 
 **Title:** Assistant Professor, Machine Learning Department
 **Department:** MLD, School of Computer Science, CMU
@@ -11,7 +11,7 @@
 - **FLAME Center** member
 
 ## 2. Contact
-- **Email:** (MLD faculty directory)
+- **Email:** raditi@cmu.edu
 
 ## 3. Research Summary
 Aditi Raghunathan is an **Assistant Professor in the Machine Learning Department at CMU** and a member of the **FLAME Center**. Her research focuses on **algorithms for finetuning foundation models, robustness/reliability, and understanding representation**.

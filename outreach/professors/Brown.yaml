@@ -59,12 +59,12 @@ professors:
   - id: michael_l__littman
     rank: 99
     tier: 3
-    name: "MICHAEL L. LITTMAN"
+    name: "Michael L. Littman"
     title: "**Professor** of Computer Science at Brown University; foundational work on reinforcement learning, AI, multi-agent systems"
     email: mlittman@cs.brown.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Michael Littman is **THE reinforcement learning and AI person at Brown** and one of the..."
+    subject: "SDE @ Apple/Amazon — interested in Michael Littman is THE reinforcement learning and AI person at Brown and one of the mos..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Microsoft, Google, Meta work, in the context of the research direction in this group."
@@ -80,12 +80,12 @@ professors:
   - id: ellie_pavlick
     rank: 99
     tier: 3
-    name: "ELLIE PAVLICK"
+    name: "Ellie Pavlick"
     title: "**Associate Professor** of Computer Science at Brown University; foundational work on NLP, foundation models, language understanding"
     email: epavlick@cs.brown.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Ellie Pavlick is **THE NLP and foundation models person at Brown** and one of the most ..."
+    subject: "SDE @ Apple/Amazon — interested in Ellie Pavlick is THE NLP and foundation models person at Brown and one of the most infl..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, DeepMind, AI2 work, in the context of the research direction in this group."
@@ -101,12 +101,12 @@ professors:
   - id: stefanie_tellex
     rank: 99
     tier: 3
-    name: "STEFANIE TELLEX"
+    name: "Stefanie Tellex"
     title: "**Professor** of Computer Science at Brown University; foundational work on human-robot interaction, robotics, AI"
     email: stellex@cs.brown.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Stefanie Tellex is **THE human-robot interaction and robotics person at Brown** and one..."
+    subject: "SDE @ Apple/Amazon — interested in Stefanie Tellex is THE human-robot interaction and robotics person at Brown and one of ..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Amazon, iRobot work, in the context of the research direction in this group."
@@ -122,12 +122,12 @@ professors:
   - id: ugur_cetintemel
     rank: 99
     tier: 3
-    name: "UGUR CETINTEMEL"
+    name: "Ugur Cetintemel"
     title: "**Professor** of Computer Science at Brown University; foundational work on databases, distributed systems, stream processing"
     email: ugur@cs.brown.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Ugur Cetintemel is **THE databases, distributed systems, and stream processing person a..."
+    subject: "SDE @ Apple/Amazon — interested in Ugur Cetintemel is THE databases, distributed systems, and stream processing person at ..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Twitter, Google, Microsoft work, in the context of the research direction in this group."
@@ -143,12 +143,12 @@ professors:
   - id: shriram_krishnamurthi
     rank: 99
     tier: 3
-    name: "SHRIRAM KRISHNAMURTHI"
+    name: "Shriram Krishnamurthi"
     title: "**Professor** of Computer Science at Brown University; foundational work on programming languages, security, Racket"
     email: sk@cs.brown.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Shriram Krishnamurthi is **THE programming languages, security, and Racket person at Br..."
+    subject: "SDE @ Apple/Amazon — interested in Shriram Krishnamurthi is THE programming languages, security, and Racket person at Brow..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Microsoft, Google, Mozilla work, in the context of the research direction in this group."
@@ -164,12 +164,12 @@ professors:
   - id: maurice_p__herlihy
     rank: 99
     tier: 3
-    name: "MAURICE P. HERLIHY"
+    name: "Maurice P. Herlihy"
     title: "**Professor** of Computer Science at Brown University; foundational work on distributed systems, transactional memory, concurrency"
     email: mph@cs.brown.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Maurice Herlihy is **THE distributed systems, transactional memory, and concurrency per..."
+    subject: "SDE @ Apple/Amazon — interested in Maurice Herlihy is THE distributed systems, transactional memory, and concurrency perso..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Intel, Sun Microsystems, Microsoft work, in the context of the research direction in this group."
@@ -185,12 +185,12 @@ professors:
   - id: james_tompkin
     rank: 99
     tier: 3
-    name: "JAMES TOMPKIN"
+    name: "James Tompkin"
     title: "**Associate Professor** of Computer Science at Brown University; foundational work on computer vision, computer graphics, AI"
     email: jtompkin@cs.brown.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in James Tompkin is **THE computer vision, computer graphics, and neural rendering person ..."
+    subject: "SDE @ Apple/Amazon — interested in James Tompkin is THE computer vision, computer graphics, and neural rendering person at..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Meta work, in the context of the research direction in this group."
@@ -206,12 +206,12 @@ professors:
   - id: daniel_m__roy
     rank: 99
     tier: 3
-    name: "DANIEL M. ROY"
+    name: "Daniel M. Roy"
     title: "**Associate Professor** of Computer Science at Brown University; foundational work on probabilistic ML, Bayesian inference, AI"
     email: droy@cs.brown.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Daniel M. Roy is **THE probabilistic ML, Bayesian inference, and statistical learning t..."
+    subject: "SDE @ Apple/Amazon — interested in Daniel M. Roy is THE probabilistic ML, Bayesian inference, and statistical learning the..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Meta work, in the context of the research direction in this group."
@@ -227,12 +227,12 @@ professors:
   - id: george_konidaris
     rank: 99
     tier: 3
-    name: "GEORGE KONIDARIS"
+    name: "George Konidaris"
     title: "**Associate Professor** of Computer Science at Brown University; foundational work on reinforcement learning, robotics, AI"
     email: gdk@cs.brown.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in George Konidaris is **THE reinforcement learning, robotics, and AI person at Brown** an..."
+    subject: "SDE @ Apple/Amazon — interested in George Konidaris is THE reinforcement learning, robotics, and AI person at Brown and on..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Amazon, iRobot work, in the context of the research direction in this group."
@@ -248,12 +248,12 @@ professors:
   - id: amy_greenwald
     rank: 99
     tier: 3
-    name: "AMY GREENWALD"
+    name: "Amy Greenwald"
     title: "**Associate Professor** of Computer Science at Brown University; foundational work on game theory, multi-agent systems, ML"
     email: amy@cs.brown.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Amy Greenwald is **THE game theory, multi-agent systems, and ML person at Brown** and o..."
+    subject: "SDE @ Apple/Amazon — interested in Amy Greenwald is THE game theory, multi-agent systems, and ML person at Brown and one o..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (IBM, Yahoo!, Microsoft, Google work, in the context of the research direction in this group."
@@ -269,12 +269,12 @@ professors:
   - id: philip_klein
     rank: 99
     tier: 3
-    name: "PHILIP KLEIN"
+    name: "Philip Klein"
     title: "**Professor** of Computer Science at Brown University; foundational work on algorithms, graph theory, optimization"
     email: pnk@cs.brown.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Philip Klein is **THE algorithms, graph theory, and optimization person at Brown** and ..."
+    subject: "SDE @ Apple/Amazon — interested in Philip Klein is THE algorithms, graph theory, and optimization person at Brown and one ..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, IBM work, in the context of the research direction in this group."
@@ -290,12 +290,12 @@ professors:
   - id: jeff_huang
     rank: 99
     tier: 3
-    name: "JEFF HUANG"
+    name: "Jeff Huang"
     title: "**Associate Professor** of Computer Science at Brown University; foundational work on HCI, information retrieval, AI"
     email: jhhuang@cs.brown.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Jeff Huang is **THE HCI, information retrieval, and search engines person at Brown** an..."
+    subject: "SDE @ Apple/Amazon — interested in Jeff Huang is THE HCI, information retrieval, and search engines person at Brown and on..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Microsoft, Google, Yahoo! work, in the context of the research direction in this group."
@@ -311,12 +311,12 @@ professors:
   - id: malte_schwarzkopf
     rank: 99
     tier: 3
-    name: "MALTE SCHWARZKOPF"
+    name: "Malte Schwarzkopf"
     title: "**Assistant Professor** of Computer Science at Brown University; foundational work on distributed systems, operating systems, AI"
     email: malte@cs.brown.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Malte Schwarzkopf is **THE distributed systems, operating systems, and cloud computing ..."
+    subject: "SDE @ Apple/Amazon — interested in Malte Schwarzkopf is THE distributed systems, operating systems, and cloud computing pe..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Amazon, Microsoft work, in the context of the research direction in this group."
@@ -332,12 +332,12 @@ professors:
   - id: tom_doeppner
     rank: 99
     tier: 3
-    name: "TOM DOEPPNER"
+    name: "Tom Doeppner"
     title: "**Senior Lecturer** in Computer Science at Brown University; foundational work on programming languages, operating systems, systems"
     email: twd@cs.brown.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Thomas Doeppner is **THE programming languages, operating systems, and systems person a..."
+    subject: "SDE @ Apple/Amazon — interested in Thomas Doeppner is THE programming languages, operating systems, and systems person at ..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Bell Labs, DEC, IBM work, in the context of the research direction in this group."
@@ -353,12 +353,12 @@ professors:
   - id: david_h__laidlaw
     rank: 99
     tier: 3
-    name: "DAVID H. LAIDLAW"
+    name: "David H. Laidlaw"
     title: "**Professor** of Computer Science at Brown University; foundational work on computer graphics, visualization, AI"
     email: dhl@cs.brown.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in David Laidlaw is **THE computer graphics, visualization, and scientific visualization p..."
+    subject: "SDE @ Apple/Amazon — interested in David Laidlaw is THE computer graphics, visualization, and scientific visualization per..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Mayo Clinic work, in the context of the research direction in this group."
@@ -374,12 +374,12 @@ professors:
   - id: andries_van_dam
     rank: 99
     tier: 3
-    name: "ANDRIES VAN DAM"
+    name: "Andries Van Dam"
     title: "**Thomas J. Watson Jr. University Professor of Technology and Education** and **Professor** of Computer Science at Brown University; founding CS chair; foundational work on computer graphics, hypermedia, AI"
     email: avd@cs.brown.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Andries van Dam (Andy) is **THE computer graphics, hypermedia, and AI person at Brown**..."
+    subject: "SDE @ Apple/Amazon — interested in Andries van Dam (Andy) is THE computer graphics, hypermedia, and AI person at Brown and..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, IBM work, in the context of the research direction in this group."
@@ -395,12 +395,12 @@ professors:
   - id: iris_bahar
     rank: 99
     tier: 3
-    name: "IRIS BAHAR"
+    name: "Iris Bahar"
     title: "**Professor** of Engineering and Computer Science at Brown University; foundational work on computer architecture, energy-efficient computing, AI hardware"
     email: iris@cs.brown.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Iris Bahar is **THE computer architecture, energy-efficient computing, and AI hardware ..."
+    subject: "SDE @ Apple/Amazon — interested in Iris Bahar is THE computer architecture, energy-efficient computing, and AI hardware pe..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (HP, Intel, IBM work, in the context of the research direction in this group."
@@ -416,12 +416,12 @@ professors:
   - id: roberto_tamassia
     rank: 99
     tier: 3
-    name: "ROBERTO TAMASSIA"
+    name: "Roberto Tamassia"
     title: "**Professor** of Computer Science at Brown University; foundational work on algorithms, data structures, security, AI"
     email: rt@cs.brown.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Roberto Tamassia is **THE algorithms, data structures, and security person at Brown** a..."
+    subject: "SDE @ Apple/Amazon — interested in Roberto Tamassia is THE algorithms, data structures, and security person at Brown and o..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (IBM, Microsoft, Google work, in the context of the research direction in this group."
@@ -437,12 +437,12 @@ professors:
   - id: nikhil_krishnaswamy
     rank: 99
     tier: 3
-    name: "NIKHIL KRISHNASWAMY"
+    name: "Nikhil Krishnaswamy"
     title: "**Assistant Professor** of Computer Science at Brown University; foundational work on NLP, knowledge representation, AI"
     email: nkrishna@cs.brown.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Nikhil Krishnaswamy is **THE NLP, knowledge representation, and multi-modal models pers..."
+    subject: "SDE @ Apple/Amazon — interested in Nikhil Krishnaswamy is THE NLP, knowledge representation, and multi-modal models person..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, AI2 work, in the context of the research direction in this group."
@@ -458,12 +458,12 @@ professors:
   - id: john_f__hughes
     rank: 99
     tier: 3
-    name: "JOHN F. HUGHES"
+    name: "John F. Hughes"
     title: "**Professor** of Computer Science at Brown University; foundational work on computer graphics, AI"
     email: jfh@cs.brown.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in John F. Hughes is **THE computer graphics, GPU computing, and AI person at Brown** and ..."
+    subject: "SDE @ Apple/Amazon — interested in John F. Hughes is THE computer graphics, GPU computing, and AI person at Brown and one ..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (NVIDIA, Intel, AMD work, in the context of the research direction in this group."

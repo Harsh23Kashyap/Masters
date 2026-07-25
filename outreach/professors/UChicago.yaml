@@ -59,12 +59,12 @@ professors:
   - id: michael_franklin
     rank: 1
     tier: 2
-    name: "MICHAEL FRANKLIN"
+    name: "Michael Franklin"
     title: "**Professor** of Computer Science at the University of Chicago; co-founder and ex-Director of the AMPLab at UC Berkeley; ex-Researcher at Bell Labs, ex-Professor at UC Berkeley; PhD University of Wisconsin-Madison 1993"
     email: mjfranklin@uchicago.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Michael Franklin is **THE databases, data science, and ML systems person at the Univers..."
+    subject: "SDE @ Apple/Amazon — interested in Michael Franklin is THE databases, data science, and ML systems person at the Universit..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Professor + PhD Wisconsin (DeWitt, ACM Fellow) + ex-Bell Labs + ex-UC Berkeley (22+ years) + Co-founder of AMPLab + Director of UChicago Data Science Institute + \"Spark\" (HotCloud 2010) + \"RDD\" (NSD..."
@@ -82,12 +82,12 @@ professors:
   - id: ben_zhao
     rank: 2
     tier: 2
-    name: "BEN ZHAO"
+    name: "Ben Zhao"
     title: "**Professor** of Computer Science at the University of Chicago; co-creator of the \"SybilLimit\" and \"Baraza\" frameworks; ex-Researcher at Microsoft Research; PhD UC Berkeley 2006 with Dawn Song"
     email: ravenben@cs.uchicago.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Ben Zhao is **THE security, machine learning, and graph mining person at the University..."
+    subject: "SDE @ Apple/Amazon — interested in Ben Zhao is THE security, machine learning, and graph mining person at the University o..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Professor + PhD UC Berkeley (Song, ACM/IEEE Fellow, MacArthur Fellow) + BSc Yale + ex-Microsoft Research + \"SybilLimit\" + \"Baraza\" + Sloan + Amazon Research Award lineage is **THE most direct securi..."
@@ -105,12 +105,12 @@ professors:
   - id: rebecca_willett
     rank: 3
     tier: 2
-    name: "REBECCA WILLETT"
+    name: "Rebecca Willett"
     title: "**Professor** of Statistics and Computer Science at the University of Chicago; co-creator of the \"Neumann Analysis\" framework for neural networks; ex-Professor at University of Wisconsin-Madison; PhD MIT 2005"
     email: willett@uchicago.edu
     response_likelihood: "**High** — she actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Rebecca Willett is **THE machine learning, signal processing, and computational imaging..."
+    subject: "SDE @ Apple/Amazon — interested in Rebecca Willett is THE machine learning, signal processing, and computational imaging p..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Professor + PhD MIT (Nowak, IEEE Fellow) + BSc U Oklahoma + ex-Los Alamos + ex-U Wisconsin + \"Neumann Analysis\" + Sloan + IEEE Fellow 2014 + IMS Fellow + Amazon Research Award lineage is **THE most ..."
@@ -128,12 +128,12 @@ professors:
   - id: l_szl__babai
     rank: 4
     tier: 2
-    name: "LÁSZLÓ BABAI"
+    name: "László Babai"
     title: "**Professor** of Computer Science and Mathematics at the University of Chicago; co-creator of the **quasi-polynomial time algorithm for Graph Isomorphism** (2016); ACM Fellow; ex-Professor at Eötvös Loránd University"
     email: laci@cs.uchicago.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in László Babai is **THE theoretical computer science, graph isomorphism, and complexity t..."
+    subject: "SDE @ Apple/Amazon — interested in László Babai is THE theoretical computer science, graph isomorphism, and complexity the..."
 
     fit_pairs:
       - their_work: "\"Interactive Proof Systems\" (with Goldwasser, Micali) — your foundational IP=ZKP MIP=NEXP work"
@@ -151,12 +151,12 @@ professors:
   - id: mahesh_viswanathan
     rank: 5
     tier: 2
-    name: "MAHESH VISWANATHAN"
+    name: "Mahesh Viswanathan"
     title: "**Professor** of Computer Science at the University of Chicago; co-creator of foundational verification and model checking work; PhD Carnegie Mellon University 1997 with Edmund Clarke (Turing Award 2007)"
     email: vmahesh@cs.uchicago.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Mahesh Viswanathan is **THE formal verification, model checking, and cyber-physical sys..."
+    subject: "SDE @ Apple/Amazon — interested in Mahesh Viswanathan is THE formal verification, model checking, and cyber-physical syste..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Professor + PhD CMU (Clarke, Turing Award 2007) + BTech IIT Bombay + ex-Bell Labs + ex-UIUC + \"Model Checking\" + Sloan + Amazon Research Award + Intel Research Award lineage is **THE most direct ver..."
@@ -174,12 +174,12 @@ professors:
   - id: nick_harvey
     rank: 6
     tier: 2
-    name: "NICK HARVEY"
+    name: "Nick Harvey"
     title: "**Associate Professor** of Computer Science at the University of Chicago; co-creator of foundational optimization and theoretical computer science work; ex-Researcher at Microsoft Research; PhD MIT 2008 with Santosh Vempala"
     email: nickharvey@uchicago.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Nick Harvey is **THE theoretical computer science, optimization, and randomized algorit..."
+    subject: "SDE @ Apple/Amazon — interested in Nick Harvey is THE theoretical computer science, optimization, and randomized algorithm..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Associate Professor + PhD MIT (Vempala, ACM Fellow) + BSc Waterloo + ex-Microsoft Research + ex-Waterloo + \"Optimization\" + \"Randomized Algorithms\" + Sloan + NSF CAREER + Amazon Research Award linea..."
@@ -197,12 +197,12 @@ professors:
   - id: risi_kondor
     rank: 7
     tier: 2
-    name: "RISI KONDOR"
+    name: "Risi Kondor"
     title: "**Associate Professor** of Computer Science and Statistics at the University of Chicago; co-creator of the foundational \"Covariant Compositional Networks (CCN)\" and the \"Clebsch-Gordan Networks\"; PhD Carnegie Mellon University 2007"
     email: risi@uchicago.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Risi Kondor is **THE machine learning, kernel methods, and equivariant neural networks ..."
+    subject: "SDE @ Apple/Amazon — interested in Risi Kondor is THE machine learning, kernel methods, and equivariant neural networks pe..."
 
     fit_pairs:
       - their_work: "Ex-Researcher at the Institute for Advanced Study, Princeton (2010-2012) — your prior position"
@@ -220,12 +220,12 @@ professors:
   - id: lev_reyzin
     rank: 8
     tier: 2
-    name: "LEV REYZIN"
+    name: "Lev Reyzin"
     title: "**Associate Professor** of Computer Science at the University of Chicago; co-creator of foundational machine learning theory work; ex-Researcher at Yahoo! Labs; PhD Yale 2009"
     email: reyzin@cs.uchicago.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Lev Reyzin is **THE machine learning theory, computational learning theory, and query l..."
+    subject: "SDE @ Apple/Amazon — interested in Lev Reyzin is THE machine learning theory, computational learning theory, and query lea..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Associate Professor + PhD Yale (Angluin) + BSc Princeton + ex-Yahoo! Labs + ex-Georgia State + \"Boosting\" + \"Decision Trees\" + Sloan + NSF CAREER + Amazon Research Award lineage is **THE most direct..."
@@ -243,12 +243,12 @@ professors:
   - id: ioan_raicu
     rank: 9
     tier: 2
-    name: "IOAN RAICU"
+    name: "Ioan Raicu"
     title: "**Associate Professor** of Computer Science at the University of Chicago; co-creator of foundational distributed systems and data-intensive computing work; ex-Researcher at IBM TJ Watson Research Center; PhD Carnegie Mellon University 2008"
     email: iraicu@cs.uchicago.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Ioan Raicu is **THE distributed systems, data-intensive computing, and cloud computing ..."
+    subject: "SDE @ Apple/Amazon — interested in Ioan Raicu is THE distributed systems, data-intensive computing, and cloud computing pe..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Associate Professor + PhD CMU (Szalay, ACM Fellow) + BSc UW-Milwaukee + ex-IBM TJ Watson + ex-IIT + \"Data-Intensive Computing\" + \"Distributed Systems\" + NSF CAREER + Amazon Research Award lineage is..."
@@ -266,12 +266,12 @@ professors:
   - id: sanjay_krishnan
     rank: 10
     tier: 2
-    name: "SANJAY KRISHNAN"
+    name: "Sanjay Krishnan"
     title: "**Assistant Professor** of Computer Science at the University of Chicago; co-creator of foundational databases and ML for systems work; ex-Researcher at Microsoft Research; PhD Carnegie Mellon University 2016"
     email: skrishnan@cs.uchicago.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Sanjay Krishnan is **THE databases, ML for systems, and learned data structures person ..."
+    subject: "SDE @ Apple/Amazon — interested in Sanjay Krishnan is THE databases, ML for systems, and learned data structures person at..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Assistant Professor + PhD CMU (Faloutsos, ACM Fellow) + BSc UC Berkeley + ex-Microsoft Research + ex-Google + \"ML for Systems\" + \"Learned Data Structures\" + NSF CAREER + Amazon Research Award lineag..."
@@ -289,12 +289,12 @@ professors:
   - id: blase_ur
     rank: 11
     tier: 2
-    name: "BLASE UR"
+    name: "Blase Ur"
     title: "**Associate Professor** of Computer Science at the University of Chicago; co-creator of foundational usable security and privacy work; PhD Carnegie Mellon University 2015"
     email: blase@uchicago.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Blase Ur is **THE usable security, privacy, and IoT security person at the University o..."
+    subject: "SDE @ Apple/Amazon — interested in Blase Ur is THE usable security, privacy, and IoT security person at the University of ..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Associate Professor + PhD CMU (Cranor, ACM/IEEE Fellow) + BSc CMU + ex-CMU + \"Usable Security\" + \"Dark Patterns\" + Sloan + NSF CAREER + Amazon Research Award lineage is **THE most direct usable secu..."
@@ -312,12 +312,12 @@ professors:
   - id: junchen_jiang
     rank: 12
     tier: 2
-    name: "JUNCHEN JIANG"
+    name: "Junchen Jiang"
     title: "**Assistant Professor** of Computer Science at the University of Chicago; co-creator of foundational networking and video streaming work; ex-Researcher at Microsoft Research; PhD Carnegie Mellon University 2017"
     email: junchen@uchicago.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Junchen Jiang is **THE networking, video streaming, and network measurement person at t..."
+    subject: "SDE @ Apple/Amazon — interested in Junchen Jiang is THE networking, video streaming, and network measurement person at the..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Assistant Professor + PhD CMU (Sekar) + BSc Tsinghua + ex-Microsoft Research + ex-Google + \"ABR (Adaptive Bitrate) Streaming\" + \"Video Streaming\" + Amazon Research Award + Cisco Research Award linea..."
@@ -335,12 +335,12 @@ professors:
   - id: ian_foster
     rank: 13
     tier: 2
-    name: "IAN FOSTER"
+    name: "Ian Foster"
     title: "**Professor** of Computer Science at the University of Chicago; **Distinguished Fellow** at Argonne National Laboratory; co-creator of foundational grid computing and distributed systems work; ex-Director of the Computation Institute at UChicago and ANL; PhD Imperial College London 1988"
     email: foster@cs.uchicago.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Ian Foster is **THE distributed systems, grid computing, and scientific computing perso..."
+    subject: "SDE @ Apple/Amazon — interested in Ian Foster is THE distributed systems, grid computing, and scientific computing person ..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Professor + Distinguished Fellow at ANL + PhD Imperial College London + BSc Auckland + ex-ANL + ex-Director of Computation Institute at UChicago and ANL + \"The Grid\" (1998) + \"Globus Toolkit\" + ACM ..."
@@ -358,12 +358,12 @@ professors:
   - id: john_reppy
     rank: 14
     tier: 2
-    name: "JOHN REPPY"
+    name: "John Reppy"
     title: "**Professor** of Computer Science at the University of Chicago; co-creator of foundational Standard ML of New Jersey and the Cyclone programming language; ex-Researcher at Bell Labs; PhD University of Illinois Urbana-Champaign 1990"
     email: jhr@cs.uchicago.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in John Reppy is **THE programming languages, compilers, and Standard ML person at the Uni..."
+    subject: "SDE @ Apple/Amazon — interested in John Reppy is THE programming languages, compilers, and Standard ML person at the Unive..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Professor + PhD UIUC (Appel) + BSc Wisconsin-Madison + ex-Bell Labs + ex-Yale + \"SML/NJ\" + \"Cyclone\" + \"CML\" + Amazon Research Award + IBM Research Award lineage is **THE most direct PL + compilers ..."
@@ -381,12 +381,12 @@ professors:
   - id: aaron_elmore
     rank: 15
     tier: 2
-    name: "AARON ELMORE"
+    name: "Aaron Elmore"
     title: "**Associate Professor** of Computer Science at the University of Chicago; co-creator of foundational elastic database and cloud database work; PhD MIT 2015 with Samuel Madden"
     email: aaronelmore@cs.uchicago.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Aaron Elmore is **THE databases, cloud databases, and elastic database person at the Un..."
+    subject: "SDE @ Apple/Amazon — interested in Aaron Elmore is THE databases, cloud databases, and elastic database person at the Univ..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Associate Professor + PhD MIT (Madden, ACM Fellow) + BSc U Washington + ex-Google (Spanner team) + \"Cloud Database\" + \"Elastic Database\" + NSF CAREER + Amazon Research Award lineage is **THE most di..."
@@ -404,12 +404,12 @@ professors:
   - id: rick_stevens
     rank: 16
     tier: 2
-    name: "RICK STEVENS"
+    name: "Rick Stevens"
     title: "**Professor** of Computer Science at the University of Chicago; **Associate Director** at Argonne National Laboratory for the Computing, Environment and Life Sciences (CELS) Directorate; co-creator of foundational exascale computing and computational science work; ex-Researcher at Argonne National Laboratory; PhD University of Illinois 1992"
     email: stevens@anl.gov
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Rick Stevens is **THE exascale computing, computational science, and ML for science per..."
+    subject: "SDE @ Apple/Amazon — interested in Rick Stevens is THE exascale computing, computational science, and ML for science perso..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Professor + Associate Director at ANL for the CELS Directorate + PhD UIUC (Smarr) + BSc UW-Milwaukee + ex-ANL + \"Exascale Computing\" + \"Aurora exascale supercomputer at ANL\" + \"LLM for Science\" + AC..."
@@ -427,12 +427,12 @@ professors:
   - id: stuart_kurtz
     rank: 17
     tier: 3
-    name: "STUART KURTZ"
+    name: "Stuart Kurtz"
     title: "**Professor** of Computer Science at the University of Chicago; co-creator of foundational algorithms and complexity theory work; ex-Professor at the University of Chicago (continuously); PhD Yale University 1974"
     email: stuart@cs.uchicago.edu
     response_likelihood: "**Moderate** — he is more selective but replies to well-researched emails from serious candidates"
 
-    subject: "SDE @ Apple/Amazon — interested in Stuart Kurtz is **THE algorithms, complexity theory, and computational genomics person ..."
+    subject: "SDE @ Apple/Amazon — interested in Stuart Kurtz is THE algorithms, complexity theory, and computational genomics person at..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Professor + PhD Yale (Rogers) + BSc UC Berkeley + ex-UChicago Postdoc + 50+ years at UChicago + \"Algorithms\" + \"Computational Genomics\" + Sloan + Amazon Research Award lineage is **THE most direct t..."
@@ -448,12 +448,12 @@ professors:
   - id: kyle_chard
     rank: 18
     tier: 2
-    name: "KYLE CHARD"
+    name: "Kyle Chard"
     title: "**Research Associate Professor** of Computer Science at the University of Chicago; co-creator of foundational distributed computing and serverless computing work; ex-Researcher at Argonne National Laboratory; PhD Victoria University of Wellington 2013"
     email: chard@uchicago.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Kyle Chard is **THE distributed computing, serverless computing, and scientific computi..."
+    subject: "SDE @ Apple/Amazon — interested in Kyle Chard is THE distributed computing, serverless computing, and scientific computing..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Research Associate Professor + Argonne National Laboratory + PhD Victoria U of Wellington + BSc U Otago + ex-U Sydney + ex-ANL + \"Serverless Computing\" + \"Data Lakes\" + Amazon Research Award + IBM R..."
@@ -471,12 +471,12 @@ professors:
   - id: daniel_nicolae
     rank: 19
     tier: 2
-    name: "DANIEL NICOLAE"
+    name: "Daniel Nicolae"
     title: "**Professor** of Statistics and Human Genetics at the University of Chicago; co-creator of foundational statistical genetics and bioinformatics work; ex-Researcher at the University of Chicago; PhD University of Chicago 1999"
     email: nicolae@uchicago.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Daniel Nicolae is **THE statistical genetics, bioinformatics, and human genetics person..."
+    subject: "SDE @ Apple/Amazon — interested in Daniel Nicolae is THE statistical genetics, bioinformatics, and human genetics person a..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Professor + PhD UChicago + BSc Bucharest + ex-Celera Genomics (Human Genome Project) + \"Statistical Genetics\" + \"Multiple Testing\" + NIH (NHGRI, NIGMS) + Amazon Research Award lineage is **THE most ..."
@@ -494,12 +494,12 @@ professors:
   - id: yali_amit
     rank: 20
     tier: 2
-    name: "YALI AMIT"
+    name: "Yali Amit"
     title: "**Professor** of Statistics and Computer Science at the University of Chicago; co-creator of foundational computational neuroscience and machine learning work; PhD Hebrew University 1985"
     email: amit@marx.uchicago.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Yali Amit is **THE computational neuroscience, machine learning, and neural networks pe..."
+    subject: "SDE @ Apple/Amazon — interested in Yali Amit is THE computational neuroscience, machine learning, and neural networks pers..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Professor + PhD Hebrew U + BSc Hebrew U + ex-UChicago Postdoc + ex-Bell Labs + ex-Brown + ex-Hebrew U + 25+ years at UChicago + \"Perceptrons\" (expanded edition, 1997, MIT Press) + \"Attention Models\"..."

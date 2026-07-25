@@ -1,4 +1,4 @@
-# #16 — TIM DETTMERS ★★★★½
+# #1 — Tim DettmersTIM DETTMERS ★★★★½
 
 **Title:** Assistant Professor, Machine Learning Department / Computer Science Department
 **Department:** MLD/CSD, School of Computer Science, CMU
@@ -11,7 +11,7 @@
 - **FLAME Center** member
 
 ## 2. Contact
-- **Email:** (CMU MLD/CSD directory)
+- **Email:** dettmers@cmu.edu
 
 ## 3. Research Summary
 Tim Dettmers joined CMU MLD/CSD as an **Assistant Professor in 2025**. His research focuses on **sparse training and inference, low-bit quantization of LLMs, agent systems, and agents for science**.

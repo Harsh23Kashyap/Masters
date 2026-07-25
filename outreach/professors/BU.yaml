@@ -59,12 +59,12 @@ professors:
   - id: azer_bestavros
     rank: 99
     tier: 3
-    name: "AZER BESTAVROS"
+    name: "Azer Bestavros"
     title: "**Professor** of Computer Science at Boston University; foundational work on distributed systems, networking, AI"
     email: bestavros@bu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Azer Bestavros is **THE distributed systems, networking, and cloud computing person at ..."
+    subject: "SDE @ Apple/Amazon — interested in Azer Bestavros is THE distributed systems, networking, and cloud computing person at BU..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Amazon work, in the context of the research direction in this group."
@@ -80,12 +80,12 @@ professors:
   - id: venkatesh_saligrama
     rank: 99
     tier: 3
-    name: "VENKATESH SALIGRAMA"
+    name: "Venkatesh Saligrama"
     title: "**Professor** of Computer Science and Electrical and Computer Engineering at Boston University; foundational work on machine learning, AI"
     email: saligrama@bu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Venkatesh Saligrama is **THE machine learning, computer vision, and statistical learnin..."
+    subject: "SDE @ Apple/Amazon — interested in Venkatesh Saligrama is THE machine learning, computer vision, and statistical learning ..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Meta work, in the context of the research direction in this group."
@@ -101,12 +101,12 @@ professors:
   - id: mark_crovella
     rank: 99
     tier: 3
-    name: "MARK CROVELLA"
+    name: "Mark Crovella"
     title: "**Professor** of Computer Science at Boston University; foundational work on networking, systems, AI"
     email: crovella@bu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Mark Crovella is **THE networking, systems, and web systems person at BU** and one of t..."
+    subject: "SDE @ Apple/Amazon — interested in Mark Crovella is THE networking, systems, and web systems person at BU and one of the m..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Meta work, in the context of the research direction in this group."
@@ -122,12 +122,12 @@ professors:
   - id: kate_saenko
     rank: 99
     tier: 3
-    name: "KATE SAENKO"
+    name: "Kate Saenko"
     title: "**Professor** of Computer Science at Boston University; foundational work on computer vision, multi-modal ML, AI"
     email: saenko@bu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Kate Saenko is **THE computer vision, multi-modal ML, and vision-language models person..."
+    subject: "SDE @ Apple/Amazon — interested in Kate Saenko is THE computer vision, multi-modal ML, and vision-language models person a..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Meta work, in the context of the research direction in this group."
@@ -143,12 +143,12 @@ professors:
   - id: stan_sclaroff
     rank: 99
     tier: 3
-    name: "STAN SCLAROFF"
+    name: "Stan Sclaroff"
     title: "**Professor** of Computer Science at Boston University; foundational work on computer vision, AI"
     email: sclaroff@bu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Stan Sclaroff is **THE computer vision, visual tracking, and video surveillance person ..."
+    subject: "SDE @ Apple/Amazon — interested in Stan Sclaroff is THE computer vision, visual tracking, and video surveillance person at..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Meta work, in the context of the research direction in this group."
@@ -164,12 +164,12 @@ professors:
   - id: francesco_orabona
     rank: 99
     tier: 3
-    name: "FRANCESCO ORABONA"
+    name: "Francesco Orabona"
     title: "**Associate Professor** of Computer Science at Boston University; foundational work on machine learning theory, optimization, AI"
     email: francesco@orabona.com
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Francesco Orabona is **THE machine learning theory, online learning, and optimization p..."
+    subject: "SDE @ Apple/Amazon — interested in Francesco Orabona is THE machine learning theory, online learning, and optimization per..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Meta work, in the context of the research direction in this group."
@@ -185,12 +185,12 @@ professors:
   - id: emily_whiting
     rank: 99
     tier: 3
-    name: "EMILY WHITING"
+    name: "Emily Whiting"
     title: "**Associate Professor** of Computer Science at Boston University; foundational work on computer graphics, AI"
     email: whiting@bu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Emily Whiting is **THE computer graphics, animation, and geometry processing person at ..."
+    subject: "SDE @ Apple/Amazon — interested in Emily Whiting is THE computer graphics, animation, and geometry processing person at BU..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Meta, Disney work, in the context of the research direction in this group."
@@ -206,12 +206,12 @@ professors:
   - id: john_w__byers
     rank: 99
     tier: 3
-    name: "JOHN W. BYERS"
+    name: "John W. Byers"
     title: "**Professor** of Computer Science at Boston University; foundational work on systems, distributed systems, networking, AI"
     email: byers@bu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in John W. Byers is **THE systems, distributed systems, and networking person at BU** and ..."
+    subject: "SDE @ Apple/Amazon — interested in John W. Byers is THE systems, distributed systems, and networking person at BU and one ..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Meta work, in the context of the research direction in this group."
@@ -227,12 +227,12 @@ professors:
   - id: evimaria_terzi
     rank: 99
     tier: 3
-    name: "EVIMARIA TERZI"
+    name: "Evimaria Terzi"
     title: "**Professor** of Computer Science at Boston University; foundational work on data mining, social networks, AI"
     email: evimaria@bu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Evimaria Terzi is **THE data mining, social networks, and recommendation systems person..."
+    subject: "SDE @ Apple/Amazon — interested in Evimaria Terzi is THE data mining, social networks, and recommendation systems person a..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Meta, IBM work, in the context of the research direction in this group."
@@ -248,12 +248,12 @@ professors:
   - id: george_kollios
     rank: 99
     tier: 3
-    name: "GEORGE KOLLIOS"
+    name: "George Kollios"
     title: "**Professor** of Computer Science at Boston University; foundational work on databases, data management, AI"
     email: kollios@bu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in George Kollios is **THE databases, data management, and query optimization person at BU..."
+    subject: "SDE @ Apple/Amazon — interested in George Kollios is THE databases, data management, and query optimization person at BU a..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Meta work, in the context of the research direction in this group."
@@ -269,12 +269,12 @@ professors:
   - id: charalampos__babis__tsourakakis
     rank: 99
     tier: 3
-    name: "CHARALAMPOS (BABIS) TSOURAKAKIS"
+    name: "Charalampos (babis) Tsourakakis"
     title: "**Associate Professor** of Computer Science at Boston University; foundational work on graph mining, data mining, AI"
     email: tsourakakis@bu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Charalampos (Babis) Tsourakakis is **THE graph mining, data mining, and social networks..."
+    subject: "SDE @ Apple/Amazon — interested in Charalampos (Babis) Tsourakakis is THE graph mining, data mining, and social networks p..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Meta, Yahoo! work, in the context of the research direction in this group."
@@ -290,12 +290,12 @@ professors:
   - id: brian_kulis
     rank: 99
     tier: 3
-    name: "BRIAN KULIS"
+    name: "Brian Kulis"
     title: "**Associate Professor** of Computer Science at Boston University; foundational work on machine learning, AI"
     email: bkulis@bu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Brian Kulis is **THE machine learning, kernel methods, and AI person at BU** and one of..."
+    subject: "SDE @ Apple/Amazon — interested in Brian Kulis is THE machine learning, kernel methods, and AI person at BU and one of the..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Intel, Meta work, in the context of the research direction in this group."
@@ -311,12 +311,12 @@ professors:
   - id: steven_homer
     rank: 99
     tier: 3
-    name: "STEVEN HOMER"
+    name: "Steven Homer"
     title: "**Professor** of Computer Science at Boston University; foundational work on theory, computational complexity, AI"
     email: homer@bu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Steven Homer is **THE theory, computational complexity, and structural complexity perso..."
+    subject: "SDE @ Apple/Amazon — interested in Steven Homer is THE theory, computational complexity, and structural complexity person ..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, IBM work, in the context of the research direction in this group."
@@ -332,12 +332,12 @@ professors:
   - id: orran_krieger
     rank: 99
     tier: 3
-    name: "ORRAN KRIEGER"
+    name: "Orran Krieger"
     title: "**Associate Professor** of Computer Science at Boston University; foundational work on systems, distributed systems, AI"
     email: okrieger@bu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Orran Krieger is **THE systems, distributed systems, and cloud computing person at BU**..."
+    subject: "SDE @ Apple/Amazon — interested in Orran Krieger is THE systems, distributed systems, and cloud computing person at BU and..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, IBM work, in the context of the research direction in this group."
@@ -353,12 +353,12 @@ professors:
   - id: abraham__abraham__matta
     rank: 99
     tier: 3
-    name: "ABRAHAM (ABRAHAM) MATTA"
+    name: "Abraham (abraham) Matta"
     title: "**Professor** of Computer Science at Boston University; foundational work on networking, distributed systems, AI"
     email: matta@bu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Abraham (Abraham) Matta is **THE networking, distributed systems, and wireless networks..."
+    subject: "SDE @ Apple/Amazon — interested in Abraham (Abraham) Matta is THE networking, distributed systems, and wireless networks p..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Cisco work, in the context of the research direction in this group."
@@ -374,12 +374,12 @@ professors:
   - id: jonathan_appavoo
     rank: 99
     tier: 3
-    name: "JONATHAN APPAVOO"
+    name: "Jonathan Appavoo"
     title: "**Associate Professor** of Computer Science at Boston University; foundational work on systems, OS, distributed systems, AI"
     email: jappavoo@bu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Jonathan Appavoo is **THE systems, OS, distributed systems, and virtualization person a..."
+    subject: "SDE @ Apple/Amazon — interested in Jonathan Appavoo is THE systems, OS, distributed systems, and virtualization person at ..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, IBM work, in the context of the research direction in this group."
@@ -395,12 +395,12 @@ professors:
   - id: manuel_egele
     rank: 99
     tier: 3
-    name: "MANUEL EGELE"
+    name: "Manuel Egele"
     title: "**Associate Professor** of Computer Science at Boston University; foundational work on security, systems security, AI"
     email: megele@bu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Manuel Egele is **THE security, systems security, and mobile security person at BU** an..."
+    subject: "SDE @ Apple/Amazon — interested in Manuel Egele is THE security, systems security, and mobile security person at BU and on..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Cisco work, in the context of the research direction in this group."
@@ -416,12 +416,12 @@ professors:
   - id: mayank_varia
     rank: 99
     tier: 3
-    name: "MAYANK VARIA"
+    name: "Mayank Varia"
     title: "**Associate Professor** of Computer Science at Boston University; foundational work on security, cryptography, AI"
     email: varia@bu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Mayank Varia is **THE security, cryptography, and multi-party computation person at BU*..."
+    subject: "SDE @ Apple/Amazon — interested in Mayank Varia is THE security, cryptography, and multi-party computation person at BU an..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, IBM work, in the context of the research direction in this group."
@@ -437,12 +437,12 @@ professors:
   - id: gianluca_stringhini
     rank: 99
     tier: 3
-    name: "GIANLUCA STRINGHINI"
+    name: "Gianluca Stringhini"
     title: "**Associate Professor** of Computer Science at Boston University; foundational work on security, social networks, AI"
     email: gianluca@bu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Gianluca Stringhini is **THE security, social networks, and adversarial ML person at BU..."
+    subject: "SDE @ Apple/Amazon — interested in Gianluca Stringhini is THE security, social networks, and adversarial ML person at BU a..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Meta work, in the context of the research direction in this group."
@@ -458,12 +458,12 @@ professors:
   - id: fatemeh_nargesian
     rank: 99
     tier: 3
-    name: "FATEMEH NARGESIAN"
+    name: "Fatemeh Nargesian"
     title: "**Assistant Professor** of Computer Science at Boston University; foundational work on databases, data integration, AI"
     email: fatemeh@bu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Fatemeh Nargesian is **THE databases, data integration, and data curation person at BU*..."
+    subject: "SDE @ Apple/Amazon — interested in Fatemeh Nargesian is THE databases, data integration, and data curation person at BU an..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Meta, IBM work, in the context of the research direction in this group."

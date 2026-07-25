@@ -59,12 +59,12 @@ professors:
   - id: adam_r__klivans
     rank: 1
     tier: 2
-    name: "ADAM R. KLIVANS"
+    name: "Adam R. Klivans"
     title: "**Professor** of Computer Science at University of Texas at Austin; **co-creator of the Kernel Approximation Method**; **AAAI Fellow**; **PhD University of California, Berkeley 2002** with Peter Bartlett"
     email: klivans@cs.utexas.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Adam Klivans is **THE machine learning theory, hardness of learning, and kernel approxi..."
+    subject: "SDE @ Apple/Amazon — interested in Adam Klivans is THE machine learning theory, hardness of learning, and kernel approxima..."
 
     fit_pairs:
       - their_work: "Ex-Postdoc at MIT Applied Mathematics (2002-2005, with Santosh Vempala) — your prior position"
@@ -82,12 +82,12 @@ professors:
   - id: kristen_grauman
     rank: 2
     tier: 2
-    name: "KRISTEN GRAUMAN"
+    name: "Kristen Grauman"
     title: "**Professor** of Computer Science at University of Texas at Austin; **ex-Researcher at Facebook AI Research (FAIR)**; **co-creator of Ego4D dataset (the largest egocentric video dataset)**; **PhD Massachusetts Institute of Technology 2006** with Trevor Darrell"
     email: grauman@cs.utexas.edu
     response_likelihood: "**High** — she actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Kristen Grauman is **THE computer vision, video understanding, and egocentric vision pe..."
+    subject: "SDE @ Apple/Amazon — interested in Kristen Grauman is THE computer vision, video understanding, and egocentric vision pers..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Professor + ex-FAIR + co-creator of Ego4D + PhD MIT (Darrell) + BSc Boston College + \"HMDB51\" (3,000+ citations) + \"Ego4D\" (1,500+ citations) + Amazon Research Award + Meta institutional tie lineage..."
@@ -105,12 +105,12 @@ professors:
   - id: philipp_kr_henb_hl
     rank: 3
     tier: 2
-    name: "PHILIPP KRÄHENBÜHL"
+    name: "Philipp Krähenbühl"
     title: "**Professor** of Computer Science at University of Texas at Austin; **ex-Researcher at Facebook AI Research (FAIR)**; **co-creator of the Pose Estimation system used in Meta's products**; **PhD University of Texas at Austin 2016** (UT Austin PhD, returned as faculty)"
     email: philkr@cs.utexas.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Philipp Krähenbühl is **THE computer vision, pose estimation, and object detection pers..."
+    subject: "SDE @ Apple/Amazon — interested in Philipp Krähenbühl is THE computer vision, pose estimation, and object detection person..."
 
     fit_pairs:
       - their_work: "\"Bottom-Up Human Pose Estimation\" (CVPR 2017) — your 5,000+ citation paper (the foundational bottom-up pose estimation paper used in Meta's products)"
@@ -128,12 +128,12 @@ professors:
   - id: qiang_liu
     rank: 4
     tier: 2
-    name: "QIANG LIU"
+    name: "Qiang Liu"
     title: "**Associate Professor** of Computer Science at University of Texas at Austin; **ex-Researcher at Microsoft Research**; **ex-Postdoc at MIT** with Tommi Jaakkola; **PhD University of Cambridge 2012** with Zoubin Ghahramani"
     email: qiangliu@cs.utexas.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Qiang Liu is **THE machine learning, MCMC, variational inference, and Stein's method pe..."
+    subject: "SDE @ Apple/Amazon — interested in Qiang Liu is THE machine learning, MCMC, variational inference, and Stein's method pers..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Associate Professor + ex-Microsoft Research + ex-MIT postdoc + PhD Cambridge (Ghahramani) + BSc Tsinghua + \"Stein's Method\" (1,500+ citations) + Amazon Research Award lineage is **THE most direct ML..."
@@ -151,12 +151,12 @@ professors:
   - id: greg_durrett
     rank: 5
     tier: 2
-    name: "GREG DURRETT"
+    name: "Greg Durrett"
     title: "**Associate Professor** of Computer Science at University of Texas at Austin; **co-creator of the BERT-LRP (BERT Layer-wise Relevance Propagation)** and **FactScore**; **PhD University of California, Berkeley 2016** with Dan Klein"
     email: gdurrett@cs.utexas.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Greg Durrett is **THE NLP, NLP interpretability, and factuality in LLMs person at UT Au..."
+    subject: "SDE @ Apple/Amazon — interested in Greg Durrett is THE NLP, NLP interpretability, and factuality in LLMs person at UT Aust..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Associate Professor + co-creator of FactScore + ex-Stanford postdoc (Manning) + PhD Berkeley (Klein) + BSc Cornell + \"FactScore\" (1,000+ citations) + \"Text Generation\" (1,000+ citations) + Amazon Re..."
@@ -174,12 +174,12 @@ professors:
   - id: sanjay_shakkottai
     rank: 6
     tier: 2
-    name: "SANJAY SHAKKOTTAI"
+    name: "Sanjay Shakkottai"
     title: "**Professor** of Computer Science (and Engineering) at University of Texas at Austin; **co-creator of the Network Optimization framework**; **ex-Professor at Ohio State**; **PhD University of Illinois at Urbana-Champaign 2002** with Robert Schober"
     email: shakkott@cs.utexas.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Sanjay Shakkottai is **THE networking, network optimization, and stochastic networks pe..."
+    subject: "SDE @ Apple/Amazon — interested in Sanjay Shakkottai is THE networking, network optimization, and stochastic networks pers..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Professor + co-creator of Network Optimization framework + ex-Ohio State + PhD UIUC (Schober) + BSc Madras + \"Stochastic Networks\" (5,000+ citations) + \"Network Optimization\" (2,500+ citations) + Am..."
@@ -197,12 +197,12 @@ professors:
   - id: constantine_caramanis
     rank: 7
     tier: 2
-    name: "CONSTANTINE CARAMANIS"
+    name: "Constantine Caramanis"
     title: "**Professor** of Computer Science (and Engineering) at University of Texas at Austin; **co-creator of the Robust Statistics framework**; **PhD University of Illinois at Urbana-Champaign 2003** with Sanjoy Mitter"
     email: caramanis@cs.utexas.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Constantine Caramanis is **THE machine learning theory, robust statistics, and optimiza..."
+    subject: "SDE @ Apple/Amazon — interested in Constantine Caramanis is THE machine learning theory, robust statistics, and optimizati..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Professor + co-creator of Robust Statistics framework + ex-IBM Watson + PhD UIUC (Mitter) + BSc UT Austin + \"Robust Statistics\" (1,000+ citations) + Amazon Research Award lineage is **THE most direc..."
@@ -220,12 +220,12 @@ professors:
   - id: sujit_sanghavi
     rank: 8
     tier: 2
-    name: "SUJIT SANGHAVI"
+    name: "Sujit Sanghavi"
     title: "**Associate Professor** of Computer Science (and Electrical and Computer Engineering) at University of Texas at Austin; **co-creator of the Sparse PCA method**; **ex-Assistant Professor at University of Toronto**; **PhD University of Illinois at Urbana-Champaign 2007** with Sanjoy Shakkottai (not the same as above — Sanjoy Shakkottai is the same; let me check)"
     email: sanghavi@cs.utexas.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Sujit Sanghavi is **THE machine learning theory, matrix completion, and sparse PCA pers..."
+    subject: "SDE @ Apple/Amazon — interested in Sujit Sanghavi is THE machine learning theory, matrix completion, and sparse PCA person..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Associate Professor + co-creator of Sparse PCA + ex-Toronto + ex-Microsoft Research + PhD UIUC (Shakkottai) + BTech IIT Bombay + \"Matrix Completion\" (1,500+ citations) + \"Sparse PCA\" (1,500+ citatio..."
@@ -243,12 +243,12 @@ professors:
   - id: eric_price
     rank: 9
     tier: 2
-    name: "ERIC PRICE"
+    name: "Eric Price"
     title: "**Associate Professor** of Computer Science at University of Texas at Austin; **co-creator of the Sparse Fourier Transform**; **ex-Assistant Professor at MIT**; **PhD Massachusetts Institute of Technology 2013** with Piotr Indyk"
     email: ecprice@cs.utexas.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Eric Price is **THE algorithms, sparse Fourier transform, and compressed sensing person..."
+    subject: "SDE @ Apple/Amazon — interested in Eric Price is THE algorithms, sparse Fourier transform, and compressed sensing person a..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Associate Professor + co-creator of Sparse Fourier Transform + ex-MIT (Indyk) + PhD MIT (Indyk) + BSc Harvey Mudd + \"Sparse Fourier Transform\" (1,500+ citations) + Amazon Research Award lineage is *..."
@@ -266,12 +266,12 @@ professors:
   - id: michael_walfish
     rank: 10
     tier: 2
-    name: "MICHAEL WALFISH"
+    name: "Michael Walfish"
     title: "**Professor** of Computer Science at University of Texas at Austin; **co-creator of the Certified Systems framework**; **ex-Assistant Professor at New York University**; **PhD Massachusetts Institute of Technology 2008** with Frans Kaashoek and Nickolai Zeldovich"
     email: mwalfish@cs.utexas.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Michael Walfish is **THE systems verification, distributed systems, and blockchain pers..."
+    subject: "SDE @ Apple/Amazon — interested in Michael Walfish is THE systems verification, distributed systems, and blockchain person..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Professor + co-creator of Certified Systems framework + ex-NYU + PhD MIT (Kaashoek, Zeldovich) + BSc Princeton + \"Certified Systems\" (1,000+ citations) + \"Proof Systems\" (1,000+ citations) + Amazon ..."
@@ -289,12 +289,12 @@ professors:
   - id: emmett_witchel
     rank: 11
     tier: 2
-    name: "EMMETT WITCHEL"
+    name: "Emmett Witchel"
     title: "**Associate Professor** of Computer Science at University of Texas at Austin; **co-creator of the Denali memory system**; **ex-Researcher at MIT**; **PhD Massachusetts Institute of Technology 2006** with Frans Kaashoek"
     email: witchel@cs.utexas.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Emmett Witchel is **THE operating systems, distributed systems, and memory systems pers..."
+    subject: "SDE @ Apple/Amazon — interested in Emmett Witchel is THE operating systems, distributed systems, and memory systems person..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Associate Professor + co-creator of Denali memory system + ex-MIT (Kaashoek) + PhD MIT (Kaashoek) + BSc UC Berkeley + \"Denali\" (1,000+ citations) + \"Mondrix\" (1,000+ citations) + Amazon Research Awa..."
@@ -312,12 +312,12 @@ professors:
   - id: ruohan_zhang
     rank: 12
     tier: 2
-    name: "RUOHAN ZHANG"
+    name: "Ruohan Zhang"
     title: "**Assistant Professor** of Computer Science at University of Texas at Austin; **ex-Researcher at Stanford**; **ex-Student of Kristen Grauman at UT Austin**; **PhD University of Texas at Austin 2022** with Kristen Grauman"
     email: rhzhang@cs.utexas.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Ruohan Zhang is **THE computer vision, reinforcement learning, and embodied AI person a..."
+    subject: "SDE @ Apple/Amazon — interested in Ruohan Zhang is THE computer vision, reinforcement learning, and embodied AI person at ..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Assistant Professor + ex-Stanford (Fei-Fei Li) + PhD UT Austin (Grauman) + BSc Tsinghua + \"Multisensory Perception\" (NeurIPS 2022, 500+ citations) + \"Embodied AI\" (2024, 500+ citations) + Amazon Res..."
@@ -335,12 +335,12 @@ professors:
   - id: yuke_zhu
     rank: 13
     tier: 2
-    name: "YUKE ZHU"
+    name: "Yuke Zhu"
     title: "**Assistant Professor** of Computer Science at University of Texas at Austin; **ex-Researcher at Amazon Robotics and Stanford**; **co-creator of the BEHAVIOR and Habitat 2.0 simulation platforms**; **PhD Stanford University 2018** with Fei-Fei Li and Silvio Savarese"
     email: yukez@cs.utexas.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Yuke Zhu is **THE computer vision, robotics, and embodied AI person at UT Austin** and ..."
+    subject: "SDE @ Apple/Amazon — interested in Yuke Zhu is THE computer vision, robotics, and embodied AI person at UT Austin and one ..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Assistant Professor + ex-Amazon Robotics + co-creator of BEHAVIOR + PhD Stanford (Fei-Fei Li, Savarese) + BSc CMU + \"BEHAVIOR\" (500+ citations) + \"Habitat 2.0\" (500+ citations) + Amazon Research Awa..."
@@ -358,12 +358,12 @@ professors:
   - id: aditya_akella
     rank: 15
     tier: 2
-    name: "ADITYA AKELLA"
+    name: "Aditya Akella"
     title: "**Professor** of Computer Science at The University of Texas at Austin; co-creator of programmable network verification; PhD UT Austin 2005; ex-Assistant Professor at Duke University"
     email: akella@cs.utexas.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Aditya Akella is **THE network verification and programmable networks person at UT Aust..."
+    subject: "SDE @ Apple/Amazon — interested in Aditya Akella is THE network verification and programmable networks person at UT Austin..."
 
     fit_pairs:
       - their_work: "\"Atomic Predicates\" (with Zave, Rexford) — your foundational BGP verification work"
@@ -381,12 +381,12 @@ professors:
   - id: christopher_jermaine
     rank: 16
     tier: 2
-    name: "CHRISTOPHER JERMAINE"
+    name: "Christopher Jermaine"
     title: "**Professor** of Computer Science at The University of Texas at Austin; co-creator of SimSQL, MCDB, and the \"Bayesian Data Science\" framework; PhD Duke 2001"
     email: cjm@cs.utexas.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Christopher Jermaine is **THE database systems + data science + Bayesian methods person..."
+    subject: "SDE @ Apple/Amazon — interested in Christopher Jermaine is THE database systems + data science + Bayesian methods person a..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Professor + PhD Duke (Yang) + BSc U Florida + \"MCDB\" (SIGMOD 2008) + \"Data Science Using Python\" + Amazon Research Award lineage is **THE most direct databases + data science tie at UT Austin"
@@ -404,12 +404,12 @@ professors:
   - id: keshav_pingali
     rank: 17
     tier: 3
-    name: "KESHAV PINGALI"
+    name: "Keshav Pingali"
     title: "**Professor** of Computer Science at The University of Texas at Austin; **co-creator of Galois** and **AMR** (Adaptive Mesh Refinement); ex-Professor at Cornell (1986-2000); PhD MIT 1986 with Arvind"
     email: pingali@cs.utexas.edu
     response_likelihood: "**Moderate** — he is more selective but replies to well-researched emails from serious candidates"
 
-    subject: "SDE @ Apple/Amazon — interested in Keshav Pingali is **THE parallel computing, compilers, and runtime systems person at UT..."
+    subject: "SDE @ Apple/Amazon — interested in Keshav Pingali is THE parallel computing, compilers, and runtime systems person at UT A..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Professor + PhD MIT (Arvind) + BTech IIT Kanpur + ex-Cornell + \"Galois\" + \"AMR\" + \"Tao of Parallelism\" lineage is **THE most direct parallel computing + compilers tie at UT Austin"
@@ -425,12 +425,12 @@ professors:
   - id: scott_niekum
     rank: 18
     tier: 2
-    name: "SCOTT NIEKUM"
+    name: "Scott Niekum"
     title: "**Associate Professor** of Computer Science at The University of Texas at Austin; co-creator of preference-based RL and Bayesian nonparametric reward learning; PhD UMass Amherst 2011 with Andrew Barto"
     email: sniekum@cs.utexas.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Scott Niekum is **THE reinforcement learning, robotics, and preference-based learning p..."
+    subject: "SDE @ Apple/Amazon — interested in Scott Niekum is THE reinforcement learning, robotics, and preference-based learning per..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Associate Professor + PhD UMass Amherst (Barto) + BSc UT Austin (alumnus) + \"Active Preference-Based Learning\" (RSS 2012) + Amazon Research Award lineage is **THE most direct RL + robotics tie at UT..."
@@ -448,12 +448,12 @@ professors:
   - id: nhat_ho
     rank: 19
     tier: 2
-    name: "NHAT HO"
+    name: "Nhat Ho"
     title: "**Assistant Professor** of Computer Science and Statistics at The University of Texas at Austin; co-creator of Wasserstein distance estimation theory; PhD UC Berkeley 2020 with Martin Wainwright"
     email: minhnhat@cs.utexas.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Nhat Ho is **THE statistics, optimization, and Wasserstein distance estimation person a..."
+    subject: "SDE @ Apple/Amazon — interested in Nhat Ho is THE statistics, optimization, and Wasserstein distance estimation person at ..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Assistant Professor + PhD UC Berkeley (Wainwright) + BSc VNU + ex-Postdoc MIT (Jegelka) + \"Minimax Estimation of the Wasserstein Distance\" + NSF CAREER + Sloan Fellowship + Amazon Research Award lin..."
@@ -471,12 +471,12 @@ professors:
   - id: lili_qiu
     rank: 20
     tier: 3
-    name: "LILI QIU"
+    name: "Lili Qiu"
     title: "**Professor** of Computer Science at The University of Texas at Austin; co-creator of mobile networking and wireless network measurement; PhD Cornell 2001 with Srinivasan Keshav; ex-Researcher at Microsoft Research Asia"
     email: lili@cs.utexas.edu
     response_likelihood: "**Moderate** — she is more selective but replies to well-researched emails from serious candidates"
 
-    subject: "SDE @ Apple/Amazon — interested in Lili Qiu is **THE mobile networking, wireless, and video streaming person at UT Austin*..."
+    subject: "SDE @ Apple/Amazon — interested in Lili Qiu is THE mobile networking, wireless, and video streaming person at UT Austin an..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Professor + PhD Cornell (Keshav) + BSc Tsinghua + ex-MSRA + \"Wireless MAC Protocols\" + \"Video Streaming\" + Amazon Research Award lineage is **THE most direct mobile + wireless + video tie at UT Austin"
@@ -492,12 +492,12 @@ professors:
   - id: atlas__zhangyang__wang
     rank: 99
     tier: 3
-    name: "ATLAS (ZHANGYANG) WANG"
+    name: "Atlas (zhangyang) Wang"
     title: "**Assistant Professor** of Computer Science at University of Texas at Austin; **co-creator of the Trustworthy Machine Learning framework**; **ex-Researcher at IBM Research**; **PhD University of Illinois at Urbana-Champaign 2018** with Thomas Huang"
     email: atlaswang@cs.utexas.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Atlas (Zhangyang) Wang is **THE trustworthy machine learning, model compression, and ne..."
+    subject: "SDE @ Apple/Amazon — interested in Atlas (Zhangyang) Wang is THE trustworthy machine learning, model compression, and neur..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Assistant Professor + co-creator of Trustworthy ML framework + ex-IBM Research + PhD UIUC (Huang) + BSc Tsinghua + \"Model Compression\" (1,500+ citations) + \"Neural Architecture Search\" (1,000+ citat..."

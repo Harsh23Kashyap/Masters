@@ -59,12 +59,12 @@ professors:
   - id: jiawei_han
     rank: 1
     tier: 2
-    name: "JIAWEI HAN"
+    name: "Jiawei Han"
     title: "Michael Aiken Chair Professor of Computer Science; **ACM Fellow, IEEE Fellow**; 2004 ACM SIGKDD Innovations Award"
     email: hanj@illinois.edu
     response_likelihood: "**High** — Michael Aiken Chair, very approachable, but extremely busy"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **data mining and knowledge discovery** researchers in the world, ..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential data mining and knowledge discovery researchers in the world, and ..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the metapath2vec + GNN survey + Amazon Neptune (graph DB) lineage is the most direct HIN / GNN tie at UIUC."
@@ -82,12 +82,12 @@ professors:
   - id: heng_ji
     rank: 2
     tier: 1
-    name: "HENG JI"
+    name: "Heng Ji"
     title: "Professor of Computer Science; **Amazon Scholar**; **Founding Director of Amazon-Illinois Center on AI for Interactive Conversational Experiences (AICE)**"
     email: hengji@illinois.edu
     response_likelihood: "**Very High** — Prof, Amazon Scholar, AICE Founding Director, very responsive"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **NLP, information extraction, knowledge-enhanced LLMs and vision-..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential NLP, information extraction, knowledge-enhanced LLMs and vision-la..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the Amazon Scholar + AICE + CapitalOne ASKS lineage is the most direct Amazon institutional tie at UIUC."
@@ -105,12 +105,12 @@ professors:
   - id: chengxiang_zhai
     rank: 3
     tier: 2
-    name: "CHENGXIANG ZHAI"
+    name: "Chengxiang Zhai"
     title: "Donald Biggar Willett Professor in Engineering of Computer Science; **ACM Fellow 2017**, **ACM SIGIR Gerard Salton Award 2021** (3x **ACM SIGIR Test of Time Award**)"
     email: czhai@illinois.edu
     response_likelihood: "**High** — Donald Biggar Willett Prof, very approachable, very MS-friendly"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **information retrieval, text mining, and NLP** researchers of his..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential information retrieval, text mining, and NLP researchers of his gen..."
 
     fit_pairs:
       - their_work: "\"A study of smoothing methods for language models applied to Ad Hoc information retrieval\" (SIGIR 1996) — the SIGIR Test of Time Award 2016."
@@ -128,12 +128,12 @@ professors:
   - id: minjia_zhang
     rank: 4
     tier: 1
-    name: "MINJIA ZHANG"
+    name: "Minjia Zhang"
     title: "Assistant Professor of Computer Science (since Spring 2024); **Amazon Research Award 2025**, **NSF CAREER 2025**, **Google ML and Systems Junior Faculty Award 2025**; ex-Principal Researcher at Microsoft (DeepSpeed core contributor)"
     email: minjiaz@illinois.edu
     response_likelihood: "**Very High** — Asst Prof, joined Spring 2024, recruiting MS students actively"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **ML systems and LLM systems** researchers of his generation, with..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential ML systems and LLM systems researchers of his generation, with a f..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the VecFlow + DeepSpeed + Amazon Research Award 2025 lineage is the most direct LLM systems + vector search tie at UIUC."
@@ -151,12 +151,12 @@ professors:
   - id: di_lek_hakkani_t_r
     rank: 5
     tier: 2
-    name: "DİLEK HAKKANI-TÜR"
+    name: "Di̇lek Hakkani-tür"
     title: "Professor of Computer Science; **Amazon Scholar (at Amazon Health Science)**; ex-Senior Principal Scientist at Amazon Alexa AI; **IEEE Fellow 2014, ISCA Fellow 2014, ACL Fellow 2024**; SIGDIAL President 2023-2025"
     email: dilek@illinois.edu
     response_likelihood: "**High** — Prof, Amazon Scholar, very approachable, very MS-friendly"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **conversational AI, speech and language processing, and dialogue ..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential conversational AI, speech and language processing, and dialogue sy..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the Amazon Scholar + ex-Amazon Alexa Senior Principal Scientist lineage is the most direct Amazon + Alexa tie at UIUC."
@@ -174,12 +174,12 @@ professors:
   - id: jiaxuan_you
     rank: 6
     tier: 1
-    name: "JIAXUAN YOU"
+    name: "Jiaxuan You"
     title: "Assistant Professor of Computer Science (since 2024); PhD Stanford 2021 (Jure Leskovec); **co-founder of Kumo AI**"
     email: jiaxuan@illinois.edu
     response_likelihood: "**Very High** — Asst Prof, joined 2024, recruiting MS students actively"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **graph neural networks, foundation models, and LLM agents** resea..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential graph neural networks, foundation models, and LLM agents researche..."
 
     fit_pairs:
       - their_work: "\"Graph Convolutional Policy Network for Goal-Directed Molecular Graph Generation\" (NeurIPS 2018, 1,370 citations) — the molecular generation."
@@ -197,12 +197,12 @@ professors:
   - id: hao_peng
     rank: 7
     tier: 1
-    name: "HAO PENG"
+    name: "Hao Peng"
     title: "Assistant Professor of Computer Science"
     email: haopeng@illinois.edu
     response_likelihood: "**Very High** — Asst Prof, very approachable, recruiting MS students"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **NLP, knowledge graphs, and LLM** researchers of his generation, ..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential NLP, knowledge graphs, and LLM researchers of his generation, with..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the OK-RAG + knowledge graphs + LLM lineage is the most direct NLP + RAG tie at UIUC."
@@ -220,12 +220,12 @@ professors:
   - id: yongjoo_park
     rank: 8
     tier: 1
-    name: "YONGJOO PARK"
+    name: "Yongjoo Park"
     title: "Assistant Professor of Computer Science; **NSF CAREER 2025**; **NCSA Fellow**; SIEVE (PVLDB'25)"
     email: yongjoo@illinois.edu
     response_likelihood: "**Very High** — Asst Prof, very approachable, very responsive"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **database systems and vector search** researchers of his generati..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential database systems and vector search researchers of his generation, ..."
 
     fit_pairs:
       - their_work: "\"A Context-Aware Storage Infrastructure with RAG and System Co-Design\" (IBM-Illinois 2025-2026)."
@@ -243,12 +243,12 @@ professors:
   - id: indranil_gupta
     rank: 9
     tier: 2
-    name: "INDRANIL GUPTA"
+    name: "Indranil Gupta"
     title: "Professor of Computer Science; **IEEE Fellow 2025**, ACM Distinguished Member 2018; Leader of Distributed Protocols Research Group (DPRG)"
     email: indy@illinois.edu
     response_likelihood: "**High** — Prof, very approachable, very MS-friendly"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **distributed systems and cloud computing** researchers of his gen..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential distributed systems and cloud computing researchers of his generat..."
 
     fit_pairs:
       - their_work: "\"Distributed Systems: Concepts and Design\" (textbook) — the standard textbook."
@@ -266,12 +266,12 @@ professors:
   - id: tong_zhang
     rank: 10
     tier: 2
-    name: "TONG ZHANG"
+    name: "Tong Zhang"
     title: "Professor of Computer Science and Mathematics; **ASA Fellow, IEEE Fellow, IMS Fellow**"
     email: tzhang@illinois.edu
     response_likelihood: "Medium-High — Prof, very approachable, but very theory-focused"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **machine learning algorithms, statistical methods for big data, a..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential machine learning algorithms, statistical methods for big data, and..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the Statistical Learning Theory + Boosting + SGD lineage is the most direct ML theory tie at UIUC."
@@ -289,12 +289,12 @@ professors:
   - id: ram_alagappan
     rank: 11
     tier: 2
-    name: "RAM ALAGAPPAN"
+    name: "Ram Alagappan"
     title: "Assistant Professor of Computer Science; Co-Lead of DASSL (Distributed And Storage Systems Laboratory); **NetApp Faculty Fellowship 2024**"
     email: ram@illinois.edu
     response_likelihood: "**High** — Asst Prof, very approachable, very responsive"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **storage systems, distributed systems, and operating systems** re..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential storage systems, distributed systems, and operating systems resear..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the LazyLog + IONIA + SplitFT + DASSL lineage is the most direct storage systems tie at UIUC."
@@ -312,12 +312,12 @@ professors:
   - id: aishwarya_ganesan
     rank: 12
     tier: 1
-    name: "AISHWARYA GANESAN"
+    name: "Aishwarya Ganesan"
     title: "Assistant Professor of Computer Science; Co-Lead of DASSL (Distributed And Storage Systems Laboratory)"
     email: aishwarya@illinois.edu
     response_likelihood: "**Very High** — Asst Prof, very approachable, very responsive"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **distributed systems, storage, and ML for systems** researchers o..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential distributed systems, storage, and ML for systems researchers of he..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the DASSL + ML for Systems + Storage lineage is the most direct distributed systems + storage tie at UIUC."
@@ -335,12 +335,12 @@ professors:
   - id: han_zhao
     rank: 13
     tier: 1
-    name: "HAN ZHAO"
+    name: "Han Zhao"
     title: "Assistant Professor of Computer Science"
     email: hanzhao@illinois.edu
     response_likelihood: "**Very High** — Asst Prof, very approachable, very responsive"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **machine learning theory, distribution shift, and fairness** rese..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential machine learning theory, distribution shift, and fairness research..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the Distribution Shift + Fairness + LLM safety lineage is the most direct ML theory tie at UIUC."
@@ -358,12 +358,12 @@ professors:
   - id: bo_li
     rank: 14
     tier: 1
-    name: "BO LI"
+    name: "Bo Li"
     title: "Assistant Professor of Computer Science"
     email: lbo@illinois.edu
     response_likelihood: "**Very High** — Asst Prof, very approachable, very responsive"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **AI safety, LLM safety, and adversarial ML** researchers of her g..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential AI safety, LLM safety, and adversarial ML researchers of her gener..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the TextAttack + LLM safety + MIT 35 Innovators lineage is the most direct AI safety tie at UIUC."
@@ -381,12 +381,12 @@ professors:
   - id: fan_lai
     rank: 15
     tier: 2
-    name: "FAN LAI"
+    name: "Fan Lai"
     title: "Assistant Professor of Computer Science; ML systems + cloud computing + networked systems"
     email: fanlai@illinois.edu
     response_likelihood: "**High** — Asst Prof, very approachable, very responsive"
 
-    subject: "SDE @ Apple/Amazon — interested in the most active junior **ML systems, cloud computing, and networked systems** researche..."
+    subject: "SDE @ Apple/Amazon — interested in the most active junior ML systems, cloud computing, and networked systems researchers, ..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the LLM serving + GPU efficiency + cloud systems lineage is the most direct ML systems tie at UIUC."
@@ -404,12 +404,12 @@ professors:
   - id: tianhao_wang
     rank: 16
     tier: 2
-    name: "TIANHAO WANG"
+    name: "Tianhao Wang"
     title: "Assistant Professor of Computer Science; ML privacy, fairness, and trustworthy ML"
     email: tianhao@illinois.edu
     response_likelihood: "**High** — Asst Prof, very approachable, very responsive"
 
-    subject: "SDE @ Apple/Amazon — interested in n active **ML privacy, fairness, and trustworthy ML** researcher, with a focus on **dif..."
+    subject: "SDE @ Apple/Amazon — interested in n active ML privacy, fairness, and trustworthy ML researcher, with a focus on different..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the DP for LLM + federated learning + ML privacy lineage is the most direct privacy-ML tie at UIUC."
@@ -427,12 +427,12 @@ professors:
   - id: brighten_godfrey
     rank: 17
     tier: 2
-    name: "BRIGHTEN GODFREY"
+    name: "Brighten Godfrey"
     title: "Professor of Computer Science; Cloud networking, network verification, ML for networks"
     email: pbg@illinois.edu
     response_likelihood: "**High** — Prof, very approachable, very responsive, very MS-friendly"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **cloud networking, network verification, and software-defined net..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential cloud networking, network verification, and software-defined netwo..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the Header Space Analysis + Batfish + Veriflow lineage is the most direct cloud networking + network verification tie at UIUC."
@@ -450,12 +450,12 @@ professors:
   - id: ling_ren
     rank: 18
     tier: 2
-    name: "LING REN"
+    name: "Ling Ren"
     title: "Assistant Professor of Computer Science; Applied cryptography, secure distributed systems"
     email: renling@illinois.edu
     response_likelihood: "**Medium-High** — Asst Prof, less MS-oriented but approachable"
 
-    subject: "SDE @ Apple/Amazon — interested in n active **applied cryptography, secure distributed systems, and consensus protocols** ..."
+    subject: "SDE @ Apple/Amazon — interested in n active applied cryptography, secure distributed systems, and consensus protocols rese..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the BFT + MPC + threshold cryptography lineage is the most direct applied crypto + secure distributed systems tie at UIUC."
@@ -473,12 +473,12 @@ professors:
   - id: daniel_kang
     rank: 19
     tier: 2
-    name: "DANIEL KANG"
+    name: "Daniel Kang"
     title: "Assistant Professor of Computer Science; ML + databases + ML systems"
     email: danielsk@illinois.edu
     response_likelihood: "**High** — Asst Prof, very approachable, very responsive"
 
-    subject: "SDE @ Apple/Amazon — interested in n active **ML systems, databases with ML, and ML for systems** researcher, with a focus..."
+    subject: "SDE @ Apple/Amazon — interested in n active ML systems, databases with ML, and ML for systems researcher, with a focus on ..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the LLMServing + Sibyl + analytics + ML security lineage is the most direct ML systems + LLM inference tie at UIUC."
@@ -496,12 +496,12 @@ professors:
   - id: adam_bates
     rank: 20
     tier: 2
-    name: "ADAM BATES"
+    name: "Adam Bates"
     title: "Assistant Professor of Computer Science; Computer security, systems security, audit infrastructure"
     email: batesa@illinois.edu
     response_likelihood: "**High** — Asst Prof, very approachable, very responsive, very MS-friendly"
 
-    subject: "SDE @ Apple/Amazon — interested in the most active **computer security, systems security, and audit infrastructure** resea..."
+    subject: "SDE @ Apple/Amazon — interested in the most active computer security, systems security, and audit infrastructure researche..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the audit infrastructure + container security + provenance tracking lineage is the most direct systems security tie at UIUC."

@@ -59,12 +59,12 @@ professors:
   - id: pascal_poupart
     rank: 99
     tier: 3
-    name: "PASCAL POUPART"
+    name: "Pascal Poupart"
     title: "**Professor** of Computer Science at the University of Waterloo; ex-Researcher at Microsoft Research; foundational work on reinforcement learning, decision-making under uncertainty, Bayesian methods; AAAI Fellow"
     email: ppoupart@uwaterloo.ca
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Pascal Poupart is **THE reinforcement learning, decision-making under uncertainty, and ..."
+    subject: "SDE @ Apple/Amazon — interested in Pascal Poupart is THE reinforcement learning, decision-making under uncertainty, and Ba..."
 
     fit_pairs:
       - their_work: "Their NeurIPS, ICML, ICLR (foundational work, in the context of the research direction in this group."
@@ -80,12 +80,12 @@ professors:
   - id: ihab_ilyas
     rank: 99
     tier: 3
-    name: "IHAB ILYAS"
+    name: "Ihab Ilyas"
     title: "**Professor** of Computer Science at the University of Waterloo; founding director of the Waterloo Information Governance and Analytics Lab; ex-Researcher at HP Labs; foundational work on data cleaning, data quality, ML for data"
     email: ilyas@uwaterloo.ca
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Ihab Ilyas is **THE data cleaning, data quality, and ML for data person at UWaterloo** ..."
+    subject: "SDE @ Apple/Amazon — interested in Ihab Ilyas is THE data cleaning, data quality, and ML for data person at UWaterloo and ..."
 
     fit_pairs:
       - their_work: "Their SIGMOD, VLDB (foundational databases work, in the context of the research direction in this group."
@@ -101,12 +101,12 @@ professors:
   - id: gautam_kamath
     rank: 99
     tier: 3
-    name: "GAUTAM KAMATH"
+    name: "Gautam Kamath"
     title: "**Associate Professor** of Computer Science at the University of Waterloo; ex-Researcher at the Simons Institute; foundational work on differential privacy, theoretical ML"
     email: gkamath@uwaterloo.ca
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Gautam Kamath is **THE differential privacy, statistical learning theory, and ML theory..."
+    subject: "SDE @ Apple/Amazon — interested in Gautam Kamath is THE differential privacy, statistical learning theory, and ML theory p..."
 
     fit_pairs:
       - their_work: "Their NeurIPS, ICML, ICLR (foundational work, in the context of the research direction in this group."
@@ -122,12 +122,12 @@ professors:
   - id: j__ian_munro
     rank: 99
     tier: 3
-    name: "J. IAN MUNRO"
+    name: "J. Ian Munro"
     title: "**Distinguished Professor Emeritus** of Computer Science at the University of Waterloo; founding director of the Algorithms Research Group; 50+ years at UWaterloo; foundational work on algorithms, data structures; ACM Fellow"
     email: imunro@uwaterloo.ca
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in J. Ian Munro is **THE algorithms, data structures, and space-efficient algorithms perso..."
+    subject: "SDE @ Apple/Amazon — interested in J. Ian Munro is THE algorithms, data structures, and space-efficient algorithms person ..."
 
     fit_pairs:
       - their_work: "Their STOC, FOCS, SODA (foundational theory work, in the context of the research direction in this group."
@@ -143,12 +143,12 @@ professors:
   - id: yuri_boykov
     rank: 99
     tier: 3
-    name: "YURI BOYKOV"
+    name: "Yuri Boykov"
     title: "**Professor** of Computer Science at the University of Waterloo; ex-Researcher at Siemens; foundational work on computer vision, energy minimization, graph cuts; IEEE Fellow"
     email: yboykov@uwaterloo.ca
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Yuri Boykov is **THE computer vision, energy minimization, and graph cuts person at UWa..."
+    subject: "SDE @ Apple/Amazon — interested in Yuri Boykov is THE computer vision, energy minimization, and graph cuts person at UWate..."
 
     fit_pairs:
       - their_work: "Their CVPR, ICCV, ECCV (foundational work, in the context of the research direction in this group."
@@ -164,12 +164,12 @@ professors:
   - id: raouf_boutaba
     rank: 99
     tier: 3
-    name: "RAOUF BOUTABA"
+    name: "Raouf Boutaba"
     title: "**Professor** of Computer Science at the University of Waterloo; founding director of the Waterloo Networking Research Group; IEEE Fellow; foundational work on networking, network management"
     email: rboutaba@uwaterloo.ca
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Raouf Boutaba is **THE networking, network management, and software-defined networking ..."
+    subject: "SDE @ Apple/Amazon — interested in Raouf Boutaba is THE networking, network management, and software-defined networking pe..."
 
     fit_pairs:
       - their_work: "Their SIGCOMM, NSDI, INFOCOM (foundational networking work, in the context of the research direction in this group."
@@ -185,12 +185,12 @@ professors:
   - id: edith_law
     rank: 99
     tier: 3
-    name: "EDITH LAW"
+    name: "Edith Law"
     title: "**Associate Professor** of Computer Science at the University of Waterloo; ex-Researcher at MIT CSAIL; foundational work on HCI, crowdsourcing, AI for science"
     email: elaw@uwaterloo.ca
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Edith Law is **THE HCI, crowdsourcing, and AI for science person at UWaterloo** and one..."
+    subject: "SDE @ Apple/Amazon — interested in Edith Law is THE HCI, crowdsourcing, and AI for science person at UWaterloo and one of ..."
 
     fit_pairs:
       - their_work: "CSCW (Computer-Supported Cooperative Work, the most prestigious venue)"
@@ -206,12 +206,12 @@ professors:
   - id: christopher_batty
     rank: 99
     tier: 3
-    name: "CHRISTOPHER BATTY"
+    name: "Christopher Batty"
     title: "**Associate Professor** of Computer Science at the University of Waterloo; ex-Researcher at UC Berkeley; foundational work on computer graphics, fluid simulation"
     email: cbatty@uwaterloo.ca
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Christopher Batty is **THE computer graphics, fluid simulation, and physics-based anima..."
+    subject: "SDE @ Apple/Amazon — interested in Christopher Batty is THE computer graphics, fluid simulation, and physics-based animati..."
 
     fit_pairs:
       - their_work: "Their SIGGRAPH, SIGGRAPH Asia (foundational computer graphics work, in the context of the research direction in this group."
@@ -227,12 +227,12 @@ professors:
   - id: semih_salihoglu
     rank: 99
     tier: 3
-    name: "SEMIH SALIHOGLU"
+    name: "Semih Salihoglu"
     title: "**Associate Professor** of Computer Science at the University of Waterloo; ex-Researcher at Stanford; foundational work on graph databases, distributed data management"
     email: ssalihog@uwaterloo.ca
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Semih Salihoglu is **THE graph databases and distributed data management person at UWat..."
+    subject: "SDE @ Apple/Amazon — interested in Semih Salihoglu is THE graph databases and distributed data management person at UWater..."
 
     fit_pairs:
       - their_work: "Their SIGMOD, VLDB (foundational databases work, in the context of the research direction in this group."
@@ -248,12 +248,12 @@ professors:
   - id: m__tamer__zsu
     rank: 99
     tier: 3
-    name: "M. TAMER ÖZSU"
+    name: "M. Tamer Özsu"
     title: "**Professor** of Computer Science at the University of Waterloo; founding director of the Database Research Group; foundational work on databases, distributed data management"
     email: tozsu@uwaterloo.ca
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in M. Tamer Özsu is **THE databases, distributed data management, and parallel databases p..."
+    subject: "SDE @ Apple/Amazon — interested in M. Tamer Özsu is THE databases, distributed data management, and parallel databases per..."
 
     fit_pairs:
       - their_work: "Their SIGMOD, VLDB (foundational databases work, in the context of the research direction in this group."
@@ -269,12 +269,12 @@ professors:
   - id: maura_r__ryderge__n__asokan
     rank: 99
     tier: 3
-    name: "MAURA R. RYDERGE (N. ASOKAN)"
+    name: "Maura R. Ryderge (n. Asokan)"
     title: "**Professor** of Computer Science at the University of Waterloo; ex-Researcher at Google; foundational work on security, applied cryptography, mobile security"
     email: naskokan@uwaterloo.ca
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in N. Asokan is **THE security, applied cryptography, and mobile security person at UWater..."
+    subject: "SDE @ Apple/Amazon — interested in N. Asokan is THE security, applied cryptography, and mobile security person at UWaterlo..."
 
     fit_pairs:
       - their_work: "Their S&P (IEEE Symposium on Security and Privacy, the most prestigious venue work, in the context of the research direction in this group."
@@ -290,12 +290,12 @@ professors:
   - id: timothy_c__lethbridge
     rank: 99
     tier: 3
-    name: "TIMOTHY C. LETHBRIDGE"
+    name: "Timothy C. Lethbridge"
     title: "**Professor** of Computer Science at the University of Waterloo; founding director of the Waterloo Software Engineering Lab; foundational work on software engineering, UML, modeling"
     email: tcl@uwaterloo.ca
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Timothy C. Lethbridge is **THE software engineering, UML, and modeling person at UWater..."
+    subject: "SDE @ Apple/Amazon — interested in Timothy C. Lethbridge is THE software engineering, UML, and modeling person at UWaterlo..."
 
     fit_pairs:
       - their_work: "Their ICSE (International Conference on Software Engineering, the most prestigious ... work, in the context of the research direction in this group."
@@ -311,12 +311,12 @@ professors:
   - id: eleni_stroulia
     rank: 99
     tier: 3
-    name: "ELENI STROULIA"
+    name: "Eleni Stroulia"
     title: "**Professor** of Computer Science at the University of Waterloo; foundational work on software engineering, smart environments, AI for healthcare"
     email: estroulia@uwaterloo.ca
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Eleni Stroulia is **THE software engineering, smart environments, and AI for healthcare..."
+    subject: "SDE @ Apple/Amazon — interested in Eleni Stroulia is THE software engineering, smart environments, and AI for healthcare p..."
 
     fit_pairs:
       - their_work: "Their ICSE (International Conference on Software Engineering, the most prestigious ... work, in the context of the research direction in this group."
@@ -332,12 +332,12 @@ professors:
   - id: stephen_l__smith
     rank: 99
     tier: 3
-    name: "STEPHEN L. SMITH"
+    name: "Stephen L. Smith"
     title: "**Associate Professor** of Computer Science at the University of Waterloo; foundational work on multi-robot systems, planning, control"
     email: s5smith@uwaterloo.ca
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Stephen L. Smith is **THE multi-robot systems, planning, and control person at UWaterlo..."
+    subject: "SDE @ Apple/Amazon — interested in Stephen L. Smith is THE multi-robot systems, planning, and control person at UWaterloo ..."
 
     fit_pairs:
       - their_work: "Their ICRA, IROS, RSS (foundational robotics work, in the context of the research direction in this group."
@@ -353,12 +353,12 @@ professors:
   - id: dan_brown
     rank: 99
     tier: 3
-    name: "DAN BROWN"
+    name: "Dan Brown"
     title: "**Associate Professor** of Computer Science at the University of Waterloo; ex-Researcher at the University of Pennsylvania; foundational work on algorithms, randomized algorithms, online algorithms"
     email: dcbrown@uwaterloo.ca
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Dan Brown is **THE algorithms, randomized algorithms, and online algorithms person at U..."
+    subject: "SDE @ Apple/Amazon — interested in Dan Brown is THE algorithms, randomized algorithms, and online algorithms person at UWa..."
 
     fit_pairs:
       - their_work: "Their STOC, FOCS, SODA (foundational theory work, in the context of the research direction in this group."
@@ -374,12 +374,12 @@ professors:
   - id: kimon_fountoulakis
     rank: 99
     tier: 3
-    name: "KIMON FOUNTOULAKIS"
+    name: "Kimon Fountoulakis"
     title: "**Assistant Professor** of Computer Science at the University of Waterloo; ex-Researcher at the University of Wisconsin-Madison; foundational work on optimization, machine learning, deep learning"
     email: kimon@uwaterloo.ca
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Kimon Fountoulakis is **THE optimization, machine learning, and graph neural networks p..."
+    subject: "SDE @ Apple/Amazon — interested in Kimon Fountoulakis is THE optimization, machine learning, and graph neural networks per..."
 
     fit_pairs:
       - their_work: "Their NeurIPS, ICML, ICLR (foundational work, in the context of the research direction in this group."
@@ -395,12 +395,12 @@ professors:
   - id: charles_x__ling
     rank: 99
     tier: 3
-    name: "CHARLES X. LING"
+    name: "Charles X. Ling"
     title: "**Professor** of Computer Science at the University of Waterloo; foundational work on data mining, machine learning, AI"
     email: cling@uwaterloo.ca
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Charles Ling is **THE data mining, machine learning, and AI person at UWaterloo** and o..."
+    subject: "SDE @ Apple/Amazon — interested in Charles Ling is THE data mining, machine learning, and AI person at UWaterloo and one o..."
 
     fit_pairs:
       - their_work: "Their NSERC Discovery Grant** (Canadian government funding work, in the context of the research direction in this group."
@@ -416,12 +416,12 @@ professors:
   - id: mahesh_tripunitara
     rank: 99
     tier: 3
-    name: "MAHESH TRIPUNITARA"
+    name: "Mahesh Tripunitara"
     title: "**Associate Professor** of Computer Science at the University of Waterloo; foundational work on security, applied cryptography, systems security"
     email: tripunit@uwaterloo.ca
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Mahesh Tripunitara is **THE systems security and applied cryptography person at UWaterl..."
+    subject: "SDE @ Apple/Amazon — interested in Mahesh Tripunitara is THE systems security and applied cryptography person at UWaterloo..."
 
     fit_pairs:
       - their_work: "Their NSERC Discovery Grant** (Canadian government funding work, in the context of the research direction in this group."
@@ -437,12 +437,12 @@ professors:
   - id: yaoliang_yu
     rank: 99
     tier: 3
-    name: "YAOLIANG YU"
+    name: "Yaoliang Yu"
     title: "**Associate Professor** of Computer Science at the University of Waterloo; foundational work on machine learning theory, kernel methods, optimization"
     email: yaoliang@uwaterloo.ca
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Yaoliang Yu is **THE machine learning theory and optimization person at UWaterloo** and..."
+    subject: "SDE @ Apple/Amazon — interested in Yaoliang Yu is THE machine learning theory and optimization person at UWaterloo and one..."
 
     fit_pairs:
       - their_work: "Their NSERC Discovery Grant** (Canadian government funding work, in the context of the research direction in this group."
@@ -458,12 +458,12 @@ professors:
   - id: david_jao
     rank: 99
     tier: 3
-    name: "DAVID JAO"
+    name: "David Jao"
     title: "**Associate Professor** of Computer Science at the University of Waterloo; foundational work on cryptography, post-quantum cryptography"
     email: djao@uwaterloo.ca
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in David Jao is **THE cryptography, post-quantum cryptography, and elliptic curve cryptogr..."
+    subject: "SDE @ Apple/Amazon — interested in David Jao is THE cryptography, post-quantum cryptography, and elliptic curve cryptograp..."
 
     fit_pairs:
       - their_work: "Their NSERC Discovery Grant** (Canadian government funding work, in the context of the research direction in this group."

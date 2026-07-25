@@ -1,4 +1,4 @@
-# #13 — PRADEEP RAVIKUMAR ★★★★
+# #1 — Pradeep RavikumarPRADEEP RAVIKUMAR ★★★★
 
 **Title:** Professor, Machine Learning Department
 **Department:** MLD, School of Computer Science, CMU
@@ -10,7 +10,7 @@
 - **FLAME Center** member
 
 ## 2. Contact
-- **Email:** (MLD faculty directory)
+- **Email:** pradeepr@cs.cmu.edu
 
 ## 3. Research Summary
 Pradeep Ravikumar is a **Professor in the Machine Learning Department at CMU** and a member of the **FLAME Center**. His research interests include **LLM understanding, neuro-symbolic architectures, and reliability**.

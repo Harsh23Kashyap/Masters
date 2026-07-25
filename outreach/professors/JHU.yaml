@@ -59,12 +59,12 @@ professors:
   - id: suchi_saria
     rank: 99
     tier: 3
-    name: "SUCHI SARIA"
+    name: "Suchi Saria"
     title: "**Bloomberg Distinguished Professor** of Computer Science and Health Sciences at Johns Hopkins University; founding CEO of Bayesian Health (clinical AI platform deployed at hundreds of US hospitals)"
     email: ssaria@cs.jhu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Suchi Saria is **THE machine learning for healthcare person at Johns Hopkins University..."
+    subject: "SDE @ Apple/Amazon — interested in Suchi Saria is THE machine learning for healthcare person at Johns Hopkins University a..."
 
     fit_pairs:
       - their_work: "Their NeurIPS, ICML, ICLR (foundational work, in the context of the research direction in this group."
@@ -80,12 +80,12 @@ professors:
   - id: jason_eisner
     rank: 99
     tier: 3
-    name: "JASON EISNER"
+    name: "Jason Eisner"
     title: "**Professor** of Computer Science at Johns Hopkins University; founding director of the JHU Center for Language and Speech Processing (CLSP); ex-Professor at Carnegie Mellon University"
     email: jason@cs.jhu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Jason Eisner is **THE computational linguistics and NLP person at Johns Hopkins Univers..."
+    subject: "SDE @ Apple/Amazon — interested in Jason Eisner is THE computational linguistics and NLP person at Johns Hopkins Universit..."
 
     fit_pairs:
       - their_work: "Their ACL, EMNLP, NAACL (foundational work, in the context of the research direction in this group."
@@ -101,12 +101,12 @@ professors:
   - id: mark_dredze
     rank: 99
     tier: 3
-    name: "MARK DREDZE"
+    name: "Mark Dredze"
     title: "**Professor** of Computer Science at Johns Hopkins University; founding director of the JHU Center for Language and Speech Processing (CLSP) Health and Social Media program"
     email: mdredze@cs.jhu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Mark Dredze is **THE NLP for health and social media person at Johns Hopkins University..."
+    subject: "SDE @ Apple/Amazon — interested in Mark Dredze is THE NLP for health and social media person at Johns Hopkins University a..."
 
     fit_pairs:
       - their_work: "Their ACL, EMNLP, NAACL (foundational work, in the context of the research direction in this group."
@@ -122,12 +122,12 @@ professors:
   - id: ben_van_durme
     rank: 99
     tier: 3
-    name: "BEN VAN DURME"
+    name: "Ben Van Durme"
     title: "**Professor** of Computer Science at Johns Hopkins University; co-PI at the JHU Center for Language and Speech Processing (CLSP); ex-Researcher at Microsoft Research"
     email: vandurme@cs.jhu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Ben Van Durme is **THE semantic parsing, fact extraction, and streaming NLP person at J..."
+    subject: "SDE @ Apple/Amazon — interested in Ben Van Durme is THE semantic parsing, fact extraction, and streaming NLP person at Joh..."
 
     fit_pairs:
       - their_work: "Their ACL, EMNLP, NAACL (foundational work, in the context of the research direction in this group."
@@ -143,12 +143,12 @@ professors:
   - id: ren__vidal
     rank: 99
     tier: 3
-    name: "RENÉ VIDAL"
+    name: "René Vidal"
     title: "**Bloomberg Distinguished Professor** of Biomedical Engineering and Computer Science at Johns Hopkins University; founding director of the JHU Mathematical Institute for Data Science (MINDS); ex-Professor at the University of Pennsylvania"
     email: rvidal@cs.jhu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in René Vidal is **THE computer vision, subspace clustering, and mathematical methods for ..."
+    subject: "SDE @ Apple/Amazon — interested in René Vidal is THE computer vision, subspace clustering, and mathematical methods for da..."
 
     fit_pairs:
       - their_work: "Their CVPR, ICCV, ECCV (foundational work, in the context of the research direction in this group."
@@ -164,12 +164,12 @@ professors:
   - id: alan_yuille
     rank: 99
     tier: 3
-    name: "ALAN YUILLE"
+    name: "Alan Yuille"
     title: "**Bloomberg Distinguished Professor** of Cognitive Science and Computer Science at Johns Hopkins University; ex-Professor at MIT and UCLA"
     email: ayuille@cs.jhu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Alan Yuille is **THE computer vision, Bayesian models, and mathematical aspects of deep..."
+    subject: "SDE @ Apple/Amazon — interested in Alan Yuille is THE computer vision, Bayesian models, and mathematical aspects of deep l..."
 
     fit_pairs:
       - their_work: "Their CVPR, ICCV, ECCV (foundational work, in the context of the research direction in this group."
@@ -185,12 +185,12 @@ professors:
   - id: russell_taylor
     rank: 99
     tier: 3
-    name: "RUSSELL TAYLOR"
+    name: "Russell Taylor"
     title: "**Professor** of Computer Science and Mechanical Engineering at Johns Hopkins University; founding director of the JHU Laboratory for Computational Sensing and Robotics (LCSR); ex-Researcher at IBM Research"
     email: rht@cs.jhu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Russell Taylor is **THE medical robotics and computer-integrated surgery person at John..."
+    subject: "SDE @ Apple/Amazon — interested in Russell Taylor is THE medical robotics and computer-integrated surgery person at Johns ..."
 
     fit_pairs:
       - their_work: "Their MICCAI (Medical Image Computing and Computer-Assisted Intervention work, in the context of the research direction in this group."
@@ -206,12 +206,12 @@ professors:
   - id: gregory_hager
     rank: 99
     tier: 3
-    name: "GREGORY HAGER"
+    name: "Gregory Hager"
     title: "**Professor** of Computer Science at Johns Hopkins University; co-director of the JHU Laboratory for Computational Sensing and Robotics (LCSR); ex-Professor at Yale"
     email: hager@cs.jhu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Gregory Hager is **THE computer vision, medical image analysis, and surgical robotics p..."
+    subject: "SDE @ Apple/Amazon — interested in Gregory Hager is THE computer vision, medical image analysis, and surgical robotics per..."
 
     fit_pairs:
       - their_work: "Their CVPR, ICCV, ECCV (foundational work, in the context of the research direction in this group."
@@ -227,12 +227,12 @@ professors:
   - id: vladimir_braverman
     rank: 99
     tier: 3
-    name: "VLADIMIR BRAVERMAN"
+    name: "Vladimir Braverman"
     title: "**Associate Professor** of Computer Science at Johns Hopkins University; PhD UCLA 2011 with Rafail Ostrovsky (ex-UCLA founding director of CICS, now Caltech)"
     email: vova@cs.jhu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Vladimir Braverman is **THE streaming algorithms and big data algorithms person at John..."
+    subject: "SDE @ Apple/Amazon — interested in Vladimir Braverman is THE streaming algorithms and big data algorithms person at Johns ..."
 
     fit_pairs:
       - their_work: "Their STOC, FOCS, SODA (foundational theory work, in the context of the research direction in this group."
@@ -248,12 +248,12 @@ professors:
   - id: david_yarowsky
     rank: 99
     tier: 3
-    name: "DAVID YAROWSKY"
+    name: "David Yarowsky"
     title: "**Professor** of Computer Science at Johns Hopkins University; co-PI at the JHU Center for Language and Speech Processing (CLSP); foundational work on word sense disambiguation and multilingual NLP"
     email: yarowsky@cs.jhu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in David Yarowsky is **THE word sense disambiguation, multilingual NLP, and cross-lingual ..."
+    subject: "SDE @ Apple/Amazon — interested in David Yarowsky is THE word sense disambiguation, multilingual NLP, and cross-lingual tr..."
 
     fit_pairs:
       - their_work: "Their ACL, EMNLP, NAACL, EACL, COLING (foundational work, in the context of the research direction in this group."
@@ -269,12 +269,12 @@ professors:
   - id: philipp_koehn
     rank: 99
     tier: 3
-    name: "PHILIPP KOEHN"
+    name: "Philipp Koehn"
     title: "**Professor** of Computer Science at Johns Hopkins University; creator of the Moses machine translation toolkit (the most widely used open-source MT system in the world); ACL Fellow"
     email: phi@cs.jhu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Philipp Koehn is **THE machine translation person at Johns Hopkins University** and one..."
+    subject: "SDE @ Apple/Amazon — interested in Philipp Koehn is THE machine translation person at Johns Hopkins University and one of ..."
 
     fit_pairs:
       - their_work: "Their ACL, EMNLP, NAACL (foundational work, in the context of the research direction in this group."
@@ -290,12 +290,12 @@ professors:
   - id: steven_salzberg
     rank: 99
     tier: 3
-    name: "STEVEN SALZBERG"
+    name: "Steven Salzberg"
     title: "**Bloomberg Distinguished Professor** of Computer Science and Biomedical Engineering at Johns Hopkins University; creator of the Bowtie sequence alignment tool (one of the most widely used bioinformatics tools in the world); ex-Director of the Center for Computational Biology at JHU"
     email: salzberg@cs.jhu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Steven Salzberg is **THE computational biology and bioinformatics person at Johns Hopki..."
+    subject: "SDE @ Apple/Amazon — interested in Steven Salzberg is THE computational biology and bioinformatics person at Johns Hopkins..."
 
     fit_pairs:
       - their_work: "Their RECOMB, ISMB (foundational computational biology work, in the context of the research direction in this group."
@@ -311,12 +311,12 @@ professors:
   - id: rama_chellappa
     rank: 99
     tier: 3
-    name: "RAMA CHELLAPPA"
+    name: "Rama Chellappa"
     title: "**Bloomberg Distinguished Professor** of Electrical and Computer Engineering and Biomedical Engineering at Johns Hopkins University; ex-Professor at the University of Maryland (1974-2019, 45 years)"
     email: chellappa@jhu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Rama Chellappa is **THE face recognition, gait recognition, and image processing person..."
+    subject: "SDE @ Apple/Amazon — interested in Rama Chellappa is THE face recognition, gait recognition, and image processing person a..."
 
     fit_pairs:
       - their_work: "Their CVPR, ICCV, ECCV (foundational work, in the context of the research direction in this group."
@@ -332,12 +332,12 @@ professors:
   - id: amitabh_varshney
     rank: 99
     tier: 3
-    name: "AMITABH VARSHNEY"
+    name: "Amitabh Varshney"
     title: "**Dean of the JHU Whiting School of Engineering**; **Professor** of Computer Science at Johns Hopkins University; founding director of the JHU Institute for Assured Autonomy"
     email: varshney@cs.jhu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Amitabh Varshney is **THE computer graphics, visualization, and augmented reality perso..."
+    subject: "SDE @ Apple/Amazon — interested in Amitabh Varshney is THE computer graphics, visualization, and augmented reality person ..."
 
     fit_pairs:
       - their_work: "Their SIGGRAPH, SIGGRAPH Asia (foundational computer graphics work, in the context of the research direction in this group."
@@ -353,12 +353,12 @@ professors:
   - id: joshua_t__vogelstein
     rank: 99
     tier: 3
-    name: "JOSHUA T. VOGELSTEIN"
+    name: "Joshua T. Vogelstein"
     title: "**Professor** of Biomedical Engineering and Computer Science at Johns Hopkins University; founding director of the JHU NeuroData Lab; co-creator of the Neurodata Without Borders (NWB) standard"
     email: jovo@jhu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Joshua T. Vogelstein is **THE graph signal processing, connectomics, and ML for neurosc..."
+    subject: "SDE @ Apple/Amazon — interested in Joshua T. Vogelstein is THE graph signal processing, connectomics, and ML for neuroscie..."
 
     fit_pairs:
       - their_work: "Their NeurIPS, ICML (foundational ML work, in the context of the research direction in this group."
@@ -374,12 +374,12 @@ professors:
   - id: carey_priebe
     rank: 99
     tier: 3
-    name: "CAREY PRIEBE"
+    name: "Carey Priebe"
     title: "**Professor** of Applied Mathematics and Statistics at Johns Hopkins University; founding director of the JHU Center for Imaging Science (CIS); foundational work on manifold learning and brain graphs"
     email: cep@ams.jhu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Carey Priebe is **THE manifold learning, brain graphs, and statistical methods for netw..."
+    subject: "SDE @ Apple/Amazon — interested in Carey Priebe is THE manifold learning, brain graphs, and statistical methods for networ..."
 
     fit_pairs:
       - their_work: "Their NeurIPS, ICML, AISTATS (foundational ML work, in the context of the research direction in this group."
@@ -395,12 +395,12 @@ professors:
   - id: daniel_khashabi
     rank: 99
     tier: 3
-    name: "DANIEL KHASHABI"
+    name: "Daniel Khashabi"
     title: "**Assistant Professor** of Computer Science at Johns Hopkins University; co-PI at the JHU Center for Language and Speech Processing (CLSP); ex-Researcher at the Allen Institute for AI (AI2)"
     email: danielk@cs.jhu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Daniel Khashabi is **THE question answering, commonsense reasoning, and NLP person at J..."
+    subject: "SDE @ Apple/Amazon — interested in Daniel Khashabi is THE question answering, commonsense reasoning, and NLP person at Joh..."
 
     fit_pairs:
       - their_work: "Their ACL, EMNLP, NAACL (foundational work, in the context of the research direction in this group."
@@ -416,12 +416,12 @@ professors:
   - id: james_foulds
     rank: 99
     tier: 3
-    name: "JAMES FOULDS"
+    name: "James Foulds"
     title: "**Associate Professor** of Computer Science at Johns Hopkins University; foundational work on probabilistic graphical models and fairness in ML"
     email: jfoulds@cs.jhu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in James Foulds is **THE probabilistic graphical models, fairness in ML, and ML for social..."
+    subject: "SDE @ Apple/Amazon — interested in James Foulds is THE probabilistic graphical models, fairness in ML, and ML for social g..."
 
     fit_pairs:
       - their_work: "Their NeurIPS, ICML, AISTATS (foundational work, in the context of the research direction in this group."
@@ -437,12 +437,12 @@ professors:
   - id: nirupam_roy
     rank: 99
     tier: 3
-    name: "NIRUPAM ROY"
+    name: "Nirupam Roy"
     title: "**Associate Professor** of Computer Science at Johns Hopkins University; foundational work on embedded systems, IoT, and mobile sensing security"
     email: nirupam@cs.jhu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Nirupam Roy is **THE embedded systems, IoT, and mobile sensing security person at Johns..."
+    subject: "SDE @ Apple/Amazon — interested in Nirupam Roy is THE embedded systems, IoT, and mobile sensing security person at Johns H..."
 
     fit_pairs:
       - their_work: "Their MobiSys, SenSys, IPSN (foundational mobile systems work, in the context of the research direction in this group."
@@ -458,12 +458,12 @@ professors:
   - id: s__rao_kosaraju
     rank: 99
     tier: 3
-    name: "S. RAO KOSARAJU"
+    name: "S. Rao Kosaraju"
     title: "**Professor Emeritus** of Computer Science at Johns Hopkins University; foundational work on string algorithms, computational biology, and algorithms; PhD advisor was David Huffman (he of Huffman coding)"
     email: kosaraju@cs.jhu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in S. Rao Kosaraju is **THE algorithms, string algorithms, and computational biology perso..."
+    subject: "SDE @ Apple/Amazon — interested in S. Rao Kosaraju is THE algorithms, string algorithms, and computational biology person ..."
 
     fit_pairs:
       - their_work: "Their STOC, FOCS, SODA (foundational theory work, in the context of the research direction in this group."

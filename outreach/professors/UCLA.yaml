@@ -59,12 +59,12 @@ professors:
   - id: stefano_soatto
     rank: 1
     tier: 1
-    name: "STEFANO SOATTO"
+    name: "Stefano Soatto"
     title: "Professor of Computer Science and Electrical Engineering; Director, UCLA Vision Lab; **VP of Agentic AI at AWS** (Mar 2025-present, on leave from UCLA)"
     email: soatto@ucla.edu
     response_likelihood: "**Very High** for the right framing — he is currently at AWS; an incoming Amazon SDE II emailing about Bedrock / Kendra / Q is the most leveraged institutional tie possible"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **computer vision and AI researchers** in the world, currently on ..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential computer vision and AI researchers in the world, currently on leav..."
 
     fit_pairs:
       - their_work: "The multi-model foundation model platform you lead."
@@ -82,12 +82,12 @@ professors:
   - id: nanyun__violet__peng
     rank: 2
     tier: 1
-    name: "NANYUN (VIOLET) PENG"
+    name: "Nanyun (violet) Peng"
     title: "Associate Professor of Computer Science; Director, PLUS Lab (Peng's Language Understanding & Synthesis)"
     email: violetpeng@cs.ucla.edu
     response_likelihood: "**Very High** — Assoc Prof, multiple MS alumni, NAACL Outstanding Paper, very responsive to strong applicants"
 
-    subject: "SDE @ Apple/Amazon — interested in Nanyun (Violet) Peng is one of the most influential **NLP researchers** of her generati..."
+    subject: "SDE @ Apple/Amazon — interested in Nanyun (Violet) Peng is one of the most influential NLP researchers of her generation, ..."
 
     fit_pairs:
       - their_work: "\"The Woman Worked as a Babysitter: On Biases in Language Generation\" (EMNLP 2019, 940+ citations) — the foundational LLM bias paper."
@@ -105,12 +105,12 @@ professors:
   - id: yizhou_sun
     rank: 3
     tier: 2
-    name: "YIZHOU SUN"
+    name: "Yizhou Sun"
     title: "Professor of Computer Science; Co-Director, Scalable Analytics Institute (ScAi)"
     email: yzsun@cs.ucla.edu
     response_likelihood: "**High** — Prof, very responsive, Amazon Research Award gives direct tie, GraphRAG is hot"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **data mining, graph learning, and AI** researchers of her generation"
+    subject: "SDE @ Apple/Amazon — interested in the most influential data mining, graph learning, and AI researchers of her generation"
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the GraphRAG + Graph Foundation Models + Amazon Research Award lineage is the most direct institutional tie at UCLA."
@@ -128,12 +128,12 @@ professors:
   - id: kai_wei_chang
     rank: 4
     tier: 2
-    name: "KAI-WEI CHANG"
+    name: "Kai-wei Chang"
     title: "Associate Professor of Computer Science; Director, UCLA NLP Group"
     email: kwchang@cs.ucla.edu
     response_likelihood: "**High** — Assoc Prof, NLP Group Director, very responsive, multiple MS alumni"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **NLP researchers** of his generation, with a singular focus on **..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential NLP researchers of his generation, with a singular focus on multil..."
 
     fit_pairs:
       - their_work: "\"The Woman Worked as a Babysitter: On Biases in Language Generation\" (EMNLP 2019, 940+ citations) — co-author."
@@ -151,12 +151,12 @@ professors:
   - id: cho_jui_hsieh
     rank: 5
     tier: 2
-    name: "CHO-JUI HSIEH"
+    name: "Cho-jui Hsieh"
     title: "Associate Professor of Computer Science; Co-Founder, Arena"
     email: chohsieh@cs.ucla.edu
     response_likelihood: "**High** — Assoc Prof, multiple MS alumni, Arena is hiring-adjacent, very responsive"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **machine learning and AI systems researchers** of his generation,..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential machine learning and AI systems researchers of his generation, wit..."
 
     fit_pairs:
       - their_work: "\"Are Adversarial Examples Inevitable?\" (ICLR 2019) — your foundational adversarial paper."
@@ -174,12 +174,12 @@ professors:
   - id: aditya_grover
     rank: 6
     tier: 1
-    name: "ADITYA GROVER"
+    name: "Aditya Grover"
     title: "Assistant Professor of Computer Science; Co-Founder & CTO, Inception (Mercury)"
     email: adityag@cs.ucla.edu
     response_likelihood: "**Very High** — Asst Prof, Inception is hiring-adjacent, very responsive"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **generative AI, ML for science, and AI systems** researchers of h..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential generative AI, ML for science, and AI systems researchers of his g..."
 
     fit_pairs:
       - their_work: "\"Flow-GAN\" (AAAI 2017) — your combined likelihood/adversarial."
@@ -197,12 +197,12 @@ professors:
   - id: bolei_zhou
     rank: 7
     tier: 2
-    name: "BOLEI ZHOU"
+    name: "Bolei Zhou"
     title: "Associate Professor of Computer Science and Computational Medicine; Chief AI Scientist, Coco Robotics"
     email: bolei@cs.ucla.edu
     response_likelihood: "**High** — Assoc Prof (recently promoted), very responsive, multiple MS alumni"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **computer vision and robot learning** researchers of his generati..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential computer vision and robot learning researchers of his generation, ..."
 
     fit_pairs:
       - their_work: "\"Object Detectors Emerge in Deep Scene CNNs\" (ICLR 2015) — your early interpretability work."
@@ -220,12 +220,12 @@ professors:
   - id: saadia_gabriel
     rank: 8
     tier: 1
-    name: "SAADIA GABRIEL"
+    name: "Saadia Gabriel"
     title: "Assistant Professor of Computer Science; Director, MARS Lab (Misinformation, AI & Responsible Society)"
     email: saadia@cs.ucla.edu
     response_likelihood: "**Very High** — Asst Prof, very responsive, MARS Lab is hiring"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **LLM safety, misinformation, and responsible AI** researchers of ..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential LLM safety, misinformation, and responsible AI researchers of her ..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the LLM safety and misinformation work is direct to Amazon's Responsible AI team and Apple's on-device LLM safety."
@@ -243,12 +243,12 @@ professors:
   - id: sriram_sankararaman
     rank: 9
     tier: 2
-    name: "SRIRAM SANKARARAMAN"
+    name: "Sriram Sankararaman"
     title: "Associate Professor of Computer Science and Human Genetics; Director, Machine Learning and Genomics Lab"
     email: sriram@cs.ucla.edu
     response_likelihood: "Medium-High — Assoc Prof, very responsive, but biomedical focus is the primary"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **computational genomics, statistical genetics, and ML for biomedi..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential computational genomics, statistical genetics, and ML for biomedica..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the ML for biomedical data + genomic privacy work is direct to Amazon AWS Health and Apple's Health products."
@@ -266,12 +266,12 @@ professors:
   - id: baharan_mirzasoleiman
     rank: 10
     tier: 2
-    name: "BAHARAN MIRZASOLEIMAN"
+    name: "Baharan Mirzasoleiman"
     title: "Assistant Professor of Computer Science; Director, BigML Group"
     email: baharan@cs.ucla.edu
     response_likelihood: "**High** — Asst Prof, very responsive, Amazon Research Award gives direct tie"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **large-scale machine learning and data-efficient ML** researchers..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential large-scale machine learning and data-efficient ML researchers of ..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the data-efficient training of foundation models + Amazon Research Award tie is direct to Amazon's training infrastructure."
@@ -289,12 +289,12 @@ professors:
   - id: carlo_zaniolo
     rank: 11
     tier: 2
-    name: "CARLO ZANIOLO"
+    name: "Carlo Zaniolo"
     title: "Distinguished Professor Emeritus of Computer Science; N.E. Friedmann Chair in Knowledge Science"
     email: zaniolo@cs.ucla.edu
     response_likelihood: "Medium-High — Emeritus but very active, Codd Award 2025 is the most recent recognition"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **database systems** researchers of his generation, and the 2025 r..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential database systems researchers of his generation, and the 2025 recip..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the Codd Award 2025 + Datalog + deductive databases is the most direct database tie at UCLA."
@@ -312,12 +312,12 @@ professors:
   - id: todd_millstein
     rank: 12
     tier: 2
-    name: "TODD MILLSTEIN"
+    name: "Todd Millstein"
     title: "Professor of Computer Science; Co-Director, NDA Lab (with George Varghese)"
     email: todd@cs.ucla.edu
     response_likelihood: "**High** — Prof, very responsive, SIGCOMM Award 2025 is the most recent recognition"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **programming languages and networking systems** researchers of hi..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential programming languages and networking systems researchers of his ge..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the SIGCOMM Award 2025 + Network Verification + NDA Lab is the most direct networking systems tie at UCLA."
@@ -335,12 +335,12 @@ professors:
   - id: wei_wang
     rank: 13
     tier: 2
-    name: "WEI WANG"
+    name: "Wei Wang"
     title: "Leonard Kleinrock Chair Professor of Computer Science and Computational Medicine; **CS Department Chair**; Director, Scalable Analytics Institute (ScAi)"
     email: weiwang@cs.ucla.edu
     response_likelihood: "Medium-High — CS Chair, very busy but responsive, ScAi is the institutional home"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **big data analytics, data mining, NLP, and computational medicine..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential big data analytics, data mining, NLP, and computational medicine r..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the big data + biomedical NLP + AWS Health tie is direct."
@@ -358,12 +358,12 @@ professors:
   - id: quanquan_gu
     rank: 14
     tier: 2
-    name: "QUANQUAN GU"
+    name: "Quanquan Gu"
     title: "Assistant Professor of Computer Science"
     email: qgu@cs.ucla.edu
     response_likelihood: "High — Asst Prof, very responsive, multiple MS alumni"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **machine learning theory, non-convex optimization, and differenti..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential machine learning theory, non-convex optimization, and differential..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the DP ML + non-convex optimization work is the most direct ML theory tie at UCLA."
@@ -381,12 +381,12 @@ professors:
   - id: demetri_terzopoulos
     rank: 15
     tier: 2
-    name: "DEMETRI TERZOPOULOS"
+    name: "Demetri Terzopoulos"
     title: "Distinguished Professor of Computer Science; Chancellor's Professor; MacArthur Fellow"
     email: dt@cs.ucla.edu
     response_likelihood: "Medium-High — Distinguished Prof, very responsive, but very senior"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **computer vision, computer graphics, and machine learning** resea..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential computer vision, computer graphics, and machine learning researche..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the MacArthur Fellowship + Snakes + Deformable Models lineage is the most foundational CV/CG tie at UCLA."
@@ -404,12 +404,12 @@ professors:
   - id: lianmin_zheng
     rank: 16
     tier: 2
-    name: "LIANMIN ZHENG"
+    name: "Lianmin Zheng"
     title: "Assistant Professor of Computer Science (incoming July 2026); Co-Creator of vLLM and SGLang"
     email: lianmin@cs.ucla.edu
     response_likelihood: "**High** — Incoming Asst Prof, recruiting, very responsive, will be looking for MS students"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **large-scale ML systems and LLM serving** researchers of his gene..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential large-scale ML systems and LLM serving researchers of his generati..."
 
     fit_pairs:
       - their_work: "LLM serving engine, the most widely used open-source LLM serving."
@@ -427,12 +427,12 @@ professors:
   - id: amit_sahai
     rank: 17
     tier: 2
-    name: "AMIT SAHAI"
+    name: "Amit Sahai"
     title: "Professor of Computer Science; **AI 2000 #1 in Theory**"
     email: sahai@cs.ucla.edu
     response_likelihood: "Medium-High — Prof, very responsive, but very theory-focused"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **theoretical computer science and cryptography** researchers of h..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential theoretical computer science and cryptography researchers of his g..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the iO + FE + ABE lineage is the most direct cryptography tie at UCLA."
@@ -450,12 +450,12 @@ professors:
   - id: adnan_darwiche
     rank: 18
     tier: 2
-    name: "ADNAN DARWICHE"
+    name: "Adnan Darwiche"
     title: "Professor of Computer Science; Director, Automated Reasoning Group"
     email: darwiche@cs.ucla.edu
     response_likelihood: "Medium-High — Prof, Former CS Chair, very responsive, but very senior"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **automated reasoning, probabilistic reasoning, and knowledge repr..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential automated reasoning, probabilistic reasoning, and knowledge repres..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the SDD + Bayesian Networks + knowledge compilation lineage is the most direct reasoning tie at UCLA."
@@ -473,12 +473,12 @@ professors:
   - id: mani_srivastava
     rank: 19
     tier: 2
-    name: "MANI SRIVASTAVA"
+    name: "Mani Srivastava"
     title: "Professor of Electrical and Computer Engineering and (by courtesy) Computer Science; Director, Network & Embedded Systems Laboratory"
     email: mbs@ucla.edu
     response_likelihood: "Medium-High — Prof, very responsive, but EE department (less direct for CS applicants)"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **networked and embedded systems, IoT, and cyber-physical systems*..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential networked and embedded systems, IoT, and cyber-physical systems re..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the IoT / CPS / edge computing tie is direct to Amazon's IoT/Edge and Apple's IoT products."
@@ -496,12 +496,12 @@ professors:
   - id: lixia_zhang
     rank: 20
     tier: 2
-    name: "LIXIA ZHANG"
+    name: "Lixia Zhang"
     title: "Professor of Computer Science; Director, Connection Lab; **2025 National Academy of Engineering**"
     email: lixia@cs.ucla.edu
     response_likelihood: "Medium-High — Prof, very responsive, NAE 2025 is the most recent recognition"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **Internet architecture and networking** researchers in the world,..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential Internet architecture and networking researchers in the world, wit..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the NAE 2025 + BGP + NDN lineage is the most direct Internet architecture tie at UCLA."

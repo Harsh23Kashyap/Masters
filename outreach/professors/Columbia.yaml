@@ -59,12 +59,12 @@ professors:
   - id: christos_papadimitriou
     rank: 1
     tier: 2
-    name: "CHRISTOS PAPADIMITRIOU"
+    name: "Christos Papadimitriou"
     title: "**Percy K. and Vida L. W. Hudson Professor of Computer Science** at Columbia; **ACM Fellow**, **NAS**, **NAE**; co-author of \"Computational Complexity\" + \"Combinatorial Optimization\" + \"The Theory of Database Concurrency Control\" + \"Logicomix\" (graphic novel); PhD Princeton 1976"
     email: christos@cs.columbia.edu
     response_likelihood: "**Medium-High** — Prof, very MS-friendly via formal MS"
 
-    subject: "SDE @ Apple/Amazon — interested in Christos Papadimitriou is **one of the most influential theoretical computer scientists..."
+    subject: "SDE @ Apple/Amazon — interested in Christos Papadimitriou is one of the most influential theoretical computer scientists i..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the \"Computational Complexity\" + \"Combinatorial Optimization\" + \"The Theory of Database Concurrency Control\" + \"Logicomix\" + ACM Fellow + NAS + NAE lineage is the most prestigious CS + complexity + game theor..."
@@ -82,12 +82,12 @@ professors:
   - id: mihalis_yannakakis
     rank: 2
     tier: 2
-    name: "MIHALIS YANNAKAKIS"
+    name: "Mihalis Yannakakis"
     title: "**Percy K. and Vida L. W. Hudson Professor of Computer Science** at Columbia; **ACM Fellow**, **NAS**, **NAE**; co-author of \"Elements of Structural Optimization\" book; PhD Princeton 1978"
     email: mihalis@cs.columbia.edu
     response_likelihood: "**Medium-High** — Prof, very MS-friendly via formal MS"
 
-    subject: "SDE @ Apple/Amazon — interested in Mihalis Yannakakis is **one of the most influential algorithms and complexity researche..."
+    subject: "SDE @ Apple/Amazon — interested in Mihalis Yannakakis is one of the most influential algorithms and complexity researchers..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the \"Elements of Structural Optimization\" + \"Foundations of Computer Science\" + ACM Fellow + NAS + NAE + PhD Princeton lineage is the most prestigious algorithms + structural complexity tie at Columbia."
@@ -105,12 +105,12 @@ professors:
   - id: kathleen_mckeown
     rank: 3
     tier: 2
-    name: "KATHLEEN McKEOWN"
+    name: "Kathleen Mckeown"
     title: "**Henry and Lucy Moses Professor of Science** at Columbia; **Columbia NLP Group** founder; **ACM Fellow**, **ACL Fellow**; PhD University of Pennsylvania 1982; **THE NLP person at Columbia**"
     email: kathy@cs.columbia.edu
     response_likelihood: "**High** — Prof, very approachable, very responsive to industry students"
 
-    subject: "SDE @ Apple/Amazon — interested in Kathleen McKeown is **one of the most influential NLP researchers in the world** and **..."
+    subject: "SDE @ Apple/Amazon — interested in Kathleen McKeown is one of the most influential NLP researchers in the world and THE NL..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the \"Columbia Newsblaster\" + Multi-Document Summarization + NLG + Columbia NLP Group founder + ACM Fellow + ACL Fellow + PhD UPenn (Aravind Joshi) lineage is the most direct NLP + summarization + LLM tie at C..."
@@ -128,12 +128,12 @@ professors:
   - id: carl_vondrick
     rank: 4
     tier: 1
-    name: "CARL VONDRICK"
+    name: "Carl Vondrick"
     title: "Assistant Professor of Computer Science; computer vision, \"When\" research, **MARS Lab (Multimodal AI Research for Social Good)** founder; PhD MIT 2017 (Antonio Torralba); **the most direct CV + LLM tie at Columbia**"
     email: vondrick@cs.columbia.edu
     response_likelihood: "**Very High** — Asst Prof, very approachable, very responsive, very MS-friendly"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **computer vision, multimodal AI, and LLM agent** researchers of h..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential computer vision, multimodal AI, and LLM agent researchers of his g..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the \"Moments in Time\" + \"Visual Genome\" + MARS Lab + \"When\" research + PhD MIT (Torralba) + ex-Google DeepMind lineage is the most direct CV + multimodal + LLM agent tie at Columbia."
@@ -151,12 +151,12 @@ professors:
   - id: shree_nayar
     rank: 5
     tier: 2
-    name: "SHREE NAYAR"
+    name: "Shree Nayar"
     title: "**T. C. Chang Professor of Computer Science** at Columbia; **Columbia Imaging and Vision Lab** founder; computational photography, computer vision; PhD University of Maryland 1990"
     email: nayar@cs.columbia.edu
     response_likelihood: "**High** — Prof, very approachable, very responsive to industry students"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **computer vision, computational photography, and imaging** resear..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential computer vision, computational photography, and imaging researcher..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the Computational Cameras + Programmable Imaging + Catadioptric Cameras + Columbia Imaging and Vision Lab founder + T. C. Chang Professor + PhD UMD + ex-IBM T.J. Watson + ex-Bell Labs lineage is the most dire..."
@@ -174,12 +174,12 @@ professors:
   - id: richard_zemel
     rank: 6
     tier: 2
-    name: "RICHARD ZEMEL"
+    name: "Richard Zemel"
     title: "Professor of Computer Science; machine learning, computer vision, deep learning; PhD MIT 1993 (Tomaso Poggio); **the ML + CV person at Columbia**"
     email: zemel@cs.columbia.edu
     response_likelihood: "**High** — Prof, very approachable, very responsive to industry students"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **machine learning, computer vision, and deep learning** researche..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential machine learning, computer vision, and deep learning researchers o..."
 
     fit_pairs:
       - their_work: "\"Winner-Take-All\" (the foundational autoencoder paper) — your foundational."
@@ -197,12 +197,12 @@ professors:
   - id: rocco_servedio
     rank: 7
     tier: 2
-    name: "ROCCO SERVEDIO"
+    name: "Rocco Servedio"
     title: "Professor of Computer Science; computational learning theory, machine learning theory; **ACM Fellow**, **NAS**; PhD Harvard 1999 (Les Valiant); **the ML theory person at Columbia**"
     email: rocco@cs.columbia.edu
     response_likelihood: "**Medium-High** — Prof, very MS-friendly via formal MS"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **computational learning theory and machine learning theory** rese..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential computational learning theory and machine learning theory research..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the \"Computational Learning Theory\" + \"PAC Learning\" + \"Boosting\" + \"Boolean Functions\" + ACM Fellow + NAS + PhD Harvard (Valiant) lineage is the most direct ML theory + PAC learning tie at Columbia."
@@ -220,12 +220,12 @@ professors:
   - id: daniel_hsu
     rank: 8
     tier: 1
-    name: "DANIEL HSU"
+    name: "Daniel Hsu"
     title: "Associate Professor of Computer Science and Statistics; machine learning theory, online learning, RL; PhD UC Berkeley 2010 (Michael Jordan); **the ML theory + online learning person at Columbia**"
     email: djhsu@cs.columbia.edu
     response_likelihood: "**Very High** — Asst Prof, very approachable, very responsive, very MS-friendly"
 
-    subject: "SDE @ Apple/Amazon — interested in the most active **machine learning theory, online learning, and RL** researchers of his..."
+    subject: "SDE @ Apple/Amazon — interested in the most active machine learning theory, online learning, and RL researchers of his gen..."
 
     fit_pairs:
       - their_work: "\"Adversarial Examples are Not Bugs, They are Features\" (verify) — your foundational."
@@ -243,12 +243,12 @@ professors:
   - id: eleni_drinea
     rank: 9
     tier: 2
-    name: "ELENI DRINEA"
+    name: "Eleni Drinea"
     title: "Professor of Computer Science; statistics, machine learning theory, deep learning theory; PhD MIT 2002; **the ML theory + statistics person at Columbia**"
     email: drinea@cs.columbia.edu
     response_likelihood: "**High** — Prof, very approachable, very responsive to industry students"
 
-    subject: "SDE @ Apple/Amazon — interested in the most active **statistics, machine learning theory, and deep learning theory** resea..."
+    subject: "SDE @ Apple/Amazon — interested in the most active statistics, machine learning theory, and deep learning theory researche..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the \"Statistical Machine Learning\" + \"PAC-Bayesian\" + \"Information-Theoretic Bounds\" + \"Bayesian Methods\" + \"Deep Learning Theory\" + PhD MIT 2002 + Sloan Research Fellowship lineage is the most direct ML theo..."
@@ -266,12 +266,12 @@ professors:
   - id: xi_chen
     rank: 10
     tier: 1
-    name: "XI CHEN"
+    name: "Xi Chen"
     title: "**Adam Smith Professor of Computer Science** at Columbia; optimization, learning theory, mechanism design; PhD Stanford 2006; **the optimization + ML theory person at Columbia**"
     email: xichen@cs.columbia.edu
     response_likelihood: "**Very High** — Asst Prof, very approachable, very responsive, very MS-friendly"
 
-    subject: "SDE @ Apple/Amazon — interested in the most active **optimization, learning theory, and mechanism design** researchers of ..."
+    subject: "SDE @ Apple/Amazon — interested in the most active optimization, learning theory, and mechanism design researchers of his ..."
 
     fit_pairs:
       - their_work: "\"Bayesian Mechanism Design\" papers — your throughline."
@@ -289,12 +289,12 @@ professors:
   - id: hod_lipson
     rank: 11
     tier: 2
-    name: "HOD LIPSON"
+    name: "Hod Lipson"
     title: "Professor of Computer Science; **Columbia Creative Machines Lab (CCML)** founder; robotics, AI, self-replication; co-author of \"Fabricated: The New World of 3D Printing\"; PhD Brandeis 2000"
     email: lipson@cs.columbia.edu
     response_likelihood: "**High** — Prof, very approachable, very responsive to industry students"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **AI, robotics, and self-replication** researchers of his generati..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential AI, robotics, and self-replication researchers of his generation, ..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the \"Fabricated\" + \"Driverless\" + \"Self-Replicating Machines\" + \"Evolutionary Robotics\" + CCML + PhD Brandeis (Pollack) + Sloan + NSF CAREER lineage is the most direct AI + robotics + 3D printing tie at Colum..."
@@ -312,12 +312,12 @@ professors:
   - id: shuran_song
     rank: 12
     tier: 1
-    name: "SHURAN SONG"
+    name: "Shuran Song"
     title: "Assistant Professor of Computer Science; computer vision, 3D perception, manipulation; PhD CMU 2016 (Abhinav Gupta); joined Columbia 2022; **the 3D perception + manipulation person at Columbia**"
     email: shurans@cs.columbia.edu
     response_likelihood: "**Very High** — Asst Prof, very approachable, very responsive, very MS-friendly"
 
-    subject: "SDE @ Apple/Amazon — interested in the most active **computer vision, 3D perception, and manipulation** researchers of her..."
+    subject: "SDE @ Apple/Amazon — interested in the most active computer vision, 3D perception, and manipulation researchers of her gen..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the \"3D Shape Understanding\" + \"Robotic Manipulation\" + \"3D Perception\" + \"Multimodal Perception\" + PhD CMU (Gupta) + ex-Princeton (Fei-Fei Li) + ex-Google DeepMind lineage is the most direct 3D perception + ..."
@@ -335,12 +335,12 @@ professors:
   - id: nakul_verma
     rank: 13
     tier: 2
-    name: "NAKUL VERMA"
+    name: "Nakul Verma"
     title: "Associate Professor of Computer Science; machine learning, theory, **Columbia ML Theory Group**; PhD MIT 2008; **the ML theory person at Columbia**"
     email: verma@cs.columbia.edu
     response_likelihood: "**High** — Asst Prof, very approachable, very responsive to industry students"
 
-    subject: "SDE @ Apple/Amazon — interested in the most active **machine learning, kernel methods, and manifold learning** researchers..."
+    subject: "SDE @ Apple/Amazon — interested in the most active machine learning, kernel methods, and manifold learning researchers of ..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the \"Kernel Methods\" + \"Manifold Learning\" + \"Multiclass Learning\" + \"Stable Learning\" + Columbia ML Theory Group + PhD MIT 2008 + Sloan (presumed) lineage is the most direct ML theory + kernel methods tie at..."
@@ -358,12 +358,12 @@ professors:
   - id: kenneth_ross
     rank: 14
     tier: 2
-    name: "KENNETH ROSS"
+    name: "Kenneth Ross"
     title: "Professor of Computer Science; databases; PhD Stanford; **the databases person at Columbia**"
     email: kar@cs.columbia.edu
     response_likelihood: "**Medium-High** — Prof, very MS-friendly via formal MS"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **database systems and query optimization** researchers of his gen..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential database systems and query optimization researchers of his generat..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the \"Database Systems: The Complete Book\" textbook + Query Optimization + Big Data + PhD Stanford + ex-IBM lineage is the most direct databases + query optimization tie at Columbia."
@@ -381,12 +381,12 @@ professors:
   - id: luis_gravano
     rank: 15
     tier: 2
-    name: "LUIS GRAVANO"
+    name: "Luis Gravano"
     title: "Professor of Computer Science; databases, information retrieval, **Columbia Digital Libraries / Center for Digital Research and Scholarship**; PhD Stanford 1995 (Hector Garcia-Molina); **the databases + IR person at Columbia**"
     email: gravano@cs.columbia.edu
     response_likelihood: "**Medium-High** — Prof, very MS-friendly via formal MS"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **databases, information retrieval, and digital libraries** resear..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential databases, information retrieval, and digital libraries researcher..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the \"Information Retrieval\" + \"Database Systems\" + \"Digital Libraries\" + PhD Stanford (Garcia-Molina) + Columbia Digital Libraries + Sloan (presumed) lineage is the most direct databases + IR + digital librar..."
@@ -404,12 +404,12 @@ professors:
   - id: david_jacobs
     rank: 16
     tier: 2
-    name: "DAVID JACOBS"
+    name: "David Jacobs"
     title: "Professor of Computer Science; computer vision, machine learning, **Columbia Vision Lab** founder; PhD MIT 1996; **the CV person at Columbia**"
     email: djacobs@cs.columbia.edu
     response_likelihood: "**Medium-High** — Prof, very MS-friendly via formal MS"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **computer vision, machine learning, and object recognition** rese..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential computer vision, machine learning, and object recognition research..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the \"ImageNet\" + \"Object Recognition\" + \"Perceptual Grouping\" + \"3D Object Recognition\" + Columbia Vision Lab founder + PhD MIT 1996 + Sloan (presumed) lineage is the most direct CV + object recognition tie a..."
@@ -427,12 +427,12 @@ professors:
   - id: xiafan__fred__jiang
     rank: 17
     tier: 2
-    name: "XIAFAN (FRED) JIANG"
+    name: "Xiafan (fred) Jiang"
     title: "Associate Professor of Computer Science; embedded systems, IoT, smart buildings; PhD CMU 2013; **the embedded + IoT person at Columbia**"
     email: fred@cs.columbia.edu
     response_likelihood: "**High** — Asst Prof, very approachable, very responsive to industry students"
 
-    subject: "SDE @ Apple/Amazon — interested in Xiaofan (Fred) Jiang is one of the most active **embedded systems, IoT, and smart build..."
+    subject: "SDE @ Apple/Amazon — interested in Xiaofan (Fred) Jiang is one of the most active embedded systems, IoT, and smart buildin..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the Smart Buildings + IoT + Embedded Systems + PhD CMU 2013 + Sloan (presumed) + NSF CAREER (presumed) lineage is the most direct embedded + IoT tie at Columbia."
@@ -450,12 +450,12 @@ professors:
   - id: changxi_zheng
     rank: 18
     tier: 2
-    name: "CHANGXI ZHENG"
+    name: "Changxi Zheng"
     title: "Associate Professor of Computer Science; computer vision, computational photography, 3D reconstruction; PhD MIT 2012 (Wojciech Matusik); **the CV + computational photography person at Columbia**"
     email: cxz@cs.columbia.edu
     response_likelihood: "**High** — Asst Prof, very approachable, very responsive to industry students"
 
-    subject: "SDE @ Apple/Amazon — interested in the most active **computer vision, computational photography, and 3D reconstruction** r..."
+    subject: "SDE @ Apple/Amazon — interested in the most active computer vision, computational photography, and 3D reconstruction resea..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the Computational Photography + 3D Reconstruction + Audio-Visual Modeling + PhD MIT (Matusik) + ex-MIT CSAIL lineage is the most direct CV + computational photography + 3D reconstruction tie at Columbia."
@@ -473,12 +473,12 @@ professors:
   - id: owen_rambow
     rank: 19
     tier: 2
-    name: "OWEN RAMBOW"
+    name: "Owen Rambow"
     title: "Senior Research Scientist at Columbia CS; **NLP tools / computational linguistics** expert; PhD University of Pennsylvania; co-PI on **Linguistic Annotation** frameworks; the \"NLP tools\" person at Columbia"
     email: rambow@cs.columbia.edu
     response_likelihood: "**Medium-High** — Senior Research Scientist, collaborative with McKeown's group, very MS-friendly via the NLP Group"
 
-    subject: "SDE @ Apple/Amazon — interested in the most experienced **NLP tools and computational linguistics** researchers in the wor..."
+    subject: "SDE @ Apple/Amazon — interested in the most experienced NLP tools and computational linguistics researchers in the world, ..."
 
     fit_pairs:
       - their_work: "\"A Unified Linguistic Annotation\" framework — your co-PI / co-author work."
@@ -496,12 +496,12 @@ professors:
   - id: smaranda_muresan
     rank: 20
     tier: 2
-    name: "SMARANDA MURESAN"
+    name: "Smaranda Muresan"
     title: "Assistant Professor of Computer Science at Columbia; **Co-Director of the Columbia NLP Group** (with Kathleen McKeown); PhD University of Toronto; **NLP + computational social science + multilingual NLP**; native Romanian"
     email: smara@cs.columbia.edu
     response_likelihood: "**Medium-High** — Asst Prof, co-Director of NLP Group, very approachable, very responsive to industry students"
 
-    subject: "SDE @ Apple/Amazon — interested in rising NLP + computational social scienceresearcher with a focus on **building practica..."
+    subject: "SDE @ Apple/Amazon — interested in rising NLP + computational social science researcher with a focus on building practical..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the \"FANDANGO\" + iSarcasm + Figurative Language + AMR + Multilingual NLP + Co-Director of Columbia NLP Group + PhD Toronto + native Romanian lineage is the most direct NLP + computational social science + mul..."

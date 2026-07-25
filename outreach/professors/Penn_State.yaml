@@ -59,12 +59,12 @@ professors:
   - id: patrick_mcdaniel
     rank: 99
     tier: 3
-    name: "PATRICK MCDANIEL"
+    name: "Patrick Mcdaniel"
     title: "**Distinguished Professor** of Computer Science and Engineering at The Pennsylvania State University; foundational work on security, systems security, AI"
     email: mcdaniel@cse.psu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Patrick McDaniel is **THE security, systems security, and mobile security person at Pen..."
+    subject: "SDE @ Apple/Amazon — interested in Patrick McDaniel is THE security, systems security, and mobile security person at Penn ..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, AT&T, Cisco work, in the context of the research direction in this group."
@@ -80,12 +80,12 @@ professors:
   - id: trent_jaeger
     rank: 99
     tier: 3
-    name: "TRENT JAEGER"
+    name: "Trent Jaeger"
     title: "**Professor** of Computer Science and Engineering at The Pennsylvania State University; foundational work on security, systems security, AI"
     email: tjaeger@cse.psu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Trent Jaeger is **THE security, systems security, and OS security person at Penn State*..."
+    subject: "SDE @ Apple/Amazon — interested in Trent Jaeger is THE security, systems security, and OS security person at Penn State an..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (IBM, Google, Microsoft, Cisco work, in the context of the research direction in this group."
@@ -101,12 +101,12 @@ professors:
   - id: anand_sivasubramanian
     rank: 99
     tier: 3
-    name: "ANAND SIVASUBRAMANIAN"
+    name: "Anand Sivasubramanian"
     title: "**Professor** of Computer Science and Engineering at The Pennsylvania State University; foundational work on systems, networking, distributed systems, AI"
     email: anand@cse.psu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Anand Sivasubramanian is **THE systems, networking, and distributed systems person at P..."
+    subject: "SDE @ Apple/Amazon — interested in Anand Sivasubramanian is THE systems, networking, and distributed systems person at Pen..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Bell Labs, Cisco work, in the context of the research direction in this group."
@@ -122,12 +122,12 @@ professors:
   - id: john_m__carroll
     rank: 99
     tier: 3
-    name: "JOHN M. CARROLL"
+    name: "John M. Carroll"
     title: "**Distinguished Professor** of Information Sciences and Technology at The Pennsylvania State University; foundational work on HCI, AI"
     email: jmc56@psu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in John M. Carroll is **THE HCI, human-centered design, and scenario-based design person a..."
+    subject: "SDE @ Apple/Amazon — interested in John M. Carroll is THE HCI, human-centered design, and scenario-based design person at ..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, IBM, Apple work, in the context of the research direction in this group."
@@ -143,12 +143,12 @@ professors:
   - id: vasant_honavar
     rank: 99
     tier: 3
-    name: "VASANT HONAVAR"
+    name: "Vasant Honavar"
     title: "**Professor** of Information Sciences and Technology at The Pennsylvania State University; foundational work on AI, ML, data mining"
     email: vhonavar@psu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Vasant Honavar is **THE AI, ML, and data mining person at Penn State** and one of the m..."
+    subject: "SDE @ Apple/Amazon — interested in Vasant Honavar is THE AI, ML, and data mining person at Penn State and one of the most ..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Meta work, in the context of the research direction in this group."
@@ -164,12 +164,12 @@ professors:
   - id: yanxi_liu
     rank: 99
     tier: 3
-    name: "YANXI LIU"
+    name: "Yanxi Liu"
     title: "**Professor** of Computer Science and Engineering at The Pennsylvania State University; foundational work on computer vision, AI"
     email: yanxi@psu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Yanxi Liu is **THE computer vision, group motion analysis, and gait recognition person ..."
+    subject: "SDE @ Apple/Amazon — interested in Yanxi Liu is THE computer vision, group motion analysis, and gait recognition person at..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Meta work, in the context of the research direction in this group."
@@ -185,12 +185,12 @@ professors:
   - id: c__lee_giles
     rank: 99
     tier: 3
-    name: "C. LEE GILES"
+    name: "C. Lee Giles"
     title: "**Professor** of Information Sciences and Technology at The Pennsylvania State University; foundational work on AI, ML, document analysis"
     email: giles@ist.psu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in C. Lee Giles is **THE AI, ML, and document analysis person at Penn State** and one of t..."
+    subject: "SDE @ Apple/Amazon — interested in C. Lee Giles is THE AI, ML, and document analysis person at Penn State and one of the m..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, NEC, IBM work, in the context of the research direction in this group."
@@ -206,12 +206,12 @@ professors:
   - id: martin_f_rer
     rank: 99
     tier: 3
-    name: "MARTIN FÜRER"
+    name: "Martin Fürer"
     title: "**Professor** of Computer Science and Engineering at The Pennsylvania State University; foundational work on theory, computational complexity, AI"
     email: furer@cse.psu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Martin Fü rer is **THE theory, computational complexity, and algorithms person at Penn ..."
+    subject: "SDE @ Apple/Amazon — interested in Martin Fü rer is THE theory, computational complexity, and algorithms person at Penn St..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, IBM work, in the context of the research direction in this group."
@@ -227,12 +227,12 @@ professors:
   - id: stephen_g__simpson
     rank: 99
     tier: 3
-    name: "STEPHEN G. SIMPSON"
+    name: "Stephen G. Simpson"
     title: "**Professor** of Computer Science and Engineering at The Pennsylvania State University; foundational work on theory, mathematical logic, AI"
     email: simpson@cse.psu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Stephen G. Simpson is **THE theory, mathematical logic, and computability theory person..."
+    subject: "SDE @ Apple/Amazon — interested in Stephen G. Simpson is THE theory, mathematical logic, and computability theory person a..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, IBM work, in the context of the research direction in this group."
@@ -248,12 +248,12 @@ professors:
   - id: jesse_l__barlow
     rank: 99
     tier: 3
-    name: "JESSE L. BARLOW"
+    name: "Jesse L. Barlow"
     title: "**Professor** of Computer Science and Engineering at The Pennsylvania State University; foundational work on numerical analysis, algorithms, AI"
     email: barlow@cse.psu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Jesse L. Barlow is **THE numerical analysis and algorithms person at Penn State** and o..."
+    subject: "SDE @ Apple/Amazon — interested in Jesse L. Barlow is THE numerical analysis and algorithms person at Penn State and one o..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, IBM work, in the context of the research direction in this group."
@@ -269,12 +269,12 @@ professors:
   - id: rebecca_passonneau
     rank: 99
     tier: 3
-    name: "REBECCA PASSONNEAU"
+    name: "Rebecca Passonneau"
     title: "Professor of Information Sciences and Technology at The Pennsylvania State University; foundational work on NLP, dialogue, computational semantics"
     email: rjp49@psu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Rebecca Passonneau is **THE NLP + computational semantics + dialogue person at Penn Sta..."
+    subject: "SDE @ Apple/Amazon — interested in Rebecca Passonneau is THE NLP + computational semantics + dialogue person at Penn State..."
 
     fit_pairs:
       - their_work: "Their Compute resources** via Penn State IST work, in the context of the research direction in this group."
@@ -290,12 +290,12 @@ professors:
   - id: danfeng_zhang
     rank: 99
     tier: 3
-    name: "DANFENG ZHANG"
+    name: "Danfeng Zhang"
     title: "Professor of Computer Science and Engineering at The Pennsylvania State University; foundational work on security, programming languages, formal methods"
     email: danfeng@psu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Danfeng Zhang is **THE security + programming languages + formal methods person at Penn..."
+    subject: "SDE @ Apple/Amazon — interested in Danfeng Zhang is THE security + programming languages + formal methods person at Penn S..."
 
     fit_pairs:
       - their_work: "Their Compute resources** via Penn State CSE work, in the context of the research direction in this group."
@@ -311,12 +311,12 @@ professors:
   - id: suhang_wang
     rank: 99
     tier: 3
-    name: "SUHANG WANG"
+    name: "Suhang Wang"
     title: "Associate Professor of Information Sciences and Technology at The Pennsylvania State University; foundational work on ML, data mining, graph neural networks"
     email: szw494@psu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Suhang Wang is **THE ML + data mining + graph neural networks person at Penn State (you..."
+    subject: "SDE @ Apple/Amazon — interested in Suhang Wang is THE ML + data mining + graph neural networks person at Penn State (young..."
 
     fit_pairs:
       - their_work: "Their Compute resources** via Penn State IST work, in the context of the research direction in this group."
@@ -332,12 +332,12 @@ professors:
   - id: xiang_zhang
     rank: 99
     tier: 3
-    name: "XIANG ZHANG"
+    name: "Xiang Zhang"
     title: "Associate Professor of Computer Science and Engineering at The Pennsylvania State University; foundational work on ML, deep learning, computer vision"
     email: xzz12@psu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Xiang Zhang is **THE ML + deep learning + computer vision person at Penn State** and on..."
+    subject: "SDE @ Apple/Amazon — interested in Xiang Zhang is THE ML + deep learning + computer vision person at Penn State and one of..."
 
     fit_pairs:
       - their_work: "Their Compute resources** via Penn State CSE work, in the context of the research direction in this group."
@@ -353,12 +353,12 @@ professors:
   - id: prasenjit_mitra
     rank: 99
     tier: 3
-    name: "PRASENJIT MITRA"
+    name: "Prasenjit Mitra"
     title: "Professor of Information Sciences and Technology at The Pennsylvania State University; foundational work on databases, data science, information retrieval"
     email: pmitra@ist.psu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Prasenjit Mitra is **THE databases + data science + information retrieval person at Pen..."
+    subject: "SDE @ Apple/Amazon — interested in Prasenjit Mitra is THE databases + data science + information retrieval person at Penn ..."
 
     fit_pairs:
       - their_work: "Their Compute resources** via Penn State IST work, in the context of the research direction in this group."
@@ -374,12 +374,12 @@ professors:
   - id: dongwon_lee
     rank: 99
     tier: 3
-    name: "DONGWON LEE"
+    name: "Dongwon Lee"
     title: "Professor of Information Sciences and Technology at The Pennsylvania State University; foundational work on databases, NLP, data science"
     email: dongwon@psu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Dongwon Lee is **THE databases + NLP + data science person at Penn State** and one of t..."
+    subject: "SDE @ Apple/Amazon — interested in Dongwon Lee is THE databases + NLP + data science person at Penn State and one of the m..."
 
     fit_pairs:
       - their_work: "Their Compute resources** via Penn State IST work, in the context of the research direction in this group."
@@ -395,12 +395,12 @@ professors:
   - id: zhenhui_li__jessie
     rank: 99
     tier: 3
-    name: "ZHENHUI LI (JESSIE)"
+    name: "Zhenhui Li (jessie)"
     title: "Associate Professor of Information Sciences and Technology at The Pennsylvania State University; foundational work on data mining, urban computing, ML"
     email: jessieli@psu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Zhenhui (Jessie) Li is **THE data mining + urban computing + spatial-temporal data pers..."
+    subject: "SDE @ Apple/Amazon — interested in Zhenhui (Jessie) Li is THE data mining + urban computing + spatial-temporal data person..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Microsoft, Amazon work, in the context of the research direction in this group."
@@ -416,12 +416,12 @@ professors:
   - id: sencun_zhu
     rank: 99
     tier: 3
-    name: "SENCUN ZHU"
+    name: "Sencun Zhu"
     title: "Professor of Computer Science and Engineering at The Pennsylvania State University; foundational work on security, networking, mobile, IoT"
     email: sxz16@psu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Sencun Zhu is **THE security + networking + mobile + IoT security person at Penn State*..."
+    subject: "SDE @ Apple/Amazon — interested in Sencun Zhu is THE security + networking + mobile + IoT security person at Penn State an..."
 
     fit_pairs:
       - their_work: "Their Lab size:. Mid-size research group (typically 4-8 MS/PhD students work, in the context of the research direction in this group."
@@ -437,12 +437,12 @@ professors:
   - id: robert_collins
     rank: 99
     tier: 3
-    name: "ROBERT COLLINS"
+    name: "Robert Collins"
     title: "Professor of Computer Science and Engineering at The Pennsylvania State University; foundational work on computer vision, tracking, motion analysis"
     email: rcollins@psu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Robert Collins is **THE computer vision + visual tracking + motion analysis person at P..."
+    subject: "SDE @ Apple/Amazon — interested in Robert Collins is THE computer vision + visual tracking + motion analysis person at Pen..."
 
     fit_pairs:
       - their_work: "Their Lab size:. Mid-size research group (typically 4-8 MS/PhD students work, in the context of the research direction in this group."
@@ -458,12 +458,12 @@ professors:
   - id: kamesh_madduri
     rank: 99
     tier: 3
-    name: "KAMESH MADDURI"
+    name: "Kamesh Madduri"
     title: "Associate Professor of Computer Science and Engineering at The Pennsylvania State University; foundational work on high-performance computing, graph algorithms, computational science"
     email: madduri@psu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Kamesh Madduri is **THE HPC + graph algorithms + computational science person at Penn S..."
+    subject: "SDE @ Apple/Amazon — interested in Kamesh Madduri is THE HPC + graph algorithms + computational science person at Penn Sta..."
 
     fit_pairs:
       - their_work: "Their Compute resources** via Penn State CSE + ICDS (Institute for Computational an... work, in the context of the research direction in this group."

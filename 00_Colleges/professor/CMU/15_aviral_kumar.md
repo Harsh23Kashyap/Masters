@@ -1,4 +1,4 @@
-# #15 — AVIRAL KUMAR ★★★★
+# #1 — Aviral KumarAVIRAL KUMAR ★★★★
 
 **Title:** Assistant Professor, Machine Learning Department
 **Department:** MLD, School of Computer Science, CMU
@@ -11,7 +11,7 @@
 - **FLAME Center** member
 
 ## 2. Contact
-- **Email:** (MLD faculty directory)
+- **Email:** aviralku@andrew.cmu.edu
 
 ## 3. Research Summary
 Aviral Kumar is an **Assistant Professor in the Machine Learning Department at CMU** and a member of the **FLAME Center**. His research focuses on **reinforcement learning (RL) and foundation models and reinforcement learning**.

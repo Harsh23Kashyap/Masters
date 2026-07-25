@@ -59,12 +59,12 @@ professors:
   - id: vijay_kumar
     rank: 1
     tier: 2
-    name: "VIJAY KUMAR"
+    name: "Vijay Kumar"
     title: "**Nemirovsky Family Dean of Penn Engineering**; Professor (joint with MEAM, CIS, ESE); PhD Ohio State 1987; **multi-robot systems, robot swarms, micro aerial vehicles**; **THE most prominent CS + robotics person at Penn**; ex-Dean"
     email: kumar@seas.upenn.edu
     response_likelihood: "**High** — Dean, very approachable, very responsive to industry students"
 
-    subject: "SDE @ Apple/Amazon — interested in Vijay Kumar is **one of the most established robotics and multi-robot systems researche..."
+    subject: "SDE @ Apple/Amazon — interested in Vijay Kumar is one of the most established robotics and multi-robot systems researchers..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the Nemirovsky Family Dean of Penn Engineering + Professor of CIS, MEAM, and ESE + PhD Ohio State 1987 + Multi-Robot Systems + Swarm Robotics + MAVs lineage is the most direct robotics + multi-robot systems t..."
@@ -82,12 +82,12 @@ professors:
   - id: michael_kearns
     rank: 2
     tier: 2
-    name: "MICHAEL KEARNS"
+    name: "Michael Kearns"
     title: "Professor of CIS and Statistics (Wharton); **Founder / co-director of the NETS (Networked and Social Systems) program**; PhD Harvard 1989 (with Leslie Valiant); **THE most prominent ML theory / algorithmic ethics person at Penn**; ex-AT&T Bell Labs"
     email: mkearns@cis.upenn.edu
     response_likelihood: "**High** — Prof, very approachable, very responsive to industry students"
 
-    subject: "SDE @ Apple/Amazon — interested in Michael Kearns is **one of the most established and influential computer scientists in ..."
+    subject: "SDE @ Apple/Amazon — interested in Michael Kearns is one of the most established and influential computer scientists in th..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the Professor of CIS and Statistics (Wharton) + PhD Harvard 1989 (with Leslie Valiant) + Co-founder/co-director of the NETS program + Ex-AT&T Bell Labs + \"An Introduction to Computational Learning Theory\" + \"..."
@@ -105,12 +105,12 @@ professors:
   - id: aaron_roth
     rank: 3
     tier: 2
-    name: "AARON ROTH"
+    name: "Aaron Roth"
     title: "**Henry Salvatori Professor of Computer and Cognitive Science** at Penn CIS; **Professor of Statistics and Data Science (Wharton)**; PhD Carnegie Mellon 2010 (with Avrim Blum); **Amazon Scholar** (THE most direct Amazon institutional tie at Penn); co-author of \"The Algorithmic Foundations of Differential Privacy\" (with Cynthia Dwork) and \"The Ethical Algorithm\" (with Michael Kearns); **THE differential privacy / algorithmic fairness person at Penn**"
     email: aaroth@cis.upenn.edu
     response_likelihood: "**High** — Prof, very approachable, very responsive to industry students"
 
-    subject: "SDE @ Apple/Amazon — interested in Aaron Roth is **one of the most established and rising algorithmic fairness / different..."
+    subject: "SDE @ Apple/Amazon — interested in Aaron Roth is one of the most established and rising algorithmic fairness / differentia..."
 
     fit_pairs:
       - their_work: "Ex-Amazon / Amazon Scholar status (THE most direct Amazon tie at Penn)."
@@ -128,12 +128,12 @@ professors:
   - id: rajeev_alur
     rank: 4
     tier: 2
-    name: "RAJEEV ALUR"
+    name: "Rajeev Alur"
     title: "**Zisman Family Professor** of Computer and Information Science at Penn; PhD Stanford 1989 (with David Dill); **ACM Fellow**; co-creator of **Timed Automata** and **Cost Automata**; **THE formal methods / verification person at Penn**"
     email: alur@cis.upenn.edu
     response_likelihood: "**High** — Prof, very approachable, very responsive to industry students"
 
-    subject: "SDE @ Apple/Amazon — interested in Rajeev Alur is **one of the most established and influential formal methods and verific..."
+    subject: "SDE @ Apple/Amazon — interested in Rajeev Alur is one of the most established and influential formal methods and verificat..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the Zisman Family Professor + PhD Stanford 1989 (with David Dill) + ACM Fellow + Founding Director of the ASSET Center + \"Timed Automata\" + \"Cost Automata\" + \"Principles of Cyber-Physical Systems\" + \"Model Ch..."
@@ -151,12 +151,12 @@ professors:
   - id: kostas_daniilidis
     rank: 5
     tier: 2
-    name: "KOSTAS DANIILIDIS"
+    name: "Kostas Daniilidis"
     title: "Professor of CIS at Penn; **GRASP Lab faculty**; PhD University of Karlsruhe (now KIT); **THE computer vision + robotics person at Penn**; co-author of \"Visual Odometry\" foundational papers"
     email: kostas@cis.upenn.edu
     response_likelihood: "**High** — Prof, very approachable, very responsive to industry students"
 
-    subject: "SDE @ Apple/Amazon — interested in Kostas Daniilidis is **one of the most established and rising CV + robotics researchers..."
+    subject: "SDE @ Apple/Amazon — interested in Kostas Daniilidis is one of the most established and rising CV + robotics researchers a..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the Professor of CIS + PhD University of Karlsruhe (now KIT) + GRASP Lab faculty + Visual Odometry + Hand-Eye Calibration + SLAM + 3D Reconstruction lineage is the most direct CV + robotics tie at Penn."
@@ -174,12 +174,12 @@ professors:
   - id: chris_callison_burch
     rank: 6
     tier: 2
-    name: "CHRIS CALLISON-BURCH"
+    name: "Chris Callison-burch"
     title: "Associate Professor of CIS at Penn; **Penn NLP Group leader**; PhD MIT 2001 (with Robert Berwick); **ex-Google**; **co-creator of \"BLEU\" and \"N-gram\"** foundational NLP metrics; **THE NLP person at Penn**"
     email: ccb@cis.upenn.edu
     response_likelihood: "**High** — Assoc Prof, very approachable, very responsive to industry students"
 
-    subject: "SDE @ Apple/Amazon — interested in Chris Callison-Burch is **one of the most established and rising NLP researchers at Pen..."
+    subject: "SDE @ Apple/Amazon — interested in Chris Callison-Burch is one of the most established and rising NLP researchers at Penn ..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the Associate Professor of CIS + PhD MIT 2001 (with Robert Berwick) + Penn NLP Group leader + Ex-Google + BLEU + Moses + N-gram + Machine Translation + Multilingual NLP lineage is the most direct NLP tie at P..."
@@ -197,12 +197,12 @@ professors:
   - id: lyle_ungar
     rank: 7
     tier: 2
-    name: "LYLE UNGAR"
+    name: "Lyle Ungar"
     title: "Professor of CIS at Penn; **Professor of Bioengineering** (secondary); PhD MIT 1984 (with Tom Mitchell, verify); **ex-AT&T Bell Labs**; **THE NLP + computational social science person at Penn**"
     email: ungar@cis.upenn.edu
     response_likelihood: "**High** — Prof, very approachable, very responsive to industry students"
 
-    subject: "SDE @ Apple/Amazon — interested in Lyle Ungar is **one of the most established and rising NLP + computational social scien..."
+    subject: "SDE @ Apple/Amazon — interested in Lyle Ungar is one of the most established and rising NLP + computational social science..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the Professor of CIS + Professor of Bioengineering (secondary) + PhD MIT 1984 (with Tom Mitchell, verify) + Ex-AT&T Bell Labs + Computational Social Science + Psychology NLP + Mental Health NLP lineage is the..."
@@ -220,12 +220,12 @@ professors:
   - id: osbert_bastani
     rank: 8
     tier: 2
-    name: "OSBERT BASTANI"
+    name: "Osbert Bastani"
     title: "Associate Professor of CIS at Penn; **PhD Stanford 2019** (with Percy Liang and Carlos Guestrin, verify); **ex-Stanford, ex-Google** (verify); **THE ML + formal methods + neural program synthesis person at Penn**"
     email: obastani@cis.upenn.edu
     response_likelihood: "**High** — Assoc Prof, very approachable, very responsive to industry students"
 
-    subject: "SDE @ Apple/Amazon — interested in Osbert Bastani is **one of the most established and rising ML + formal methods research..."
+    subject: "SDE @ Apple/Amazon — interested in Osbert Bastani is one of the most established and rising ML + formal methods researcher..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the Associate Professor of CIS + PhD Stanford 2019 (with Percy Liang and Carlos Guestrin, verify) + Ex-Stanford + Ex-Google + Neural Program Synthesis + Robust ML + Formal Methods + Verifiable AI lineage is t..."
@@ -243,12 +243,12 @@ professors:
   - id: zachary_ives
     rank: 9
     tier: 2
-    name: "ZACHARY IVES"
+    name: "Zachary Ives"
     title: "**Weiss Professor** of Computer and Information Science at Penn; **Founding Director of the ASSET Center**; PhD University of Washington (with Alon Halevy, verify); **THE databases person at Penn**"
     email: zives@cis.upenn.edu
     response_likelihood: "**High** — Prof, very approachable, very responsive to industry students"
 
-    subject: "SDE @ Apple/Amazon — interested in Zachary Ives is **one of the most established and rising database systems researchers a..."
+    subject: "SDE @ Apple/Amazon — interested in Zachary Ives is one of the most established and rising database systems researchers at ..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the Weiss Professor of CIS + Founding Director of the ASSET Center + PhD University of Washington (with Alon Halevy, verify) + \"Principles of Data Integration\" textbook (with Halevy) + Data Integration + Data..."
@@ -266,12 +266,12 @@ professors:
   - id: jianbo_shi
     rank: 10
     tier: 2
-    name: "JIANBO SHI"
+    name: "Jianbo Shi"
     title: "Professor of CIS at Penn; **GRASP Lab faculty**; PhD Carnegie Mellon University 1998 (with ... verify); **co-creator of \"Normalized Cuts\"** (foundational CV/image segmentation algorithm); **THE computer vision / image segmentation person at Penn**"
     email: jshi@cis.upenn.edu
     response_likelihood: "**High** — Prof, very approachable, very responsive to industry students"
 
-    subject: "SDE @ Apple/Amazon — interested in Jianbo Shi is **one of the most established and rising CV researchers at Penn** and **T..."
+    subject: "SDE @ Apple/Amazon — interested in Jianbo Shi is one of the most established and rising CV researchers at Penn and THE com..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the Professor of CIS + PhD Carnegie Mellon University 1998 + GRASP Lab faculty + \"Normalized Cuts\" + Spectral Methods + Image Segmentation + Motion Segmentation lineage is the most direct CV / image segmentat..."
@@ -289,12 +289,12 @@ professors:
   - id: rene_vidal
     rank: 11
     tier: 2
-    name: "RENE VIDAL"
+    name: "Rene Vidal"
     title: "Professor of CIS at Penn; **GRASP Lab faculty**; PhD UC Berkeley 2003 (with S. Shankar Sastry, verify); **co-creator of \"Generalized Principal Component Analysis (GPCA)\"**; **THE CV + ML + biomedical imaging person at Penn**"
     email: rvidal@cis.upenn.edu
     response_likelihood: "**High** — Prof, very approachable, very responsive to industry students"
 
-    subject: "SDE @ Apple/Amazon — interested in Rene Vidal is **one of the most established and rising CV + ML + biomedical imaging res..."
+    subject: "SDE @ Apple/Amazon — interested in Rene Vidal is one of the most established and rising CV + ML + biomedical imaging resea..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the Professor of CIS + PhD UC Berkeley 2003 (with S. Shankar Sastry, verify) + GRASP Lab faculty + GPCA + Subspace Clustering + Biomedical Imaging + Dynamic Vision lineage is the most direct CV + ML + biomedi..."
@@ -312,12 +312,12 @@ professors:
   - id: george_pappas
     rank: 12
     tier: 2
-    name: "GEORGE PAPPAS"
+    name: "George Pappas"
     title: "Professor of CIS and ESE at Penn; **GRASP Lab faculty**; PhD UC Berkeley 1998 (with Shankar Sastry, verify); **THE robotics + control + cyber-physical systems person at Penn**; ex-UC Berkeley, ex-ETH Zurich (verify)"
     email: pappasg@seas.upenn.edu
     response_likelihood: "**High** — Prof, very approachable, very responsive to industry students"
 
-    subject: "SDE @ Apple/Amazon — interested in George Pappas is **one of the most established and rising robotics + control researcher..."
+    subject: "SDE @ Apple/Amazon — interested in George Pappas is one of the most established and rising robotics + control researchers ..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the Professor of CIS and ESE + PhD UC Berkeley 1998 (with Shankar Sastry, verify) + Ex-UC Berkeley + Ex-ETH Zurich + GRASP Lab faculty + Control Systems + Cyber-Physical Systems + Autonomous Robots + Hybrid S..."
@@ -335,12 +335,12 @@ professors:
   - id: pratik_chaudhari
     rank: 13
     tier: 2
-    name: "PRATIK CHAUDHARI"
+    name: "Pratik Chaudhari"
     title: "Assistant Professor of CIS at Penn; PhD University of Southern California (with ... verify); **ex-Amazon AWS AI (research scientist, verify), ex-Toyota** (verify); **THE ML + CV + AI systems person at Penn (junior)**"
     email: chaudhar@cis.upenn.edu
     response_likelihood: "**High** — Asst Prof, very approachable, very responsive to industry students"
 
-    subject: "SDE @ Apple/Amazon — interested in Pratik Chaudhari is **one of the most established and rising ML + CV + AI systems resea..."
+    subject: "SDE @ Apple/Amazon — interested in Pratik Chaudhari is one of the most established and rising ML + CV + AI systems researc..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the Assistant Professor of CIS + PhD University of Southern California + Ex-Amazon AWS AI (research scientist) + Ex-Toyota + Deep Learning Theory + Generative Models + Computer Vision + AI Systems lineage is ..."
@@ -358,12 +358,12 @@ professors:
   - id: mark_yatskar
     rank: 14
     tier: 2
-    name: "MARK YATSKAR"
+    name: "Mark Yatskar"
     title: "Assistant Professor of CIS at Penn; PhD University of Washington (with Luke Zettlemoyer, verify); **ex-Facebook AI Research (FAIR), ex-Allen Institute for AI (AI2)** (verify); **THE NLP + CV person at Penn (junior)**"
     email: yatskar@cis.upenn.edu
     response_likelihood: "**High** — Asst Prof, very approachable, very responsive to industry students"
 
-    subject: "SDE @ Apple/Amazon — interested in Mark Yatskar is **one of the most established and rising NLP + CV researchers at Penn (..."
+    subject: "SDE @ Apple/Amazon — interested in Mark Yatskar is one of the most established and rising NLP + CV researchers at Penn (ju..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the Assistant Professor of CIS + PhD University of Washington (with Luke Zettlemoyer, verify) + Ex-FAIR + Ex-AI2 + NLP + CV + Multimodal AI + Language and Vision + LLM Evaluation lineage is the most direct NL..."
@@ -381,12 +381,12 @@ professors:
   - id: sharath_guntuku
     rank: 15
     tier: 2
-    name: "SHARATH GUNTUKU"
+    name: "Sharath Guntuku"
     title: "Assistant Professor of CIS at Penn; **PhD University of Pennsylvania** (verify, with Lyle Ungar, verify); **THE NLP + computational social science + health NLP person at Penn (junior)**"
     email: sharathg@cis.upenn.edu
     response_likelihood: "**High** — Asst Prof, very approachable, very responsive to industry students"
 
-    subject: "SDE @ Apple/Amazon — interested in Sharath Guntuku is **one of the most established and rising NLP + computational social ..."
+    subject: "SDE @ Apple/Amazon — interested in Sharath Guntuku is one of the most established and rising NLP + computational social sc..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the Assistant Professor of CIS + PhD University of Pennsylvania (with Lyle Ungar, verify) + Computational Social Science + Health NLP + Mental Health NLP + Multimodal AI + Fairness in ML lineage is the most d..."
@@ -404,12 +404,12 @@ professors:
   - id: benjamin_lee
     rank: 16
     tier: 2
-    name: "BENJAMIN LEE"
+    name: "Benjamin Lee"
     title: "Professor of CIS at Penn; **computer architecture, ML systems, energy-efficient computing**; PhD ... (verify); **THE computer architecture + ML systems person at Penn**"
     email: bglee@cis.upenn.edu
     response_likelihood: "**High** — Prof, very approachable, very responsive to industry students"
 
-    subject: "SDE @ Apple/Amazon — interested in Benjamin Lee is **one of the most established computer architecture + ML systems resear..."
+    subject: "SDE @ Apple/Amazon — interested in Benjamin Lee is one of the most established computer architecture + ML systems research..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the Professor of CIS + Computer Architecture + ML Systems + Energy-Efficient Computing + Sustainable Computing lineage is the most direct computer architecture + ML systems tie at Penn."
@@ -427,12 +427,12 @@ professors:
   - id: sampath_kannan
     rank: 17
     tier: 2
-    name: "SAMPATH KANNAN"
+    name: "Sampath Kannan"
     title: "Professor of CIS at Penn; **algorithms, learning theory, computational complexity**; PhD Cornell (with John Hopcroft, verify); **THE algorithms + learning theory person at Penn**; ex-AT&T Bell Labs, ex-Microsoft Research"
     email: kannan@cis.upenn.edu
     response_likelihood: "**High** — Prof, very approachable, very responsive to industry students"
 
-    subject: "SDE @ Apple/Amazon — interested in Sampath Kannan is **one of the most established and rising algorithms + learning theory..."
+    subject: "SDE @ Apple/Amazon — interested in Sampath Kannan is one of the most established and rising algorithms + learning theory r..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the Professor of CIS + PhD Cornell University (with John Hopcroft, verify) + Ex-AT&T Bell Labs + Ex-Microsoft Research + Algorithms + Learning Theory + Computational Complexity + Streaming Algorithms lineage ..."
@@ -450,12 +450,12 @@ professors:
   - id: dinesh_jayaraman
     rank: 18
     tier: 2
-    name: "DINESH JAYARAMAN"
+    name: "Dinesh Jayaraman"
     title: "Assistant Professor of CIS at Penn; **GRASP Lab faculty**; PhD Carnegie Mellon University 2017 (with ... verify); **ex-UT Austin, ex-Amazon** (verify); **THE CV + robotics person at Penn (junior)**"
     email: dineshj@cis.upenn.edu
     response_likelihood: "**High** — Asst Prof, very approachable, very responsive to industry students"
 
-    subject: "SDE @ Apple/Amazon — interested in Dinesh Jayaraman is **one of the most established and rising CV + robotics researchers ..."
+    subject: "SDE @ Apple/Amazon — interested in Dinesh Jayaraman is one of the most established and rising CV + robotics researchers at..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the Assistant Professor of CIS + PhD Carnegie Mellon University 2017 + Ex-Amazon + GRASP Lab faculty + Computer Vision + Robotics + Embodied AI + Multimodal AI lineage is the most direct CV + robotics tie at ..."
@@ -473,12 +473,12 @@ professors:
   - id: sebastian_angel
     rank: 19
     tier: 2
-    name: "SEBASTIAN ANGEL"
+    name: "Sebastian Angel"
     title: "Assistant Professor of CIS at Penn; **systems, security, databases, cloud**; PhD NYU (with ... verify); **ex-NYU, ex-Microsoft Research** (verify); **THE systems + security person at Penn (junior)**"
     email: seba@cis.upenn.edu
     response_likelihood: "**High** — Asst Prof, very approachable, very responsive to industry students"
 
-    subject: "SDE @ Apple/Amazon — interested in Sebastian Angel is **one of the most established and rising systems + security research..."
+    subject: "SDE @ Apple/Amazon — interested in Sebastian Angel is one of the most established and rising systems + security researcher..."
 
     fit_pairs:
       - their_work: "\"Applied Cryptography\" papers — your throughline."
@@ -496,12 +496,12 @@ professors:
   - id: nadia_heninger
     rank: 20
     tier: 2
-    name: "NADIA HENINGER"
+    name: "Nadia Heninger"
     title: "Associate Professor of CIS at Penn; **cryptography, security, applied cryptography**; PhD UC San Diego 2008 (with ... verify); **ex-UC San Diego, ex-IBM Research, ex-Google** (verify); **THE applied cryptography person at Penn**"
     email: nadiah@cis.upenn.edu
     response_likelihood: "**High** — Assoc Prof, very approachable, very responsive to industry students"
 
-    subject: "SDE @ Apple/Amazon — interested in Nadia Heninger is **one of the most established and rising applied cryptography researc..."
+    subject: "SDE @ Apple/Amazon — interested in Nadia Heninger is one of the most established and rising applied cryptography researche..."
 
     fit_pairs:
       - their_work: "\"Applied Cryptography\" papers — your throughline."

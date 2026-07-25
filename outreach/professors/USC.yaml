@@ -59,12 +59,12 @@ professors:
   - id: yolanda_gil
     rank: 99
     tier: 3
-    name: "YOLANDA GIL"
+    name: "Yolanda Gil"
     title: "**Research Professor** of Computer Science and Spatial Sciences at the University of Southern California; Senior Director of Strategic Initiatives at the USC Information Sciences Institute (ISI); ACM Fellow; AAAI Fellow"
     email: gil@isi.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Yolanda Gil is **THE knowledge capture, scientific workflows, and AI for science person..."
+    subject: "SDE @ Apple/Amazon — interested in Yolanda Gil is THE knowledge capture, scientific workflows, and AI for science person a..."
 
     fit_pairs:
       - their_work: "Their K-CAP (Knowledge Capture, the most prestigious venue work, in the context of the research direction in this group."
@@ -80,12 +80,12 @@ professors:
   - id: fei_sha
     rank: 99
     tier: 3
-    name: "FEI SHA"
+    name: "Fei Sha"
     title: "**Professor** of Computer Science at the University of Southern California; ex-Researcher at Google Brain; ex-Researcher at IBM Research; PhD UPenn 2007 with Fernando Pereira ACM Fellow"
     email: feisha@usc.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Fei Sha is **THE deep learning, transfer learning, and multi-task learning person at US..."
+    subject: "SDE @ Apple/Amazon — interested in Fei Sha is THE deep learning, transfer learning, and multi-task learning person at USC ..."
 
     fit_pairs:
       - their_work: "Their NeurIPS, ICML, ICLR (foundational work, in the context of the research direction in this group."
@@ -101,12 +101,12 @@ professors:
   - id: kevin_knight
     rank: 99
     tier: 3
-    name: "KEVIN KNIGHT"
+    name: "Kevin Knight"
     title: "**Research Professor** at the USC Information Sciences Institute (ISI); co-author of the foundational \"Statistical Machine Translation\" textbook; one of the founders of modern machine translation"
     email: knight@isi.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Kevin Knight is **THE machine translation person at USC/ISI** and one of the most influ..."
+    subject: "SDE @ Apple/Amazon — interested in Kevin Knight is THE machine translation person at USC/ISI and one of the most influenti..."
 
     fit_pairs:
       - their_work: "Their ACL, EMNLP, NAACL (foundational work, in the context of the research direction in this group."
@@ -122,12 +122,12 @@ professors:
   - id: jonathan_may
     rank: 99
     tier: 3
-    name: "JONATHAN MAY"
+    name: "Jonathan May"
     title: "**Associate Professor** of Computer Science at the University of Southern California; ex-Researcher at the USC Information Sciences Institute (ISI); foundational work on NLP, parsing, semantics"
     email: jonmay@usc.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Jonathan May is **THE NLP, parsing, and semantics person at USC** and one of the most i..."
+    subject: "SDE @ Apple/Amazon — interested in Jonathan May is THE NLP, parsing, and semantics person at USC and one of the most influ..."
 
     fit_pairs:
       - their_work: "Their ACL, EMNLP, NAACL (foundational work, in the context of the research direction in this group."
@@ -143,12 +143,12 @@ professors:
   - id: nanyun_peng
     rank: 99
     tier: 3
-    name: "NANYUN PENG"
+    name: "Nanyun Peng"
     title: "**Associate Professor** of Computer Science at the University of Southern California; ex-Researcher at Google Brain and Facebook AI Research (FAIR); foundational work on creative generation, lexical semantics, and multilingual NLP"
     email: nanyun@usc.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Nanyun Peng is **THE creative generation, lexical semantics, and multilingual NLP perso..."
+    subject: "SDE @ Apple/Amazon — interested in Nanyun Peng is THE creative generation, lexical semantics, and multilingual NLP person ..."
 
     fit_pairs:
       - their_work: "Their ACL, EMNLP, NAACL (foundational work, in the context of the research direction in this group."
@@ -164,12 +164,12 @@ professors:
   - id: bhaskar_krishnamachari
     rank: 99
     tier: 3
-    name: "BHASKAR KRISHNAMACHARI"
+    name: "Bhaskar Krishnamachari"
     title: "**Professor** of Electrical Engineering and Computer Science at the University of Southern California; founding director of the USC IoT Lab; ex-Professor at USC since 2002"
     email: bkrishna@usc.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Bhaskar Krishnamachari is **THE IoT, network protocols, and vehicular networks person a..."
+    subject: "SDE @ Apple/Amazon — interested in Bhaskar Krishnamachari is THE IoT, network protocols, and vehicular networks person at ..."
 
     fit_pairs:
       - their_work: "Their \"Energy-Efficient Computing\" (foundational work, in the context of the research direction in this group."
@@ -185,12 +185,12 @@ professors:
   - id: maja_mataric
     rank: 99
     tier: 3
-    name: "MAJA MATARIC"
+    name: "Maja Mataric"
     title: "**Professor** of Computer Science and Neuroscience at the University of Southern California; founding director of the USC Robotics and Autonomous Systems Center; ex-Professor at USC since 2006"
     email: mataric@usc.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Maja Matarić is **THE socially assistive robotics, multi-robot systems, and human-robot..."
+    subject: "SDE @ Apple/Amazon — interested in Maja Matarić is THE socially assistive robotics, multi-robot systems, and human-robot i..."
 
     fit_pairs:
       - their_work: "Their ICRA, IROS, RSS (foundational robotics work, in the context of the research direction in this group."
@@ -206,12 +206,12 @@ professors:
   - id: laurent_itti
     rank: 99
     tier: 3
-    name: "LAURENT ITTI"
+    name: "Laurent Itti"
     title: "**Professor** of Computer Science at the University of Southern California; founding director of the USC Visual Computation Lab; PhD Caltech 2000 with Christof Koch"
     email: itti@usc.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Laurent Itti is **THE visual attention, saliency models, and biologically-inspired comp..."
+    subject: "SDE @ Apple/Amazon — interested in Laurent Itti is THE visual attention, saliency models, and biologically-inspired comput..."
 
     fit_pairs:
       - their_work: "Their CVPR, ICCV, ECCV (foundational work, in the context of the research direction in this group."
@@ -227,12 +227,12 @@ professors:
   - id: vatsal_sharan
     rank: 99
     tier: 3
-    name: "VATSAL SHARAN"
+    name: "Vatsal Sharan"
     title: "**Assistant Professor** of Computer Science at the University of Southern California; foundational work on foundations of ML, learning theory, robustness; ex-Postdoc at Stanford"
     email: vatsal@usc.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Vatsal Sharan is **THE foundations of ML, learning theory, and robustness person at USC..."
+    subject: "SDE @ Apple/Amazon — interested in Vatsal Sharan is THE foundations of ML, learning theory, and robustness person at USC a..."
 
     fit_pairs:
       - their_work: "Their NeurIPS, ICML, COLT (foundational work, in the context of the research direction in this group."
@@ -248,12 +248,12 @@ professors:
   - id: yan_liu
     rank: 99
     tier: 3
-    name: "YAN LIU"
+    name: "Yan Liu"
     title: "**Professor** of Computer Science and Electrical Engineering at the University of Southern California; ex-Researcher at IBM Research; PhD CMU; foundational work on time series, graph neural networks, and healthcare AI"
     email: yanliu@usc.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Yan Liu is **THE time series, graph neural networks, and healthcare AI person at USC** ..."
+    subject: "SDE @ Apple/Amazon — interested in Yan Liu is THE time series, graph neural networks, and healthcare AI person at USC and ..."
 
     fit_pairs:
       - their_work: "Their NeurIPS, ICML, ICLR (foundational work, in the context of the research direction in this group."
@@ -269,12 +269,12 @@ professors:
   - id: sven_koenig
     rank: 99
     tier: 3
-    name: "SVEN KOENIG"
+    name: "Sven Koenig"
     title: "**Professor** of Computer Science at the University of Southern California; founding director of the USC Intelligent Decision-Making Lab; foundational work on multi-agent planning, real-time search, robotics"
     email: skoenig@usc.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Sven Koenig is **THE multi-agent planning, real-time search, and robotics person at USC..."
+    subject: "SDE @ Apple/Amazon — interested in Sven Koenig is THE multi-agent planning, real-time search, and robotics person at USC a..."
 
     fit_pairs:
       - their_work: "Their AAMAS (the most prestigious multi-agent systems venue work, in the context of the research direction in this group."
@@ -290,12 +290,12 @@ professors:
   - id: david_kempe
     rank: 99
     tier: 3
-    name: "DAVID KEMPE"
+    name: "David Kempe"
     title: "**Professor** of Computer Science at the University of Southern California; foundational work on social networks, algorithms, and game theory"
     email: dkempe@usc.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in David Kempe is **THE social networks, algorithms, and game theory person at USC** and o..."
+    subject: "SDE @ Apple/Amazon — interested in David Kempe is THE social networks, algorithms, and game theory person at USC and one o..."
 
     fit_pairs:
       - their_work: "Their STOC, FOCS, SODA (foundational theory work, in the context of the research direction in this group."
@@ -311,12 +311,12 @@ professors:
   - id: g_rard_medioni
     rank: 99
     tier: 3
-    name: "GÉRARD MEDIONI"
+    name: "Gérard Medioni"
     title: "**Professor** of Computer Science and Electrical Engineering at the University of Southern California; founding director of the USC Computer Vision Group; ex-Professor at USC since 2003"
     email: medioni@usc.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Gérard Medioni is **THE computer vision, multi-view geometry, and biometrics person at ..."
+    subject: "SDE @ Apple/Amazon — interested in Gérard Medioni is THE computer vision, multi-view geometry, and biometrics person at US..."
 
     fit_pairs:
       - their_work: "Their CVPR, ICCV, ECCV (foundational work, in the context of the research direction in this group."
@@ -332,12 +332,12 @@ professors:
   - id: gaurav_sukhatme
     rank: 99
     tier: 3
-    name: "GAURAV SUKHATME"
+    name: "Gaurav Sukhatme"
     title: "**Professor** of Computer Science and Electrical Engineering at the University of Southern California; founding director of the USC Robotic Embedded Systems Lab; ex-Professor at USC since 1999"
     email: gaurav@usc.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Gaurav Sukhatme is **THE mobile robot navigation, multi-robot systems, and robot learni..."
+    subject: "SDE @ Apple/Amazon — interested in Gaurav Sukhatme is THE mobile robot navigation, multi-robot systems, and robot learning..."
 
     fit_pairs:
       - their_work: "Their ICRA, IROS, RSS (foundational robotics work, in the context of the research direction in this group."
@@ -353,12 +353,12 @@ professors:
   - id: jernej_barbi
     rank: 99
     tier: 3
-    name: "JERNEJ BARBIČ"
+    name: "Jernej Barbič"
     title: "**Professor** of Computer Science at the University of Southern California; founding director of the USC CGV (Computer Graphics and Vision) Lab; ex-Postdoc at MIT"
     email: jbarbic@usc.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Jernej Barbič is **THE computer graphics, physics-based animation, and contact modeling..."
+    subject: "SDE @ Apple/Amazon — interested in Jernej Barbič is THE computer graphics, physics-based animation, and contact modeling p..."
 
     fit_pairs:
       - their_work: "Their SIGGRAPH, SIGGRAPH Asia (foundational computer graphics work, in the context of the research direction in this group."
@@ -374,12 +374,12 @@ professors:
   - id: c__c__jay_kuo
     rank: 99
     tier: 3
-    name: "C.-C. JAY KUO"
+    name: "C.-c. Jay Kuo"
     title: "**Professor** of Electrical Engineering and Computer Science at the University of Southern California; founding director of the USC Multimedia Communication Lab; ex-Researcher at MIT Media Lab 1987-1995; PhD MIT 1987"
     email: cckuo@usc.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in C.-C. Jay Kuo is **THE multimedia, image processing, and video compression person at US..."
+    subject: "SDE @ Apple/Amazon — interested in C.-C. Jay Kuo is THE multimedia, image processing, and video compression person at USC ..."
 
     fit_pairs:
       - their_work: "Their CVPR, ICCV, ECCV (foundational work, in the context of the research direction in this group."
@@ -395,12 +395,12 @@ professors:
   - id: ramesh_govindan
     rank: 99
     tier: 3
-    name: "RAMESH GOVINDAN"
+    name: "Ramesh Govindan"
     title: "**Professor** of Computer Science at the University of Southern California; founding director of the USC Networks Research Lab; ex-Researcher at USC since 1998"
     email: ramesh@usc.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Ramesh Govindan is **THE mobile systems, networked systems, and edge computing person a..."
+    subject: "SDE @ Apple/Amazon — interested in Ramesh Govindan is THE mobile systems, networked systems, and edge computing person at ..."
 
     fit_pairs:
       - their_work: "Their SIGCOMM, NSDI, OSDI, SOSP (foundational systems work, in the context of the research direction in this group."
@@ -416,12 +416,12 @@ professors:
   - id: bistra_dilkina
     rank: 99
     tier: 3
-    name: "BISTRA DILKINA"
+    name: "Bistra Dilkina"
     title: "**Associate Professor** of Computer Science at the University of Southern California; founding co-director of the USC Center for AI in Society (CAIS); ex-Researcher at USC ISI"
     email: dilkina@usc.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Bistra Dilkina is **THE combinatorial optimization, AI for social good, and computation..."
+    subject: "SDE @ Apple/Amazon — interested in Bistra Dilkina is THE combinatorial optimization, AI for social good, and computational..."
 
     fit_pairs:
       - their_work: "Their CP (Constraint Programming, the most prestigious venue work, in the context of the research direction in this group."
@@ -437,12 +437,12 @@ professors:
   - id: stefanos_nikolaidis
     rank: 99
     tier: 3
-    name: "STEFANOS NIKOLAIDIS"
+    name: "Stefanos Nikolaidis"
     title: "**Assistant Professor** of Computer Science at the University of Southern California; ex-Postdoc at UC Berkeley; foundational work on human-robot interaction, AI for game design"
     email: snikolaid@usc.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Stefanos Nikolaidis is **THE human-robot interaction, AI for game design, and shared au..."
+    subject: "SDE @ Apple/Amazon — interested in Stefanos Nikolaidis is THE human-robot interaction, AI for game design, and shared auto..."
 
     fit_pairs:
       - their_work: "Their HRI (Human-Robot Interaction, the most prestigious venue work, in the context of the research direction in this group."
@@ -458,12 +458,12 @@ professors:
   - id: joseph_lim
     rank: 99
     tier: 3
-    name: "JOSEPH LIM"
+    name: "Joseph Lim"
     title: "**Associate Professor** of Computer Science at the University of Southern California; ex-Postdoc at Stanford; foundational work on robot learning, vision for robotics"
     email: jjlim@usc.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Joseph Lim is **THE robot learning, vision for robotics, and vision-language models per..."
+    subject: "SDE @ Apple/Amazon — interested in Joseph Lim is THE robot learning, vision for robotics, and vision-language models perso..."
 
     fit_pairs:
       - their_work: "Their ICRA, IROS, RSS (foundational robotics work, in the context of the research direction in this group."

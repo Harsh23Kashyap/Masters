@@ -59,12 +59,12 @@ professors:
   - id: julian_mcauley
     rank: 1
     tier: 2
-    name: "JULIAN McAULEY"
+    name: "Julian Mcauley"
     title: "Professor of Computer Science and Engineering; Author, \"Personalized Machine Learning\" (Cambridge UP)"
     email: jmcauley@ucsd.edu
     response_likelihood: "**High** — Prof, very approachable, Amazon industry gift tie is direct"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **personalized machine learning, recommender systems, and NLP** re..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential personalized machine learning, recommender systems, and NLP resear..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the LLM + recsys + Amazon Personalize (which Soatto at UCLA led) tie is direct institutional."
@@ -82,12 +82,12 @@ professors:
   - id: taylor_berg_kirkpatrick
     rank: 2
     tier: 2
-    name: "TAYLOR BERG-KIRKPATRICK"
+    name: "Taylor Berg-kirkpatrick"
     title: "Associate Professor of Computer Science and Engineering; Director, BergLab"
     email: tberg@ucsd.edu
     response_likelihood: "**High** — Assoc Prof, very approachable, BergLab is recruiting"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **NLP, generative models, and LLM** researchers of his generation,..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential NLP, generative models, and LLM researchers of his generation, wit..."
 
     fit_pairs:
       - their_work: "\"Imprompter: Tricking LLM Agents into Improper Tool Use\" (2024) — the LLM agent safety."
@@ -105,12 +105,12 @@ professors:
   - id: mikhail__misha__belkin
     rank: 3
     tier: 2
-    name: "MIKHAIL (MISHA) BELKIN"
+    name: "Mikhail (misha) Belkin"
     title: "HDSI Endowed Chair Professor in Artificial Intelligence; **Amazon Scholar**"
     email: mbelkin@ucsd.edu
     response_likelihood: "**High** — Prof, Amazon Scholar, very approachable, multiple MS alumni"
 
-    subject: "SDE @ Apple/Amazon — interested in Mikhail (Misha) Belkin is one of the most influential **mathematical and statistical fo..."
+    subject: "SDE @ Apple/Amazon — interested in Mikhail (Misha) Belkin is one of the most influential mathematical and statistical foun..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the Amazon Scholar tie is the most direct institutional tie at UCSD."
@@ -128,12 +128,12 @@ professors:
   - id: yoav_freund
     rank: 4
     tier: 2
-    name: "YOAV FREUND"
+    name: "Yoav Freund"
     title: "Professor of Computer Science and Engineering; Co-Inventor of AdaBoost; **Gödel Prize 2003**, **Paris Kanellakis Award 2004**"
     email: yfreund@ucsd.edu
     response_likelihood: "Medium-High — Prof, very approachable, but very senior"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **machine learning theory** researchers in the world, and the **co..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential machine learning theory researchers in the world, and the co-inven..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the AdaBoost lineage is the most direct ML theory tie at UCSD."
@@ -151,12 +151,12 @@ professors:
   - id: hadi_esmaeilzadeh
     rank: 5
     tier: 2
-    name: "HADI ESMAEILZADEH"
+    name: "Hadi Esmaeilzadeh"
     title: "Professor of Computer Science and Engineering; **IEEE TCCA Young Computer Architect 2018**; **Founder/CEO, IroKnight AI**; ex-CTO, Protopia AI"
     email: haesmaeilzadeh@ucsd.edu
     response_likelihood: "**High** — Prof, very approachable, ACT Lab is recruiting, IroKnight AI is hiring-adjacent"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **computer architecture and AI systems** researchers of his genera..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential computer architecture and AI systems researchers of his generation..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the NPU + Eyeriss + ACT Lab lineage is the most direct ML systems + architecture tie at UCSD."
@@ -174,12 +174,12 @@ professors:
   - id: prithviraj__raj__ammanabrolu
     rank: 6
     tier: 1
-    name: "PRITHVIRAJ (RAJ) AMMANABROLU"
+    name: "Prithviraj (raj) Ammanabrolu"
     title: "Assistant Professor of Computer Science and Engineering; Director, PEARLS Lab (Pragmatically Exploring Agents with Reinforced LanguageS)"
     email: prithvi@ucsd.edu
     response_likelihood: "**Very High** — Asst Prof, joined 2024, recruiting MS students actively"
 
-    subject: "SDE @ Apple/Amazon — interested in Prithviraj (Raj) Ammanabrolu is one of the most influential **NLP, RL, and Embodied AI*..."
+    subject: "SDE @ Apple/Amazon — interested in Prithviraj (Raj) Ammanabrolu is one of the most influential NLP, RL, and Embodied AI re..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the LLM + RL + embodied AI lineage is the most direct LLM agents tie at UCSD."
@@ -197,12 +197,12 @@ professors:
   - id: jingbo_shang
     rank: 7
     tier: 2
-    name: "JINGBO SHANG"
+    name: "Jingbo Shang"
     title: "Associate Professor of Computer Science and Engineering and HDSI"
     email: jshang@ucsd.edu
     response_likelihood: "**High** — Assoc Prof, very approachable, multiple MS alumni in top labs"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **NLP, data mining, and LLM efficiency** researchers of his genera..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential NLP, data mining, and LLM efficiency researchers of his generation..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the LLM + NER + LLM efficiency lineage is the most direct NLP + LLM systems tie at UCSD."
@@ -220,12 +220,12 @@ professors:
   - id: lianhui_qin
     rank: 8
     tier: 1
-    name: "LIANHUI QIN"
+    name: "Lianhui Qin"
     title: "Assistant Professor of Computer Science and Engineering"
     email: lianhui@ucsd.edu
     response_likelihood: "**Very High** — Asst Prof, very approachable, recruiting MS students"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **NLP, commonsense reasoning, and LLM** researchers of her generat..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential NLP, commonsense reasoning, and LLM researchers of her generation,..."
 
     fit_pairs:
       - their_work: "\"Is GPT-3 a Good Data Annotator?\" (ACL 2023) — the LLM-as-annotator paper."
@@ -243,12 +243,12 @@ professors:
   - id: ndapa_nakashole
     rank: 9
     tier: 3
-    name: "NDAPA NAKASHOLE"
+    name: "Ndapa Nakashole"
     title: "Associate Professor of Computer Science and Engineering"
     email: nnakasho@ucsd.edu
     response_likelihood: "Medium — Assoc Prof, very busy, not currently accepting new students"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **NLP, knowledge base construction, and multilingual NLP** researc..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential NLP, knowledge base construction, and multilingual NLP researchers..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the KB + multilingual NLP lineage is the most direct knowledge base tie at UCSD."
@@ -264,12 +264,12 @@ professors:
   - id: yufei_ding
     rank: 10
     tier: 2
-    name: "YUFEI DING"
+    name: "Yufei Ding"
     title: "Associate Professor of Computer Science and Engineering"
     email: yufding@ucsd.edu
     response_likelihood: "**High** — Assoc Prof, very approachable, multiple MS alumni in top labs"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **ML systems, GPU programming, and programmable accelerators** res..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential ML systems, GPU programming, and programmable accelerators researc..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the TACO + TVM + foundation model systems lineage is the most direct ML systems + GPU tie at UCSD."
@@ -287,12 +287,12 @@ professors:
   - id: rose_yu
     rank: 11
     tier: 2
-    name: "ROSE YU"
+    name: "Rose Yu"
     title: "Associate Professor of Computer Science and Engineering"
     email: roseyu@ucsd.edu
     response_likelihood: "**High** — Assoc Prof, very approachable, multiple MS alumni in top labs"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **large-scale spatiotemporal learning, deep learning, and tensor m..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential large-scale spatiotemporal learning, deep learning, and tensor met..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the spatiotemporal + tensor methods lineage is the most direct ML for systems tie at UCSD."
@@ -310,12 +310,12 @@ professors:
   - id: zhiting_hu
     rank: 12
     tier: 2
-    name: "ZHITING HU"
+    name: "Zhiting Hu"
     title: "Assistant Professor of Halıcıoğlu Data Science Institute"
     email: zhh019@ucsd.edu
     response_likelihood: "**High** — Asst Prof, very approachable, recruiting MS students"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **ML systems, NLP, and ML for systems** researchers of his generat..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential ML systems, NLP, and ML for systems researchers of his generation,..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the ML systems + NLP lineage is the most direct ML systems tie at HDSI."
@@ -333,12 +333,12 @@ professors:
   - id: lily_weng
     rank: 13
     tier: 2
-    name: "LILY WENG"
+    name: "Lily Weng"
     title: "Assistant Professor of Halıcıoğlu Data Science Institute"
     email: lweng@ucsd.edu
     response_likelihood: "**High** — Asst Prof, very approachable, recruiting MS students"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **robust and safe machine learning, trustworthy ML, uncertainty qu..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential robust and safe machine learning, trustworthy ML, uncertainty quan..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the robust ML + adversarial robustness lineage is the most direct trustworthy ML tie at HDSI."
@@ -356,12 +356,12 @@ professors:
   - id: pengtao_xie
     rank: 14
     tier: 2
-    name: "PENGTAO XIE"
+    name: "Pengtao Xie"
     title: "Assistant Professor of Electrical and Computer Engineering"
     email: pengtaoxie@ucsd.edu
     response_likelihood: "**High** — Asst Prof, very approachable, recruiting MS students"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **machine learning, NLP, and machine learning for healthcare** res..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential machine learning, NLP, and machine learning for healthcare researc..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the ML for healthcare lineage is direct to Amazon Health and Apple's Health products."
@@ -379,12 +379,12 @@ professors:
   - id: tajana__imuni__rosing
     rank: 15
     tier: 2
-    name: "TAJANA ŠIMUNIĆ ROSING"
+    name: "Tajana Šimunić Rosing"
     title: "Fratamico Chair Professor of Computer Science and Engineering; Director, System Energy Efficiency Lab"
     email: tajana@ucsd.edu
     response_likelihood: "**High** — Fratamico Chair Prof, very approachable, multiple MS alumni"
 
-    subject: "SDE @ Apple/Amazon — interested in Tajana Šimunić Rosing is one of the most influential **embedded system design, software..."
+    subject: "SDE @ Apple/Amazon — interested in Tajana Šimunić Rosing is one of the most influential embedded system design, software o..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the embedded systems + energy efficiency lineage is the most direct embedded systems tie at UCSD."
@@ -402,12 +402,12 @@ professors:
   - id: alex_snoeren
     rank: 16
     tier: 3
-    name: "ALEX SNOEREN"
+    name: "Alex Snoeren"
     title: "Professor of Computer Science and Engineering; Co-designer of Named Data Networking (NDN)"
     email: snoeren@cs.ucsd.edu
     response_likelihood: "Medium — Prof, very approachable, but very networking-focused"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **computer networking and systems** researchers of his generation,..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential computer networking and systems researchers of his generation, wit..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the NDN + Chord + TCP Vegas lineage is the most direct networking tie at UCSD."
@@ -423,12 +423,12 @@ professors:
   - id: stefan_savage
     rank: 17
     tier: 2
-    name: "STEFAN SAVAGE"
+    name: "Stefan Savage"
     title: "Professor of Computer Science and Engineering; MacArthur Fellow; ACM Fellow"
     email: savage@cs.ucsd.edu
     response_likelihood: "Medium-High — Prof, very approachable, but very security-focused"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **network security** researchers of his generation, with a focus o..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential network security researchers of his generation, with a focus on th..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the MacArthur Fellowship + ACM Fellow + network security lineage is the most direct security tie at UCSD."
@@ -446,12 +446,12 @@ professors:
   - id: nadia_heninger
     rank: 18
     tier: 2
-    name: "NADIA HENINGER"
+    name: "Nadia Heninger"
     title: "Professor of Computer Science and Engineering"
     email: nadiah@cs.ucsd.edu
     response_likelihood: "Medium-High — Prof, very approachable, but very crypto-focused"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **cryptanalysis and privacy** researchers of her generation, with ..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential cryptanalysis and privacy researchers of her generation, with a fo..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the \"Mining Your Ps and Qs\" + ACM Fellow 2024 lineage is the most direct cryptanalysis tie at UCSD."
@@ -469,12 +469,12 @@ professors:
   - id: mihir_bellare
     rank: 19
     tier: 3
-    name: "MIHIR BELLARE"
+    name: "Mihir Bellare"
     title: "Professor of Computer Science and Engineering; ACM Fellow; Co-inventor of HMAC and RSA-OAEP"
     email: mihir@eng.ucsd.edu
     response_likelihood: "Medium — Prof, very approachable, but very theory-focused"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **cryptography and network security** researchers of his generatio..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential cryptography and network security researchers of his generation, w..."
 
     fit_pairs:
       - their_work: "\"Random Oracles are Practical\" (with Canetti, Krawczyk, Rogaway) — the foundational paper."
@@ -490,12 +490,12 @@ professors:
   - id: daniel_kane
     rank: 20
     tier: 3
-    name: "DANIEL KANE"
+    name: "Daniel Kane"
     title: "Associate Professor of Computer Science and Engineering; Sloan Fellow"
     email: dakane@cs.ucsd.edu
     response_likelihood: "Medium — Assoc Prof, very approachable, but very theory-focused"
 
-    subject: "SDE @ Apple/Amazon — interested in the most influential **learning theory and computational statistics** researchers of hi..."
+    subject: "SDE @ Apple/Amazon — interested in the most influential learning theory and computational statistics researchers of his ge..."
 
     fit_pairs:
       - their_work: "As an SDE II at Amazon + ex-Apple SWE, the Compressed Sensing + John Ellipsoid lineage is the most direct learning theory tie at UCSD."

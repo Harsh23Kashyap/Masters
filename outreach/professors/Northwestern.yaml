@@ -59,12 +59,12 @@ professors:
   - id: yan_shoshitaishvili
     rank: 99
     tier: 3
-    name: "YAN SHOSHITAISHVILI"
+    name: "Yan Shoshitaishvili"
     title: "**Associate Professor** of Computer Science at Northwestern University; foundational work on security, binary analysis, AI for security"
     email: yans@cs.northwestern.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Yan Shoshitaishvili is **THE security, binary analysis, and AI for security person at N..."
+    subject: "SDE @ Apple/Amazon — interested in Yan Shoshitaishvili is THE security, binary analysis, and AI for security person at Nor..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Meta work, in the context of the research direction in this group."
@@ -80,12 +80,12 @@ professors:
   - id: shwetak_patel
     rank: 99
     tier: 3
-    name: "SHWETAK PATEL"
+    name: "Shwetak Patel"
     title: "**Professor** of Computer Science and Electrical Engineering at Northwestern University; foundational work on ubiquitous computing, HCI, AI for health"
     email: shwetak@cs.northwestern.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Shwetak Patel is **THE ubiquitous computing, HCI, and AI for health person at Northwest..."
+    subject: "SDE @ Apple/Amazon — interested in Shwetak Patel is THE ubiquitous computing, HCI, and AI for health person at Northwester..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Apple work, in the context of the research direction in this group."
@@ -101,12 +101,12 @@ professors:
   - id: brenna_argall
     rank: 99
     tier: 3
-    name: "BRENNA ARGALL"
+    name: "Brenna Argall"
     title: "**Professor** of Computer Science and Mechanical Engineering at Northwestern University; foundational work on HRI, robotics, AI"
     email: brenna@northwestern.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Brenna Argall is **THE HRI, assistive robotics, and robot autonomy person at Northweste..."
+    subject: "SDE @ Apple/Amazon — interested in Brenna Argall is THE HRI, assistive robotics, and robot autonomy person at Northwestern..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Amazon, Toyota work, in the context of the research direction in this group."
@@ -122,12 +122,12 @@ professors:
   - id: peter_a__dinda
     rank: 99
     tier: 3
-    name: "PETER A. DINDA"
+    name: "Peter A. Dinda"
     title: "**Professor** of Computer Science at Northwestern University; foundational work on systems, OS, virtual machines, AI"
     email: pdinda@cs.northwestern.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Peter Dinda is **THE systems, OS, and virtual machines person at Northwestern** and one..."
+    subject: "SDE @ Apple/Amazon — interested in Peter Dinda is THE systems, OS, and virtual machines person at Northwestern and one of ..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, IBM work, in the context of the research direction in this group."
@@ -143,12 +143,12 @@ professors:
   - id: robbie_findler
     rank: 99
     tier: 3
-    name: "ROBBIE FINDLER"
+    name: "Robbie Findler"
     title: "**Professor** of Computer Science at Northwestern University; foundational work on programming languages, contracts, Racket"
     email: robby@cs.northwestern.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Robbie Findler is **THE programming languages, contracts, and Racket person at Northwes..."
+    subject: "SDE @ Apple/Amazon — interested in Robbie Findler is THE programming languages, contracts, and Racket person at Northweste..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Microsoft, Google, Mozilla work, in the context of the research direction in this group."
@@ -164,12 +164,12 @@ professors:
   - id: todd_murphey
     rank: 99
     tier: 3
-    name: "TODD MURPHEY"
+    name: "Todd Murphey"
     title: "**Professor** of Mechanical Engineering at Northwestern University; foundational work on robotics, control, AI"
     email: t-murphey@northwestern.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Todd Murphey is **THE robotics, control, and motion planning person at Northwestern** a..."
+    subject: "SDE @ Apple/Amazon — interested in Todd Murphey is THE robotics, control, and motion planning person at Northwestern and o..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Amazon, Toyota work, in the context of the research direction in this group."
@@ -185,12 +185,12 @@ professors:
   - id: haoqi_zhang
     rank: 99
     tier: 3
-    name: "HAOQI ZHANG"
+    name: "Haoqi Zhang"
     title: "**Professor** of Computer Science at Northwestern University; foundational work on HCI, AI for social good, AI"
     email: hq@northwestern.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Haoqi Zhang is **THE HCI, AI for social good, and human-in-the-loop ML person at Northw..."
+    subject: "SDE @ Apple/Amazon — interested in Haoqi Zhang is THE HCI, AI for social good, and human-in-the-loop ML person at Northwes..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Meta work, in the context of the research direction in this group."
@@ -206,12 +206,12 @@ professors:
   - id: christopher_amato
     rank: 99
     tier: 3
-    name: "CHRISTOPHER AMATO"
+    name: "Christopher Amato"
     title: "**Professor** of Computer Science at Northwestern University; foundational work on reinforcement learning, multi-agent systems, AI"
     email: camato@cs.northwestern.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Christopher Amato is **THE reinforcement learning, multi-agent systems, and decision-ma..."
+    subject: "SDE @ Apple/Amazon — interested in Christopher Amato is THE reinforcement learning, multi-agent systems, and decision-maki..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Meta work, in the context of the research direction in this group."
@@ -227,12 +227,12 @@ professors:
   - id: bryan_plummer
     rank: 99
     tier: 3
-    name: "BRYAN PLUMMER"
+    name: "Bryan Plummer"
     title: "**Associate Professor** of Computer Science at Northwestern University; foundational work on computer vision, multi-modal learning, AI"
     email: bryan.plummer@northwestern.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Bryan Plummer is **THE computer vision, multi-modal learning, and vision-language model..."
+    subject: "SDE @ Apple/Amazon — interested in Bryan Plummer is THE computer vision, multi-modal learning, and vision-language models ..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Meta work, in the context of the research direction in this group."
@@ -248,12 +248,12 @@ professors:
   - id: yiming_yang
     rank: 99
     tier: 3
-    name: "YIMING YANG"
+    name: "Yiming Yang"
     title: "**Professor** of Computer Science at Northwestern University; foundational work on NLP, machine learning, IR, AI"
     email: yiming@cs.northwestern.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Yiming Yang is **THE NLP, machine learning, and information retrieval person at Northwe..."
+    subject: "SDE @ Apple/Amazon — interested in Yiming Yang is THE NLP, machine learning, and information retrieval person at Northwest..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, NEC work, in the context of the research direction in this group."
@@ -269,12 +269,12 @@ professors:
   - id: kevin_m__lynch
     rank: 99
     tier: 3
-    name: "KEVIN M. LYNCH"
+    name: "Kevin M. Lynch"
     title: "**Professor** of Mechanical Engineering at Northwestern University; foundational work on robotics, manipulation, AI"
     email: kmlynch@northwestern.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Kevin Lynch is **THE robotics, manipulation, and motion planning person at Northwestern..."
+    subject: "SDE @ Apple/Amazon — interested in Kevin Lynch is THE robotics, manipulation, and motion planning person at Northwestern a..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Amazon, Toyota work, in the context of the research direction in this group."
@@ -290,12 +290,12 @@ professors:
   - id: sam_kriegman
     rank: 99
     tier: 3
-    name: "SAM KRIEGMAN"
+    name: "Sam Kriegman"
     title: "**Associate Professor** of Computer Science at Northwestern University; foundational work on soft robotics, robotics, AI"
     email: sam.kriegman@northwestern.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Sam Kriegman is **THE soft robotics, evolutionary robotics, and xenobots person at Nort..."
+    subject: "SDE @ Apple/Amazon — interested in Sam Kriegman is THE soft robotics, evolutionary robotics, and xenobots person at Northw..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Amazon, Toyota work, in the context of the research direction in this group."
@@ -311,12 +311,12 @@ professors:
   - id: elizabeth__liz__marai
     rank: 99
     tier: 3
-    name: "ELIZABETH (LIZ) MARAI"
+    name: "Elizabeth (liz) Marai"
     title: "**Associate Professor** of Computer Science at Northwestern University; foundational work on computer graphics, visualization, AI"
     email: liz.marai@northwestern.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Elizabeth (Liz) Marai is **THE computer graphics, visualization, and scientific visuali..."
+    subject: "SDE @ Apple/Amazon — interested in Elizabeth (Liz) Marai is THE computer graphics, visualization, and scientific visualiza..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Mayo Clinic work, in the context of the research direction in this group."
@@ -332,12 +332,12 @@ professors:
   - id: nabil_alshurafa
     rank: 99
     tier: 3
-    name: "NABIL ALSHURAFA"
+    name: "Nabil Alshurafa"
     title: "**Associate Professor** of Computer Science and Preventive Medicine at Northwestern University; foundational work on HCI, AI for health, ubiquitous computing"
     email: nabil@northwestern.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Nabil Alshurafa is **THE HCI, AI for health, and wearable computing person at Northwest..."
+    subject: "SDE @ Apple/Amazon — interested in Nabil Alshurafa is THE HCI, AI for health, and wearable computing person at Northwester..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Apple, healthcare companies work, in the context of the research direction in this group."
@@ -353,12 +353,12 @@ professors:
   - id: andreas_moshovos
     rank: 99
     tier: 3
-    name: "ANDREAS MOSHOVOS"
+    name: "Andreas Moshovos"
     title: "**Professor** of Computer Science at Northwestern University; foundational work on computer architecture, hardware, AI"
     email: moshovos@cs.northwestern.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Andreas Moshovos is **THE computer architecture and hardware person at Northwestern** a..."
+    subject: "SDE @ Apple/Amazon — interested in Andreas Moshovos is THE computer architecture and hardware person at Northwestern and o..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Intel, NVIDIA, AMD work, in the context of the research direction in this group."
@@ -374,12 +374,12 @@ professors:
   - id: seda_ogrenci_memik
     rank: 99
     tier: 3
-    name: "SEDA OGRENCI-MEMIK"
+    name: "Seda Ogrenci-memik"
     title: "**Professor** of Computer Science and Electrical Engineering at Northwestern University; foundational work on hardware, embedded systems, AI"
     email: seda@cs.northwestern.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Seda Ogrenci-Memik is **THE hardware, embedded systems, and FPGAs person at Northwester..."
+    subject: "SDE @ Apple/Amazon — interested in Seda Ogrenci-Memik is THE hardware, embedded systems, and FPGAs person at Northwestern ..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Intel, NVIDIA, AMD, Xilinx work, in the context of the research direction in this group."
@@ -395,12 +395,12 @@ professors:
   - id: nikos_hardavellas
     rank: 99
     tier: 3
-    name: "NIKOS HARDAVELLAS"
+    name: "Nikos Hardavellas"
     title: "**Professor** of Computer Science at Northwestern University; foundational work on computer architecture, systems, AI"
     email: nikos@northwestern.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Nikos Hardavellas is **THE computer architecture, systems, and data centers person at N..."
+    subject: "SDE @ Apple/Amazon — interested in Nikos Hardavellas is THE computer architecture, systems, and data centers person at Nor..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Facebook, Intel work, in the context of the research direction in this group."
@@ -416,12 +416,12 @@ professors:
   - id: aleksandar_kuzmanovic
     rank: 99
     tier: 3
-    name: "ALEKSANDAR KUZMANOVIC"
+    name: "Aleksandar Kuzmanovic"
     title: "**Professor** of Computer Science and Electrical Engineering at Northwestern University; foundational work on networking, systems, AI"
     email: akuzma@cs.northwestern.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Aleksandar Kuzmanovic is **THE networking, systems, and cloud computing person at North..."
+    subject: "SDE @ Apple/Amazon — interested in Aleksandar Kuzmanovic is THE networking, systems, and cloud computing person at Northwe..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Cisco, AT&T work, in the context of the research direction in this group."
@@ -437,12 +437,12 @@ professors:
   - id: yuxiao_dong
     rank: 99
     tier: 3
-    name: "YUXIAO DONG"
+    name: "Yuxiao Dong"
     title: "**Associate Professor** of Computer Science at Northwestern University; foundational work on network science, AI, machine learning"
     email: yuxiao@northwestern.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Yuxiao Dong is **THE network science, AI, and machine learning person at Northwestern**..."
+    subject: "SDE @ Apple/Amazon — interested in Yuxiao Dong is THE network science, AI, and machine learning person at Northwestern and..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Meta work, in the context of the research direction in this group."
@@ -458,12 +458,12 @@ professors:
   - id: han_liu
     rank: 99
     tier: 3
-    name: "HAN LIU"
+    name: "Han Liu"
     title: "**Professor** of Computer Science and Statistics at Northwestern University; foundational work on machine learning, optimization, statistics, AI"
     email: hanliu@northwestern.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Han Liu is **THE machine learning, optimization, and statistics person at Northwestern*..."
+    subject: "SDE @ Apple/Amazon — interested in Han Liu is THE machine learning, optimization, and statistics person at Northwestern an..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Meta work, in the context of the research direction in this group."

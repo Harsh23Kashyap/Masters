@@ -59,12 +59,12 @@ professors:
   - id: pierre_baldi
     rank: 99
     tier: 3
-    name: "PIERRE BALDI"
+    name: "Pierre Baldi"
     title: "Distinguished Professor of Computer Science at University of California, Irvine; foundational work on AI, ML, deep learning"
     email: pfbaldi@ics.uci.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Pierre Baldi is **THE AI + ML + deep learning person at UCI** and one of the most influ..."
+    subject: "SDE @ Apple/Amazon — interested in Pierre Baldi is THE AI + ML + deep learning person at UCI and one of the most influenti..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Meta, Amazon work, in the context of the research direction in this group."
@@ -80,12 +80,12 @@ professors:
   - id: rina_dechter
     rank: 99
     tier: 3
-    name: "RINA DECHTER"
+    name: "Rina Dechter"
     title: "Distinguished Professor of Computer Science at University of California, Irvine; foundational work on AI, search, reasoning, constraint satisfaction"
     email: dechter@ics.uci.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Rina Dechter is **THE AI + search + reasoning + constraint satisfaction person at UCI**..."
+    subject: "SDE @ Apple/Amazon — interested in Rina Dechter is THE AI + search + reasoning + constraint satisfaction person at UCI and..."
 
     fit_pairs:
       - their_work: "Their Compute resources** via UCI ICS work, in the context of the research direction in this group."
@@ -101,12 +101,12 @@ professors:
   - id: padhraic_smyth
     rank: 99
     tier: 3
-    name: "PADHRAIC SMYTH"
+    name: "Padhraic Smyth"
     title: "Professor of Computer Science at University of California, Irvine; foundational work on ML, data mining, probabilistic models"
     email: smyth@ics.uci.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Padhraic Smyth is **THE ML + data mining + probabilistic models person at UCI** and one..."
+    subject: "SDE @ Apple/Amazon — interested in Padhraic Smyth is THE ML + data mining + probabilistic models person at UCI and one of ..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Amazon work, in the context of the research direction in this group."
@@ -122,12 +122,12 @@ professors:
   - id: sameer_singh
     rank: 99
     tier: 3
-    name: "SAMEER SINGH"
+    name: "Sameer Singh"
     title: "Associate Professor of Computer Science at University of California, Irvine; foundational work on NLP, ML for code, AI safety"
     email: sameer@uci.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Sameer Singh is **THE NLP + ML for code + AI safety person at UCI (young faculty)** and..."
+    subject: "SDE @ Apple/Amazon — interested in Sameer Singh is THE NLP + ML for code + AI safety person at UCI (young faculty) and one..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Microsoft Research work, in the context of the research direction in this group."
@@ -143,12 +143,12 @@ professors:
   - id: michael_j__carey
     rank: 99
     tier: 3
-    name: "MICHAEL J. CAREY"
+    name: "Michael J. Carey"
     title: "Distinguished Professor of Computer Science at University of California, Irvine; foundational work on databases, transaction processing"
     email: mjcarey@ics.uci.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Michael J. Carey is **THE databases + transaction processing + distributed DB person at..."
+    subject: "SDE @ Apple/Amazon — interested in Michael J. Carey is THE databases + transaction processing + distributed DB person at U..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (eBay, BEA Systems, IBM work, in the context of the research direction in this group."
@@ -164,12 +164,12 @@ professors:
   - id: chen_li
     rank: 99
     tier: 3
-    name: "CHEN LI"
+    name: "Chen Li"
     title: "Professor of Computer Science at University of California, Irvine; foundational work on databases, data integration, search"
     email: chenli@ics.uci.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Chen Li is **THE databases + data integration + search engines person at UCI** and one ..."
+    subject: "SDE @ Apple/Amazon — interested in Chen Li is THE databases + data integration + search engines person at UCI and one of t..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (IBM, NEC work, in the context of the research direction in this group."
@@ -185,12 +185,12 @@ professors:
   - id: sharad_mehrotra
     rank: 99
     tier: 3
-    name: "SHARAD MEHROTRA"
+    name: "Sharad Mehrotra"
     title: "Professor of Computer Science at University of California, Irvine; foundational work on databases, security, multimedia"
     email: sharad@ics.uci.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Sharad Mehrotra is **THE databases + security + multimedia person at UCI** and one of t..."
+    subject: "SDE @ Apple/Amazon — interested in Sharad Mehrotra is THE databases + security + multimedia person at UCI and one of the m..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Microsoft Research work, in the context of the research direction in this group."
@@ -206,12 +206,12 @@ professors:
   - id: nalini_venkatasubramanian
     rank: 99
     tier: 3
-    name: "NALINI VENKATASUBRAMANIAN"
+    name: "Nalini Venkatasubramanian"
     title: "Professor of Computer Science at University of California, Irvine; foundational work on systems, distributed, IoT"
     email: nalini@ics.uci.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Nalini Venkatasubramanian is **THE systems + distributed systems + IoT person at UCI** ..."
+    subject: "SDE @ Apple/Amazon — interested in Nalini Venkatasubramanian is THE systems + distributed systems + IoT person at UCI and ..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Microsoft, Bell Labs, HP work, in the context of the research direction in this group."
@@ -227,12 +227,12 @@ professors:
   - id: athina_markopoulou
     rank: 99
     tier: 3
-    name: "ATHINA MARKOPOULOU"
+    name: "Athina Markopoulou"
     title: "Professor of Computer Science at University of California, Irvine; foundational work on networking, mobile, privacy"
     email: athina@ics.uci.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Athina Markopoulou is **THE networking + mobile + privacy person at UCI** and one of th..."
+    subject: "SDE @ Apple/Amazon — interested in Athina Markopoulou is THE networking + mobile + privacy person at UCI and one of the mo..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Sprint work, in the context of the research direction in this group."
@@ -248,12 +248,12 @@ professors:
   - id: ian_g__harris
     rank: 99
     tier: 3
-    name: "IAN G. HARRIS"
+    name: "Ian G. Harris"
     title: "Professor of Computer Science at University of California, Irvine; foundational work on security, embedded, IoT security"
     email: harris@ics.uci.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Ian G. Harris is **THE security + embedded + IoT security person at UCI** and one of th..."
+    subject: "SDE @ Apple/Amazon — interested in Ian G. Harris is THE security + embedded + IoT security person at UCI and one of the mo..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Intel, Tensilica work, in the context of the research direction in this group."
@@ -266,9 +266,219 @@ professors:
     notes:
       - "Tier 3 — Medium; email if time allows"
 
+  - id: tony_givargis
+    rank: 99
+    tier: 3
+    name: "Tony Givargis"
+    title: "Professor of Computer Science at University of California, Irvine; foundational work on computer architecture, embedded systems"
+    email: givargis@ics.uci.edu
+    response_likelihood: "Medium"
+
+    subject: "SDE @ Apple/Amazon — interested in Tony Givargis is THE computer architecture + embedded systems person at UCI and one of ..."
+
+    fit_pairs:
+      - their_work: "Their Industry partnerships** (Intel, AMD work, in the context of the research direction in this group."
+        my_fit: "I built LLM serving stacks at Apple; the architecture layer is what I want to learn."
+      - their_work: "`#computer-architecture` `#embedded-systems` `#hardware-software-co-design` `#SoC-design` `#platform-based-design` `#AI-for-architecture` `#LLM-for-systems` `#NSF-CAREER` `#UCI`"
+        my_fit: "I built LLM serving stacks at Apple; the hardware underpinnings are what I want to learn."
+
+    research_question: "**2001-2012:** Focus on HW/SW co-design + SoC design"
+
+    notes:
+      - "Tier 3 — Medium; email if time allows"
+
+  - id: alex_nicolau
+    rank: 99
+    tier: 3
+    name: "Alex Nicolau"
+    title: "Professor of Computer Science at University of California, Irvine; foundational work on computer architecture, compilers, parallel computing"
+    email: nicolau@ics.uci.edu
+    response_likelihood: "Medium"
+
+    subject: "SDE @ Apple/Amazon — interested in Alex Nicolau is THE computer architecture + compilers + parallel computing person at UC..."
+
+    fit_pairs:
+      - their_work: "Their Industry partnerships** (IBM, Intel, AMD work, in the context of the research direction in this group."
+        my_fit: "I built LLM serving stacks at Apple; the architecture layer is what I want to learn."
+      - their_work: "Their `#computer-architecture` `#compilers` `#parallel-computing` `#VLIW` `#instruc... work, in the context of the research direction in this group."
+        my_fit: "I dealt with cluster scheduling for LLM inference at Apple every day."
+
+    research_question: "**1985-2010:** Focus on VLIW + parallelizing compilers"
+
+    notes:
+      - "Tier 3 — Medium; email if time allows"
+
+  - id: alexander_ihler
+    rank: 99
+    tier: 3
+    name: "Alexander Ihler"
+    title: "Professor of Computer Science at University of California, Irvine; foundational work on ML, probabilistic models, inference"
+    email: ihler@ics.uci.edu
+    response_likelihood: "Medium"
+
+    subject: "SDE @ Apple/Amazon — interested in Alexander Ihler is THE ML + probabilistic models + inference person at UCI and one of t..."
+
+    fit_pairs:
+      - their_work: "Their Lab size:. Mid-size research group (typically 3-6 MS/PhD students work, in the context of the research direction in this group."
+        my_fit: "I dealt with Linux kernel limits and cloud-primitive constraints at Apple every day, and the AWS production-stack work I will join at Amazon is the next step."
+      - their_work: "Their Mentorship style:. Senior, hands-on mentor; very experienced work, in the context of the research direction in this group."
+        my_fit: "I built production systems at Apple; the algorithmic/theory foundations are what I want to add."
+
+    research_question: "**2006-2016:** Focus on particle filters + message passing"
+
+    notes:
+      - "Tier 3 — Medium; email if time allows"
+
+  - id: sam_malek
+    rank: 99
+    tier: 3
+    name: "Sam Malek"
+    title: "Professor of Computer Science at University of California, Irvine; foundational work on software engineering, mobile, self-adaptive systems"
+    email: malek@ics.uci.edu
+    response_likelihood: "Medium"
+
+    subject: "SDE @ Apple/Amazon — interested in Sam Malek is THE software engineering + mobile + self-adaptive systems person at UCI an..."
+
+    fit_pairs:
+      - their_work: "Their Lab size:. Mid-size research group (typically 4-8 MS/PhD students work, in the context of the research direction in this group."
+        my_fit: "I built LLM serving stacks at Apple; the architecture layer is what I want to learn."
+      - their_work: "Their Mentorship style:. Senior, hands-on mentor; very experienced work, in the context of the research direction in this group."
+        my_fit: "I built systems at Apple where privacy is a core value, and want to learn the systems-and-cryptography side."
+
+    research_question: "**2009-2016:** Focus on self-adaptive systems + mobile SE"
+
+    notes:
+      - "Tier 3 — Medium; email if time allows"
+
+  - id: andre_van_der_hoek
+    rank: 99
+    tier: 3
+    name: "Andre Van Der Hoek"
+    title: "Professor of Computer Science at University of California, Irvine; foundational work on software engineering, design, configuration management"
+    email: avanderr@ics.uci.edu
+    response_likelihood: "Medium"
+
+    subject: "SDE @ Apple/Amazon — interested in André van der Hoek is THE software engineering + design + configuration management pers..."
+
+    fit_pairs:
+      - their_work: "Their Lab size:. Mid-size research group (typically 3-6 MS/PhD students work, in the context of the research direction in this group."
+        my_fit: "I built LLM serving stacks at Apple; the architecture layer is what I want to learn."
+      - their_work: "Their Mentorship style:. Senior, hands-on mentor; very experienced work, in the context of the research direction in this group."
+        my_fit: "I built user-facing tools at Apple; the education-technology side is interesting."
+
+    research_question: "**2003-2013:** Focus on configuration management + software design"
+
+    notes:
+      - "Tier 3 — Medium; email if time allows"
+
+  - id: cristina_videira_lopes
+    rank: 99
+    tier: 3
+    name: "Cristina Videira Lopes"
+    title: "Professor of Computer Science at University of California, Irvine; foundational work on programming languages, large-scale software"
+    email: lopes@ics.uci.edu
+    response_likelihood: "Medium"
+
+    subject: "SDE @ Apple/Amazon — interested in Cristina Videira Lopes is THE programming languages + large-scale software analysis per..."
+
+    fit_pairs:
+      - their_work: "Their Lab size:. Mid-size research group (typically 3-6 MS/PhD students work, in the context of the research direction in this group."
+        my_fit: "I dealt with Linux kernel limits and cloud-primitive constraints at Apple every day, and the AWS production-stack work I will join at Amazon is the next step."
+      - their_work: "Their Mentorship style:. Senior, hands-on mentor; very experienced work, in the context of the research direction in this group."
+        my_fit: "I deployed LLM inference on Apple edge and on cloud; AWQ quantization on edge; RAG on Java/Python backends."
+
+    research_question: "**1998-2010:** Focus on programming languages + type systems"
+
+    notes:
+      - "Tier 3 — Medium; email if time allows"
+
+  - id: stacy_branham
+    rank: 99
+    tier: 3
+    name: "Stacy Branham"
+    title: "Associate Professor of Computer Science at University of California, Irvine; foundational work on HCI, accessibility, AI for accessibility"
+    email: sbranham@ics.uci.edu
+    response_likelihood: "Medium"
+
+    subject: "SDE @ Apple/Amazon — interested in Stacy Branham is THE HCI + accessibility + AI for accessibility person at UCI (young fa..."
+
+    fit_pairs:
+      - their_work: "Their Lab size:. Mid-size research group (typically 3-6 MS/PhD students work, in the context of the research direction in this group."
+        my_fit: "I built production systems on top of the vision pipelines at Apple."
+      - their_work: "Their Mentorship style:. Hands-on mentor; actively involved in research work, in the context of the research direction in this group."
+        my_fit: "I deployed LLM inference on Apple edge and on cloud; AWQ quantization on edge; RAG on Java/Python backends."
+
+    research_question: "**2017-2021:** Focus on accessibility + assistive technology"
+
+    notes:
+      - "Tier 3 — Medium; email if time allows"
+
+  - id: mohammad_al_faruque
+    rank: 99
+    tier: 3
+    name: "Mohammad Al Faruque"
+    title: "Professor of Computer Science at University of California, Irvine; foundational work on IoT, cyber-physical systems, embedded"
+    email: alfaruqu@ics.uci.edu
+    response_likelihood: "Medium"
+
+    subject: "SDE @ Apple/Amazon — interested in Mohammad Al Faruque is THE IoT + cyber-physical systems + embedded person at UCI and on..."
+
+    fit_pairs:
+      - their_work: "Their Lab size:. Mid-size research group (typically 4-8 MS/PhD students work, in the context of the research direction in this group."
+        my_fit: "I built systems at Apple where privacy is a core value, and want to learn the systems-and-cryptography side."
+      - their_work: "Their Mentorship style:. Senior, hands-on mentor; very experienced work, in the context of the research direction in this group."
+        my_fit: "I dealt with Linux kernel limits and cloud-primitive constraints at Apple every day, and the AWS production-stack work I will join at Amazon is the next step."
+
+    research_question: "**2012-2018:** Focus on cyber-physical systems + embedded"
+
+    notes:
+      - "Tier 3 — Medium; email if time allows"
+
+  - id: qi_alfred_chen
+    rank: 99
+    tier: 3
+    name: "Qi Alfred Chen"
+    title: "Associate Professor of Computer Science at University of California, Irvine; foundational work on security, systems security, AI for security"
+    email: alfchen@ics.uci.edu
+    response_likelihood: "Medium"
+
+    subject: "SDE @ Apple/Amazon — interested in Qi Alfred Chen is THE security + systems security + AI for security person at UCI (youn..."
+
+    fit_pairs:
+      - their_work: "Their Lab size:. Mid-size research group (typically 3-6 MS/PhD students work, in the context of the research direction in this group."
+        my_fit: "I built systems at Apple where privacy is a core value, and want to learn the systems-and-cryptography side."
+      - their_work: "Their Mentorship style:. Hands-on mentor; actively involved in research work, in the context of the research direction in this group."
+        my_fit: "I dealt with Linux kernel limits and cloud-primitive constraints at Apple every day, and the AWS production-stack work I will join at Amazon is the next step."
+
+    research_question: "**2017-2021:** Focus on systems security + mobile security"
+
+    notes:
+      - "Tier 3 — Medium; email if time allows"
+
+  - id: yifeng_zeng
+    rank: 99
+    tier: 3
+    name: "Yifeng Zeng"
+    title: "Professor of Computer Science at University of California, Irvine; foundational work on HPC, parallel computing, ML for systems"
+    email: yifengz@ics.uci.edu
+    response_likelihood: "Medium"
+
+    subject: "SDE @ Apple/Amazon — interested in Yifeng Zeng is THE HPC + parallel computing + ML for systems person at UCI and one of t..."
+
+    fit_pairs:
+      - their_work: "Their Industry partnerships** (NEC Labs America work, in the context of the research direction in this group."
+        my_fit: "I built LLM serving stacks at Apple; the architecture layer is what I want to learn."
+      - their_work: "Their `#HPC` `#parallel-computing` `#HPC-for-ML` `#GPU-computing` `#domain-specific... work, in the context of the research direction in this group."
+        my_fit: "I dealt with Linux kernel limits and cloud-primitive constraints at Apple every day, and the AWS production-stack work I will join at Amazon is the next step."
+
+    research_question: "**2005-2015:** Focus on parallel computing + GPU computing"
+
+    notes:
+      - "Tier 3 — Medium; email if time allows"
+
 send_summary:
-  total_profs: 10
+  total_profs: 20
   tier_1: 0
   tier_2: 0
-  tier_3: 10
+  tier_3: 20
   emails_missing: 0

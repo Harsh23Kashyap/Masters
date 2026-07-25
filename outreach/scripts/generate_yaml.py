@@ -169,7 +169,13 @@ def clean_paper_label(text):
 
 
 def make_subj_from_research(s3, name):
-    """Build a subject line from the research summary."""
+    """Build a subject line from the research summary.
+
+    Defensive against:
+    - ALL CAPS names (e.g. "Ruslan SALAKHUTDINOV" — keep as Title Case)
+    - Mid-sentence periods ("M.", "Ph.D", "U.S.A")
+    - Mid-sentence bold ("the **current Stanford AI Lab Director**")
+    """
     s3 = s3.strip()
     # Take first 250 chars (avoids mid-sentence period splits on M./Ph.D)
     first = s3[:250]
@@ -184,14 +190,11 @@ def make_subj_from_research(s3, name):
         r'(?:a|an|the|one of)\s*',
         '', first, count=1, flags=re.IGNORECASE
     )
-    # Strip up to 3 leading **...** segments
-    for _ in range(3):
-        if not first.startswith('**'):
-            break
-        new = re.sub(r'^\*\*([^*]+)\*\*\s*', r'\1', first, count=1)
-        if new == first:
-            break
-        first = new
+    # Strip ALL **...** (leading AND mid-sentence), not just leading.
+    # Also strip orphan ** (closing tag without opening, or vice versa) caused
+    # by truncation cutting a bold pair in half.
+    first = re.sub(r'\*\*([^*]+)\*\*', r'\1', first)
+    first = first.replace('**', '')
     # Truncate
     first = first.strip().rstrip(',.')
     if not first:
@@ -199,6 +202,27 @@ def make_subj_from_research(s3, name):
     if len(first) > 90:
         first = first[:87] + '...'
     return f"SDE @ Apple/Amazon — interested in {first}"
+
+
+def normalize_name(name: str) -> str:
+    """Convert ALL CAPS name to Title Case.
+
+    "RUSLAN SALAKHUTDINOV" -> "Ruslan Salakhutdinov"
+    "Lei Li" -> "Lei Li" (unchanged)
+    "Tim Dettmers" -> "Tim Dettmers" (unchanged)
+
+    Heuristic: if >= 80% of alpha chars are uppercase, treat as ALL CAPS and title-case.
+    """
+    if not name:
+        return name
+    alpha = [c for c in name if c.isalpha()]
+    if not alpha:
+        return name
+    upper_count = sum(1 for c in alpha if c.isupper())
+    if upper_count / len(alpha) < 0.8:
+        return name
+    # Title case
+    return ' '.join(w.capitalize() for w in name.split())
 
 
 # -----------------------------------------------------------
@@ -276,6 +300,8 @@ def build_prof(prof_path, school):
     if not name_match:
         name_match = re.search(r'^#\s+(.+?)$', text, re.MULTILINE)
     full_name = name_match.group(1).strip().rstrip('*') if name_match else prof_path.stem
+    # Normalize ALL CAPS names
+    full_name = normalize_name(full_name)
 
     # Title: usually in the "**Title:**" line near top
     title_match = re.search(r'\*\*Title:\*\*\s*(.+)', text)

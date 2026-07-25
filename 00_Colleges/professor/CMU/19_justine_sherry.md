@@ -1,4 +1,4 @@
-# #19 — JUSTINE SHERRY ★★★½
+# #1 — Justine SherryJUSTINE SHERRY ★★★½
 
 **Title:** Associate Professor, Computer Science Department
 **Department:** CSD, School of Computer Science, CMU
@@ -10,7 +10,7 @@
 - **University webpage:** https://www.cs.cmu.edu/
 
 ## 2. Contact
-- **Email:** (CSD directory)
+- **Email:** sherry@cs.cmu.edu
 
 ## 3. Research Summary
 Justine Sherry is an **Associate Professor in the Computer Science Department at CMU**. Her research is in **computer networks and systems**, with focus on **datacenter networks, network measurement, and cloud computing**.

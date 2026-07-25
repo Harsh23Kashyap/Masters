@@ -59,12 +59,12 @@ professors:
   - id: kevin_leyton_brown
     rank: 99
     tier: 3
-    name: "KEVIN LEYTON-BROWN"
+    name: "Kevin Leyton-brown"
     title: "**Professor** of Computer Science at the University of British Columbia; ex-Associate Vice-President, Research + Innovation at UBC; co-creator of the LEMMA/PR2PP multi-agent algorithms; AAAI Fellow"
     email: kevinlb@cs.ubc.ca
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Kevin Leyton-Brown is **THE multi-agent systems, computational game theory, and equilib..."
+    subject: "SDE @ Apple/Amazon — interested in Kevin Leyton-Brown is THE multi-agent systems, computational game theory, and equilibri..."
 
     fit_pairs:
       - their_work: "Their AAMAS (the most prestigious multi-agent systems venue work, in the context of the research direction in this group."
@@ -80,12 +80,12 @@ professors:
   - id: margo_seltzer
     rank: 99
     tier: 3
-    name: "MARGO SELTZER"
+    name: "Margo Seltzer"
     title: "**Professor** of Computer Science at the University of British Columbia; ex-Professor at Harvard; ACM Fellow; creator of the Berkeley DB / Sleepycat Software"
     email: margo@cs.ubc.ca
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Margo Seltzer is **THE databases, file systems, and operating systems person at UBC** a..."
+    subject: "SDE @ Apple/Amazon — interested in Margo Seltzer is THE databases, file systems, and operating systems person at UBC and o..."
 
     fit_pairs:
       - their_work: "Their SOSP, OSDI (foundational systems work, in the context of the research direction in this group."
@@ -101,12 +101,12 @@ professors:
   - id: jeff_clune
     rank: 99
     tier: 3
-    name: "JEFF CLUNE"
+    name: "Jeff Clune"
     title: "**Associate Professor** of Computer Science at the University of British Columbia; ex-Senior Research Scientist at OpenAI (formerly Uber AI Labs); foundational work on quality-diversity algorithms, deep learning, evolutionary algorithms"
     email: jeffclune@cs.ubc.ca
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Jeff Clune is **THE quality-diversity algorithms, deep learning, and evolutionary algor..."
+    subject: "SDE @ Apple/Amazon — interested in Jeff Clune is THE quality-diversity algorithms, deep learning, and evolutionary algorit..."
 
     fit_pairs:
       - their_work: "Their NeurIPS, ICML, ICLR (foundational ML work, in the context of the research direction in this group."
@@ -122,12 +122,12 @@ professors:
   - id: leonid_sigal
     rank: 99
     tier: 3
-    name: "LEONID SIGAL"
+    name: "Leonid Sigal"
     title: "**Associate Professor** of Computer Science at the University of British Columbia; ex-Researcher at Carnegie Mellon University and Disney Research; foundational work on computer vision, video understanding, vision-language models"
     email: lsigal@cs.ubc.ca
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Leonid Sigal is **THE computer vision, video understanding, and vision-language models ..."
+    subject: "SDE @ Apple/Amazon — interested in Leonid Sigal is THE computer vision, video understanding, and vision-language models pe..."
 
     fit_pairs:
       - their_work: "Their CVPR, ICCV, ECCV (foundational work, in the context of the research direction in this group."
@@ -143,12 +143,12 @@ professors:
   - id: andrea_tagliasacchi
     rank: 99
     tier: 3
-    name: "ANDREA TAGLIASACCHI"
+    name: "Andrea Tagliasacchi"
     title: "**Associate Professor** of Computer Science at the University of British Columbia; ex-Researcher at University of Toronto; foundational work on 3D vision, neural rendering, NeRF, Gaussian Splatting"
     email: atagliasacchi@cs.ubc.ca
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Andrea Tagliasacchi is **THE 3D vision, neural rendering, NeRF, and Gaussian Splatting ..."
+    subject: "SDE @ Apple/Amazon — interested in Andrea Tagliasacchi is THE 3D vision, neural rendering, NeRF, and Gaussian Splatting pe..."
 
     fit_pairs:
       - their_work: "Their CVPR, ICCV, ECCV (foundational work, in the context of the research direction in this group."
@@ -164,12 +164,12 @@ professors:
   - id: wolfgang_heidrich
     rank: 99
     tier: 3
-    name: "WOLFGANG HEIDRICH"
+    name: "Wolfgang Heidrich"
     title: "**Professor** of Computer Science at the University of British Columbia; founding director of the UBC Cluster for Visual Computing; ex-Researcher at the University of Erlangen-Nuremberg"
     email: heidrich@cs.ubc.ca
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Wolfgang Heidrich is **THE computer graphics, computational photography, and displays p..."
+    subject: "SDE @ Apple/Amazon — interested in Wolfgang Heidrich is THE computer graphics, computational photography, and displays per..."
 
     fit_pairs:
       - their_work: "Their SIGGRAPH, SIGGRAPH Asia (foundational computer graphics work, in the context of the research direction in this group."
@@ -185,12 +185,12 @@ professors:
   - id: michiel_van_de_panne
     rank: 99
     tier: 3
-    name: "MICHIEL VAN DE PANNE"
+    name: "Michiel Van De Panne"
     title: "**Professor** of Computer Science at the University of British Columbia; founding director of the UBC Motion and Image Computing Lab; foundational work on computer graphics, physics-based animation"
     email: van@cs.ubc.ca
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Michiel van de Panne is **THE computer graphics, physics-based animation, and character..."
+    subject: "SDE @ Apple/Amazon — interested in Michiel van de Panne is THE computer graphics, physics-based animation, and character a..."
 
     fit_pairs:
       - their_work: "Their SIGGRAPH, SIGGRAPH Asia (foundational computer graphics work, in the context of the research direction in this group."
@@ -206,12 +206,12 @@ professors:
   - id: mark_schmidt
     rank: 99
     tier: 3
-    name: "MARK SCHMIDT"
+    name: "Mark Schmidt"
     title: "**Professor** of Computer Science at the University of British Columbia; foundational work on optimization, machine learning, deep learning; PhD U British Columbia 2005"
     email: schmidtm@cs.ubc.ca
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Mark Schmidt is **THE optimization, machine learning, and deep learning person at UBC**..."
+    subject: "SDE @ Apple/Amazon — interested in Mark Schmidt is THE optimization, machine learning, and deep learning person at UBC and..."
 
     fit_pairs:
       - their_work: "Their NeurIPS, ICML, ICLR (foundational work, in the context of the research direction in this group."
@@ -227,12 +227,12 @@ professors:
   - id: crystal_z__c___frank_wood
     rank: 99
     tier: 3
-    name: "CRYSTAL Z. C. (FRANK WOOD)"
+    name: "Crystal Z. C. (frank Wood)"
     title: "**Professor** of Computer Science at the University of British Columbia; ex-Researcher at Columbia; foundational work on probabilistic programming"
     email: fwood@cs.ubc.ca
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Frank Wood is **THE probabilistic programming person at UBC** and one of the most influ..."
+    subject: "SDE @ Apple/Amazon — interested in Frank Wood is THE probabilistic programming person at UBC and one of the most influenti..."
 
     fit_pairs:
       - their_work: "Their NeurIPS, ICML, ICLR (foundational work, in the context of the research direction in this group."
@@ -248,12 +248,12 @@ professors:
   - id: gail_murphy
     rank: 99
     tier: 3
-    name: "GAIL MURPHY"
+    name: "Gail Murphy"
     title: "**Professor** of Computer Science at the University of British Columbia; ex-Vice-President, Research + Innovation at UBC; foundational work on software engineering, productivity"
     email: murphy@cs.ubc.ca
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Gail Murphy is **THE software engineering, productivity, and code recommendation person..."
+    subject: "SDE @ Apple/Amazon — interested in Gail Murphy is THE software engineering, productivity, and code recommendation person a..."
 
     fit_pairs:
       - their_work: "Their ICSE (International Conference on Software Engineering, the most prestigious ... work, in the context of the research direction in this group."
@@ -269,12 +269,12 @@ professors:
   - id: cristina_conati
     rank: 99
     tier: 3
-    name: "CRISTINA CONATI"
+    name: "Cristina Conati"
     title: "**Professor** of Computer Science at the University of British Columbia; foundational work on AI, HCI, intelligent user interfaces"
     email: conati@cs.ubc.ca
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Cristina Conati is **THE AI, HCI, and intelligent user interfaces person at UBC** and o..."
+    subject: "SDE @ Apple/Amazon — interested in Cristina Conati is THE AI, HCI, and intelligent user interfaces person at UBC and one o..."
 
     fit_pairs:
       - their_work: "Their IUI (Intelligent User Interfaces, the most prestigious venue work, in the context of the research direction in this group."
@@ -290,12 +290,12 @@ professors:
   - id: giuseppe_carenini
     rank: 99
     tier: 3
-    name: "GIUSEPPE CARENINI"
+    name: "Giuseppe Carenini"
     title: "**Professor** of Computer Science at the University of British Columbia; foundational work on NLP, text mining, multi-document summarization"
     email: carenini@cs.ubc.ca
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Giuseppe Carenini is **THE NLP, text mining, and multi-document summarization person at..."
+    subject: "SDE @ Apple/Amazon — interested in Giuseppe Carenini is THE NLP, text mining, and multi-document summarization person at U..."
 
     fit_pairs:
       - their_work: "Their ACL, EMNLP, NAACL (foundational work, in the context of the research direction in this group."
@@ -311,12 +311,12 @@ professors:
   - id: ian_m__mitchell
     rank: 99
     tier: 3
-    name: "IAN M. MITCHELL"
+    name: "Ian M. Mitchell"
     title: "**Professor** of Computer Science at the University of British Columbia; foundational work on autonomous systems, robotics, reachability analysis, control theory"
     email: mitchell@cs.ubc.ca
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Ian M. Mitchell is **THE autonomous systems, robotics, and reachability analysis person..."
+    subject: "SDE @ Apple/Amazon — interested in Ian M. Mitchell is THE autonomous systems, robotics, and reachability analysis person a..."
 
     fit_pairs:
       - their_work: "Their ICRA, IROS, RSS (foundational robotics work, in the context of the research direction in this group."
@@ -332,12 +332,12 @@ professors:
   - id: david_poole
     rank: 99
     tier: 3
-    name: "DAVID POOLE"
+    name: "David Poole"
     title: "**Professor** of Computer Science at the University of British Columbia; foundational work on AI, probability, knowledge representation"
     email: poole@cs.ubc.ca
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in David Poole is **THE AI, probability, and knowledge representation person at UBC** and ..."
+    subject: "SDE @ Apple/Amazon — interested in David Poole is THE AI, probability, and knowledge representation person at UBC and one ..."
 
     fit_pairs:
       - their_work: "Their UAI (Uncertainty in AI, the most prestigious venue work, in the context of the research direction in this group."
@@ -353,12 +353,12 @@ professors:
   - id: rachel_pottinger
     rank: 99
     tier: 3
-    name: "RACHEL POTTINGER"
+    name: "Rachel Pottinger"
     title: "**Professor** of Computer Science at the University of British Columbia; foundational work on databases, data management, schema matching"
     email: rap@cs.ubc.ca
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Rachel Pottinger is **THE databases, data management, and schema matching person at UBC..."
+    subject: "SDE @ Apple/Amazon — interested in Rachel Pottinger is THE databases, data management, and schema matching person at UBC a..."
 
     fit_pairs:
       - their_work: "Their SIGMOD, VLDB (foundational databases work, in the context of the research direction in this group."
@@ -374,12 +374,12 @@ professors:
   - id: raymond_ng
     rank: 99
     tier: 3
-    name: "RAYMOND NG"
+    name: "Raymond Ng"
     title: "**Professor** of Computer Science at the University of British Columbia; founding director of the UBC Data Mining and Informatics Lab; foundational work on data mining, computational biology"
     email: rng@cs.ubc.ca
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Raymond Ng is **THE data mining, computational biology, and bioinformatics person at UB..."
+    subject: "SDE @ Apple/Amazon — interested in Raymond Ng is THE data mining, computational biology, and bioinformatics person at UBC ..."
 
     fit_pairs:
       - their_work: "Their SIGMOD, VLDB (foundational databases work, in the context of the research direction in this group."
@@ -395,12 +395,12 @@ professors:
   - id: laks_v_s__lakshmanan
     rank: 99
     tier: 3
-    name: "LAKS V.S. LAKSHMANAN"
+    name: "Laks V.s. Lakshmanan"
     title: "**Professor** of Computer Science at the University of British Columbia; foundational work on data mining, knowledge graphs, recommendation systems"
     email: laks@cs.ubc.ca
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Laks V.S. Lakshmanan is **THE data mining, knowledge graphs, and recommendation systems..."
+    subject: "SDE @ Apple/Amazon — interested in Laks V.S. Lakshmanan is THE data mining, knowledge graphs, and recommendation systems p..."
 
     fit_pairs:
       - their_work: "Their SIGMOD, VLDB (foundational databases work, in the context of the research direction in this group."
@@ -416,12 +416,12 @@ professors:
   - id: chen_greif
     rank: 99
     tier: 3
-    name: "CHEN GREIF"
+    name: "Chen Greif"
     title: "**Professor** of Computer Science at the University of British Columbia; foundational work on numerical linear algebra, scientific computing"
     email: greif@cs.ubc.ca
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Chen Greif is **THE numerical linear algebra and scientific computing person at UBC** a..."
+    subject: "SDE @ Apple/Amazon — interested in Chen Greif is THE numerical linear algebra and scientific computing person at UBC and o..."
 
     fit_pairs:
       - their_work: "SIAM (Society for Industrial and Applied Mathematics, the most prestigious venue)"
@@ -437,12 +437,12 @@ professors:
   - id: richard_vaughan
     rank: 99
     tier: 3
-    name: "RICHARD VAUGHAN"
+    name: "Richard Vaughan"
     title: "**Professor** of Computer Science at the University of British Columbia; founding director of the UBC Autonomy Lab; foundational work on multi-agent systems, robotics, simulation"
     email: vaughan@cs.ubc.ca
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Richard Vaughan is **THE multi-agent systems, robotics, and simulation person at UBC** ..."
+    subject: "SDE @ Apple/Amazon — interested in Richard Vaughan is THE multi-agent systems, robotics, and simulation person at UBC and ..."
 
     fit_pairs:
       - their_work: "Their ICRA, IROS, RSS (foundational robotics work, in the context of the research direction in this group."
@@ -458,12 +458,12 @@ professors:
   - id: sharan_vaswani
     rank: 99
     tier: 3
-    name: "SHARAN VASWANI"
+    name: "Sharan Vaswani"
     title: "**Assistant Professor** of Computer Science at the University of British Columbia; ex-Researcher at EPFL; foundational work on optimization, machine learning, deep learning"
     email: vaswanish@cs.ubc.ca
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Sharan Vaswani is **THE optimization, machine learning, and deep learning person at UBC..."
+    subject: "SDE @ Apple/Amazon — interested in Sharan Vaswani is THE optimization, machine learning, and deep learning person at UBC a..."
 
     fit_pairs:
       - their_work: "Their NeurIPS, ICML, ICLR (foundational work, in the context of the research direction in this group."

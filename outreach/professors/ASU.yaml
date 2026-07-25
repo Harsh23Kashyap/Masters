@@ -59,12 +59,12 @@ professors:
   - id: subbarao_kambhampati
     rank: 99
     tier: 3
-    name: "SUBBARAO KAMBHAMPATI"
+    name: "Subbarao Kambhampati"
     title: "Professor of Computer Science at Arizona State University; foundational work on AI planning, knowledge representation, AI ethics"
     email: rao@asu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Subbarao Kambhampati is **THE AI + AI planning + knowledge representation person at ASU..."
+    subject: "SDE @ Apple/Amazon — interested in Subbarao Kambhampati is THE AI + AI planning + knowledge representation person at ASU a..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Meta work, in the context of the research direction in this group."
@@ -80,12 +80,12 @@ professors:
   - id: huan_liu
     rank: 99
     tier: 3
-    name: "HUAN LIU"
+    name: "Huan Liu"
     title: "Professor of Computer Science at Arizona State University; foundational work on ML, data mining, social computing"
     email: huan.liu@asu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Huan Liu is **THE ML + data mining + social computing person at ASU** and one of the mo..."
+    subject: "SDE @ Apple/Amazon — interested in Huan Liu is THE ML + data mining + social computing person at ASU and one of the most i..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Meta, Amazon work, in the context of the research direction in this group."
@@ -101,12 +101,12 @@ professors:
   - id: yezhou_yang
     rank: 99
     tier: 3
-    name: "YEZHOU YANG"
+    name: "Yezhou Yang"
     title: "Associate Professor of Computer Science at Arizona State University; foundational work on computer vision, vision-language models, AI for robotics"
     email: yz.yang@asu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Yezhou Yang is **THE CV + vision-language + embodied AI person at ASU** and one of the ..."
+    subject: "SDE @ Apple/Amazon — interested in Yezhou Yang is THE CV + vision-language + embodied AI person at ASU and one of the most..."
 
     fit_pairs:
       - their_work: "Their Compute resources** via ASU SCAI work, in the context of the research direction in this group."
@@ -122,12 +122,12 @@ professors:
   - id: hasan_davulcu
     rank: 99
     tier: 3
-    name: "HASAN DAVULCU"
+    name: "Hasan Davulcu"
     title: "Professor of Computer Science at Arizona State University; foundational work on AI for software engineering, knowledge representation, AI ethics"
     email: hasan.davulcu@asu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Hasan Davulcu is **THE AI for software engineering + knowledge representation person at..."
+    subject: "SDE @ Apple/Amazon — interested in Hasan Davulcu is THE AI for software engineering + knowledge representation person at A..."
 
     fit_pairs:
       - their_work: "Their Compute resources** via ASU SCAI work, in the context of the research direction in this group."
@@ -143,12 +143,12 @@ professors:
   - id: baoxin_li
     rank: 99
     tier: 3
-    name: "BAOXIN LI"
+    name: "Baoxin Li"
     title: "Professor of Computer Science at Arizona State University; foundational work on CV, multimedia, image analysis"
     email: baoxin.li@asu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Baoxin Li is **THE CV + multimedia + image analysis person at ASU** and one of the most..."
+    subject: "SDE @ Apple/Amazon — interested in Baoxin Li is THE CV + multimedia + image analysis person at ASU and one of the most inf..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (SHARP work, in the context of the research direction in this group."
@@ -164,12 +164,12 @@ professors:
   - id: chitta_baral
     rank: 99
     tier: 3
-    name: "CHITTA BARAL"
+    name: "Chitta Baral"
     title: "Professor of Computer Science at Arizona State University; foundational work on NLP, knowledge representation, AI reasoning"
     email: chitta@asu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Chitta Baral is **THE NLP + knowledge representation + AI reasoning person at ASU** and..."
+    subject: "SDE @ Apple/Amazon — interested in Chitta Baral is THE NLP + knowledge representation + AI reasoning person at ASU and one..."
 
     fit_pairs:
       - their_work: "Their Compute resources** via ASU SCAI work, in the context of the research direction in this group."
@@ -185,12 +185,12 @@ professors:
   - id: paulo_shakarian
     rank: 99
     tier: 3
-    name: "PAULO SHAKARIAN"
+    name: "Paulo Shakarian"
     title: "Associate Professor of Computer Science at Arizona State University; foundational work on AI, cybersecurity, social network analysis"
     email: shak@asu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Paulo Shakarian is **THE AI + cybersecurity + social network analysis person at ASU** a..."
+    subject: "SDE @ Apple/Amazon — interested in Paulo Shakarian is THE AI + cybersecurity + social network analysis person at ASU and o..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (CYR3CON work, in the context of the research direction in this group."
@@ -206,12 +206,12 @@ professors:
   - id: hang_liu
     rank: 99
     tier: 3
-    name: "HANG LIU"
+    name: "Hang Liu"
     title: "Professor of Computer Science at Arizona State University; foundational work on networking, wireless, mobile systems"
     email: hang.liu@asu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Hang Liu is **THE networking + wireless + mobile systems person at ASU** and one of the..."
+    subject: "SDE @ Apple/Amazon — interested in Hang Liu is THE networking + wireless + mobile systems person at ASU and one of the mos..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (NEC, Panasonic work, in the context of the research direction in this group."
@@ -227,12 +227,12 @@ professors:
   - id: sandeep_gupta
     rank: 99
     tier: 3
-    name: "SANDEEP GUPTA"
+    name: "Sandeep Gupta"
     title: "Professor of Computer Science at Arizona State University; foundational work on embedded systems, IoT, software for embedded"
     email: sandeep.gupta@asu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Sandeep Gupta is **THE embedded systems + IoT + software for embedded person at ASU** a..."
+    subject: "SDE @ Apple/Amazon — interested in Sandeep Gupta is THE embedded systems + IoT + software for embedded person at ASU and o..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Panasonic work, in the context of the research direction in this group."
@@ -248,12 +248,12 @@ professors:
   - id: ming_zhao
     rank: 99
     tier: 3
-    name: "MING ZHAO"
+    name: "Ming Zhao"
     title: "Associate Professor of Computer Science at Arizona State University; foundational work on systems, storage, cloud computing"
     email: ming.zhao@asu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Ming Zhao is **THE systems + storage + cloud + virtualization person at ASU** and one o..."
+    subject: "SDE @ Apple/Amazon — interested in Ming Zhao is THE systems + storage + cloud + virtualization person at ASU and one of th..."
 
     fit_pairs:
       - their_work: "Their Lab size:. Mid-size research group (typically 4-8 MS/PhD students work, in the context of the research direction in this group."
@@ -269,12 +269,12 @@ professors:
   - id: k__selcuk_candan
     rank: 99
     tier: 3
-    name: "K. SELCUK CANDAN"
+    name: "K. Selcuk Candan"
     title: "Professor of Computer Science at Arizona State University; foundational work on databases, multimedia, data management"
     email: candan@asu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in K. Selcuk Candan is **THE databases + multimedia + data management person at ASU** and ..."
+    subject: "SDE @ Apple/Amazon — interested in K. Selcuk Candan is THE databases + multimedia + data management person at ASU and one ..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Bell Labs work, in the context of the research direction in this group."
@@ -290,12 +290,12 @@ professors:
   - id: yi_chen
     rank: 99
     tier: 3
-    name: "YI CHEN"
+    name: "Yi Chen"
     title: "Professor of Computer Science at Arizona State University; foundational work on data mining, databases, web data"
     email: yi@asu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Yi Chen is **THE data mining + databases + web data person at ASU** and one of the most..."
+    subject: "SDE @ Apple/Amazon — interested in Yi Chen is THE data mining + databases + web data person at ASU and one of the most inf..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Microsoft Research work, in the context of the research direction in this group."
@@ -311,12 +311,12 @@ professors:
   - id: nakul_verma
     rank: 99
     tier: 3
-    name: "NAKUL VERMA"
+    name: "Nakul Verma"
     title: "Associate Professor of Computer Science at Arizona State University; foundational work on ML theory, kernel methods, learning theory"
     email: nakul.verma@asu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Nakul Verma is **THE ML theory + kernel methods + learning theory person at ASU** and o..."
+    subject: "SDE @ Apple/Amazon — interested in Nakul Verma is THE ML theory + kernel methods + learning theory person at ASU and one o..."
 
     fit_pairs:
       - their_work: "Their Compute resources** via ASU SCAI work, in the context of the research direction in this group."
@@ -332,12 +332,12 @@ professors:
   - id: ayan_chakrabarti
     rank: 99
     tier: 3
-    name: "AYAN CHAKRABARTI"
+    name: "Ayan Chakrabarti"
     title: "Associate Professor of Computer Science at Arizona State University; foundational work on CV, computational photography, low-level vision"
     email: ayan.chakrabarti@asu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Ayan Chakrabarti is **THE CV + computational photography + low-level vision person at A..."
+    subject: "SDE @ Apple/Amazon — interested in Ayan Chakrabarti is THE CV + computational photography + low-level vision person at ASU..."
 
     fit_pairs:
       - their_work: "Their Compute resources** via ASU SCAI work, in the context of the research direction in this group."
@@ -353,12 +353,12 @@ professors:
   - id: jingrui_he
     rank: 99
     tier: 3
-    name: "JINGRUI HE"
+    name: "Jingrui He"
     title: "Associate Professor of Computer Science at Arizona State University; foundational work on ML, data mining, heterogeneous data"
     email: jingrui.he@asu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Jingrui He is **THE ML + data mining + heterogeneous data person at ASU** and one of th..."
+    subject: "SDE @ Apple/Amazon — interested in Jingrui He is THE ML + data mining + heterogeneous data person at ASU and one of the mo..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (IBM work, in the context of the research direction in this group."
@@ -374,12 +374,12 @@ professors:
   - id: sheng_li
     rank: 99
     tier: 3
-    name: "SHENG LI"
+    name: "Sheng Li"
     title: "Associate Professor of Computer Science at Arizona State University; foundational work on NLP, ML, knowledge graphs"
     email: sheng.li@asu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Sheng Li is **THE NLP + ML + knowledge graphs person at ASU (young faculty)** and one o..."
+    subject: "SDE @ Apple/Amazon — interested in Sheng Li is THE NLP + ML + knowledge graphs person at ASU (young faculty) and one of th..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Yahoo! work, in the context of the research direction in this group."
@@ -395,12 +395,12 @@ professors:
   - id: meng_jiang
     rank: 99
     tier: 3
-    name: "MENG JIANG"
+    name: "Meng Jiang"
     title: "Assistant Professor of Computer Science at Arizona State University; foundational work on ML, NLP, social computing"
     email: meng.jiang@asu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Meng Jiang is **THE ML + NLP + social computing person at ASU (young faculty)** and one..."
+    subject: "SDE @ Apple/Amazon — interested in Meng Jiang is THE ML + NLP + social computing person at ASU (young faculty) and one of ..."
 
     fit_pairs:
       - their_work: "Their Lab size:. Mid-size research group (typically 3-6 MS/PhD students work, in the context of the research direction in this group."
@@ -416,12 +416,12 @@ professors:
   - id: yi_ren
     rank: 99
     tier: 3
-    name: "YI REN"
+    name: "Yi Ren"
     title: "Assistant Professor of Computer Science at Arizona State University; foundational work on NLP, dialogue systems, music AI"
     email: yi.ren@asu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Yi Ren is **THE NLP + dialogue systems + music AI person at ASU (young faculty)** and o..."
+    subject: "SDE @ Apple/Amazon — interested in Yi Ren is THE NLP + dialogue systems + music AI person at ASU (young faculty) and one o..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (ByteDance work, in the context of the research direction in this group."
@@ -437,12 +437,12 @@ professors:
   - id: zachary_wartell
     rank: 99
     tier: 3
-    name: "ZACHARY WARTELL"
+    name: "Zachary Wartell"
     title: "Associate Professor of Computer Science at Arizona State University; foundational work on graphics, visualization, scientific viz"
     email: zachary.wartell@asu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Zachary Wartell is **THE graphics + visualization + scientific viz person at ASU** and ..."
+    subject: "SDE @ Apple/Amazon — interested in Zachary Wartell is THE graphics + visualization + scientific viz person at ASU and one ..."
 
     fit_pairs:
       - their_work: "Their Compute resources** via ASU SCAI work, in the context of the research direction in this group."
@@ -458,12 +458,12 @@ professors:
   - id: ross_maciejewski
     rank: 99
     tier: 3
-    name: "ROSS MACIEJEWSKI"
+    name: "Ross Maciejewski"
     title: "Professor of Computer Science at Arizona State University; foundational work on data visualization, visual analytics"
     email: rmacieje@asu.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Ross Maciejewski is **THE data visualization + visual analytics person at ASU** and one..."
+    subject: "SDE @ Apple/Amazon — interested in Ross Maciejewski is THE data visualization + visual analytics person at ASU and one of ..."
 
     fit_pairs:
       - their_work: "Their Compute resources** via ASU SCAI work, in the context of the research direction in this group."

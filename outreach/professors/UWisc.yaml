@@ -59,12 +59,12 @@ professors:
   - id: remzi_h__arpaci_dusseau
     rank: 99
     tier: 3
-    name: "REMZI H. ARPACI-DUSSEAU"
+    name: "Remzi H. Arpaci-dusseau"
     title: "Professor of Computer Sciences at University of Wisconsin-Madison; foundational work on operating systems, storage, distributed systems"
     email: remzi@cs.wisc.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Remzi H. Arpaci-Dusseau is **THE operating systems + storage + distributed systems pers..."
+    subject: "SDE @ Apple/Amazon — interested in Remzi H. Arpaci-Dusseau is THE operating systems + storage + distributed systems person..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Meta work, in the context of the research direction in this group."
@@ -80,12 +80,12 @@ professors:
   - id: andrea_c__arpaci_dusseau
     rank: 99
     tier: 3
-    name: "ANDREA C. ARPACI-DUSSEAU"
+    name: "Andrea C. Arpaci-dusseau"
     title: "Professor of Computer Sciences at University of Wisconsin-Madison; foundational work on operating systems, storage, distributed systems"
     email: dusseau@cs.wisc.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Andrea C. Arpaci-Dusseau is **THE operating systems + storage + distributed systems per..."
+    subject: "SDE @ Apple/Amazon — interested in Andrea C. Arpaci-Dusseau is THE operating systems + storage + distributed systems perso..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Meta work, in the context of the research direction in this group."
@@ -101,12 +101,12 @@ professors:
   - id: michael_m__swift
     rank: 99
     tier: 3
-    name: "MICHAEL M. SWIFT"
+    name: "Michael M. Swift"
     title: "Professor of Computer Sciences at University of Wisconsin-Madison; foundational work on operating systems, virtualization, security"
     email: swift@cs.wisc.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Michael M. Swift is **THE operating systems + virtualization + security person at UW-Ma..."
+    subject: "SDE @ Apple/Amazon — interested in Michael M. Swift is THE operating systems + virtualization + security person at UW-Madi..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Microsoft work, in the context of the research direction in this group."
@@ -122,12 +122,12 @@ professors:
   - id: suman_banerjee
     rank: 99
     tier: 3
-    name: "SUMAN BANERJEE"
+    name: "Suman Banerjee"
     title: "Professor of Computer Sciences at University of Wisconsin-Madison; foundational work on systems, networking, mobile"
     email: suman@cs.wisc.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Suman Banerjee is **THE systems + networking + mobile + SDN person at UW-Madison** and ..."
+    subject: "SDE @ Apple/Amazon — interested in Suman Banerjee is THE systems + networking + mobile + SDN person at UW-Madison and one ..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Cisco, Amazon work, in the context of the research direction in this group."
@@ -143,12 +143,12 @@ professors:
   - id: shuchi_chawla
     rank: 99
     tier: 3
-    name: "SHUCHI CHAWLA"
+    name: "Shuchi Chawla"
     title: "Professor of Computer Sciences at University of Wisconsin-Madison; foundational work on algorithms, theory, economics + CS"
     email: shuchi@cs.wisc.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Shuchi Chawla is **THE algorithms + approximation + mechanism design person at UW-Madis..."
+    subject: "SDE @ Apple/Amazon — interested in Shuchi Chawla is THE algorithms + approximation + mechanism design person at UW-Madison..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Microsoft Research work, in the context of the research direction in this group."
@@ -164,12 +164,12 @@ professors:
   - id: somesh_jha
     rank: 99
     tier: 3
-    name: "SOMESH JHA"
+    name: "Somesh Jha"
     title: "Professor of Computer Sciences at University of Wisconsin-Madison; foundational work on security, formal methods, AI for security"
     email: jha@cs.wisc.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Somesh Jha is **THE security + formal methods + model checking person at UW-Madison** a..."
+    subject: "SDE @ Apple/Amazon — interested in Somesh Jha is THE security + formal methods + model checking person at UW-Madison and o..."
 
     fit_pairs:
       - their_work: "Their Lab size:. Mid-size research group (typically 4-8 MS/PhD students work, in the context of the research direction in this group."
@@ -185,12 +185,12 @@ professors:
   - id: aws_albarghouthi
     rank: 99
     tier: 3
-    name: "AWS ALBARGHOUTHI"
+    name: "Aws Albarghouthi"
     title: "Associate Professor of Computer Sciences at University of Wisconsin-Madison; foundational work on programming languages, verification, AI for verification"
     email: aws@cs.wisc.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Aws Albarghouthi is **THE programming languages + verification + program synthesis pers..."
+    subject: "SDE @ Apple/Amazon — interested in Aws Albarghouthi is THE programming languages + verification + program synthesis person..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Microsoft Research work, in the context of the research direction in this group."
@@ -206,12 +206,12 @@ professors:
   - id: kangwook_lee
     rank: 99
     tier: 3
-    name: "KANGWOOK LEE"
+    name: "Kangwook Lee"
     title: "Associate Professor of Computer Sciences at University of Wisconsin-Madison; foundational work on ML, optimization, distributed ML"
     email: kangwook.lee@cs.wisc.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Kangwook Lee is **THE ML + optimization + distributed ML person at UW-Madison** and one..."
+    subject: "SDE @ Apple/Amazon — interested in Kangwook Lee is THE ML + optimization + distributed ML person at UW-Madison and one of ..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (IBM, Microsoft work, in the context of the research direction in this group."
@@ -227,12 +227,12 @@ professors:
   - id: xiangyao_yu
     rank: 99
     tier: 3
-    name: "XIANGYAO YU"
+    name: "Xiangyao Yu"
     title: "Associate Professor of Computer Sciences at University of Wisconsin-Madison; foundational work on databases, distributed DB, blockchain"
     email: yxy@cs.wisc.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Xiangyao Yu is **THE databases + distributed DB + blockchain person at UW-Madison** and..."
+    subject: "SDE @ Apple/Amazon — interested in Xiangyao Yu is THE databases + distributed DB + blockchain person at UW-Madison and one..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Microsoft Research work, in the context of the research direction in this group."
@@ -248,12 +248,12 @@ professors:
   - id: paris_koutris
     rank: 99
     tier: 3
-    name: "PARIS KOUTRIS"
+    name: "Paris Koutris"
     title: "Associate Professor of Computer Sciences at University of Wisconsin-Madison; foundational work on databases, theory, query processing"
     email: paris@cs.wisc.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Paris Koutris is **THE databases + theory + query processing person at UW-Madison** and..."
+    subject: "SDE @ Apple/Amazon — interested in Paris Koutris is THE databases + theory + query processing person at UW-Madison and one..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (IBM work, in the context of the research direction in this group."
@@ -269,12 +269,12 @@ professors:
   - id: shweta_agrawal
     rank: 99
     tier: 3
-    name: "SHWETA AGRAWAL"
+    name: "Shweta Agrawal"
     title: "Associate Professor of Computer Sciences at University of Wisconsin-Madison; foundational work on cryptography, functional encryption"
     email: shweta@cs.wisc.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Shweta Agrawal is **THE cryptography + functional encryption person at UW-Madison** and..."
+    subject: "SDE @ Apple/Amazon — interested in Shweta Agrawal is THE cryptography + functional encryption person at UW-Madison and one..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Microsoft, Google work, in the context of the research direction in this group."
@@ -290,12 +290,12 @@ professors:
   - id: jeremiah_blocki
     rank: 99
     tier: 3
-    name: "JEREMIAH BLOCKI"
+    name: "Jeremiah Blocki"
     title: "Associate Professor of Computer Sciences at University of Wisconsin-Madison; foundational work on cryptography, security, password hashing"
     email: jblocki@cs.wisc.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Jeremiah Blocki is **THE cryptography + security + password hashing person at UW-Madiso..."
+    subject: "SDE @ Apple/Amazon — interested in Jeremiah Blocki is THE cryptography + security + password hashing person at UW-Madison ..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Microsoft Research work, in the context of the research direction in this group."
@@ -311,12 +311,12 @@ professors:
   - id: stephen_j__wright
     rank: 99
     tier: 3
-    name: "STEPHEN J. WRIGHT"
+    name: "Stephen J. Wright"
     title: "Professor of Computer Sciences at University of Wisconsin-Madison; foundational work on optimization, numerical methods"
     email: swright@cs.wisc.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Stephen J. Wright is **THE optimization + numerical methods person at UW-Madison** and ..."
+    subject: "SDE @ Apple/Amazon — interested in Stephen J. Wright is THE optimization + numerical methods person at UW-Madison and one ..."
 
     fit_pairs:
       - their_work: "Their Lab size:. Mid-size research group (typically 3-6 MS/PhD students work, in the context of the research direction in this group."
@@ -332,12 +332,12 @@ professors:
   - id: david_a__wood
     rank: 99
     tier: 3
-    name: "DAVID A. WOOD"
+    name: "David A. Wood"
     title: "Professor of Computer Sciences at University of Wisconsin-Madison; foundational work on computer architecture, memory systems"
     email: david@cs.wisc.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in David A. Wood is **THE computer architecture + memory systems person at UW-Madison** an..."
+    subject: "SDE @ Apple/Amazon — interested in David A. Wood is THE computer architecture + memory systems person at UW-Madison and on..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Microsoft, DEC work, in the context of the research direction in this group."
@@ -353,12 +353,12 @@ professors:
   - id: karthikeyan_sankaralingam
     rank: 99
     tier: 3
-    name: "KARTHIKEYAN SANKARALINGAM"
+    name: "Karthikeyan Sankaralingam"
     title: "Professor of Computer Sciences at University of Wisconsin-Madison; foundational work on computer architecture, ML for systems"
     email: karu@cs.wisc.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Karthikeyan Sankaralingam is **THE computer architecture + ML for systems person at UW-..."
+    subject: "SDE @ Apple/Amazon — interested in Karthikeyan Sankaralingam is THE computer architecture + ML for systems person at UW-Ma..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Compaq/HP work, in the context of the research direction in this group."
@@ -374,12 +374,12 @@ professors:
   - id: chen_ding
     rank: 99
     tier: 3
-    name: "CHEN DING"
+    name: "Chen Ding"
     title: "Professor of Computer Sciences at University of Wisconsin-Madison; foundational work on programming languages, compilers, memory"
     email: ding@cs.wisc.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Chen Ding is **THE programming languages + compilers + memory person at UW-Madison** an..."
+    subject: "SDE @ Apple/Amazon — interested in Chen Ding is THE programming languages + compilers + memory person at UW-Madison and on..."
 
     fit_pairs:
       - their_work: "Their Lab size:. Mid-size research group (typically 3-6 MS/PhD students work, in the context of the research direction in this group."
@@ -395,12 +395,12 @@ professors:
   - id: ben_liblit
     rank: 99
     tier: 3
-    name: "BEN LIBLIT"
+    name: "Ben Liblit"
     title: "Professor of Computer Sciences at University of Wisconsin-Madison; foundational work on programming languages, static analysis, ML for PL"
     email: liblit@cs.wisc.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Ben Liblit is **THE programming languages + static analysis + dynamic analysis person a..."
+    subject: "SDE @ Apple/Amazon — interested in Ben Liblit is THE programming languages + static analysis + dynamic analysis person at ..."
 
     fit_pairs:
       - their_work: "Their Lab size:. Mid-size research group (typically 3-6 MS/PhD students work, in the context of the research direction in this group."
@@ -416,12 +416,12 @@ professors:
   - id: xiaojin__jerry__zhu
     rank: 99
     tier: 3
-    name: "XIAOJIN (JERRY) ZHU"
+    name: "Xiaojin (jerry) Zhu"
     title: "Professor of Computer Sciences at University of Wisconsin-Madison; foundational work on ML, RL, AI safety"
     email: jerryzhu@cs.wisc.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Xiaojin (Jerry) Zhu is **THE ML + RL + AI safety person at UW-Madison** and one of the ..."
+    subject: "SDE @ Apple/Amazon — interested in Xiaojin (Jerry) Zhu is THE ML + RL + AI safety person at UW-Madison and one of the most..."
 
     fit_pairs:
       - their_work: "Their Lab size:. Mid-size research group (typically 4-8 MS/PhD students work, in the context of the research direction in this group."
@@ -437,12 +437,12 @@ professors:
   - id: josiah_hester
     rank: 99
     tier: 3
-    name: "JOSIAH HESTER"
+    name: "Josiah Hester"
     title: "Associate Professor of Computer Sciences at University of Wisconsin-Madison; foundational work on embedded systems, IoT, energy harvesting"
     email: josiah@hesterlab.org
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Josiah Hester is **THE embedded systems + IoT + energy harvesting person at UW-Madison ..."
+    subject: "SDE @ Apple/Amazon — interested in Josiah Hester is THE embedded systems + IoT + energy harvesting person at UW-Madison (y..."
 
     fit_pairs:
       - their_work: "Their Lab size:. Mid-size research group (typically 3-6 MS/PhD students work, in the context of the research direction in this group."
@@ -458,12 +458,12 @@ professors:
   - id: shuo_yang
     rank: 99
     tier: 3
-    name: "SHUO YANG"
+    name: "Shuo Yang"
     title: "Associate Professor of Computer Sciences at University of Wisconsin-Madison; foundational work on CV, vision-language, AI safety"
     email: shuo.yang@cs.wisc.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Shuo Yang is **THE CV + vision-language + embodied AI person at UW-Madison (young facul..."
+    subject: "SDE @ Apple/Amazon — interested in Shuo Yang is THE CV + vision-language + embodied AI person at UW-Madison (young faculty..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Apple, Google DeepMind work, in the context of the research direction in this group."

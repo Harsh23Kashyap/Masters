@@ -1,4 +1,4 @@
-# #20 — BEIDI CHEN ★★★½
+# #20 — Beidi ChenBEIDI CHEN ★★★½
 
 **Title:** Assistant Professor, Computer Science Department
 **Department:** CSD, School of Computer Science, CMU
@@ -11,7 +11,7 @@
 - **FLAME Center** member
 
 ## 2. Contact
-- **Email:** (CSD directory)
+- **Email:** beidic@andrew.cmu.edu
 
 ## 3. Research Summary
 Beidi Chen is an **Assistant Professor in the Computer Science Department at CMU** and a member of the **FLAME Center**. Her research focuses on **hardware algorithms, long context generation, and FMs for new material**.

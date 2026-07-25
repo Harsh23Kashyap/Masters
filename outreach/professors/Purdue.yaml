@@ -59,12 +59,12 @@ professors:
   - id: luo_si
     rank: 1
     tier: 2
-    name: "LUO SI"
+    name: "Luo Si"
     title: "**Professor** of Computer Science at Purdue University; ex-Researcher at Google and Microsoft Research; PhD University of Massachusetts Amherst 2006"
     email: lsi@cs.purdue.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Luo Si is **THE machine learning, information retrieval, and NLP person at Purdue** and..."
+    subject: "SDE @ Apple/Amazon — interested in Luo Si is THE machine learning, information retrieval, and NLP person at Purdue and one..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Professor + PhD UMass Amherst (Croft) + BSc Tsinghua + ex-Google Research + ex-Microsoft Research + ex-Penn State + \"Learning to Rank\" + \"Deep Learning for IR\" + Amazon Research Award lineage is **T..."
@@ -82,12 +82,12 @@ professors:
   - id: saurabh_bagchi
     rank: 2
     tier: 2
-    name: "SAURABH BAGCHI"
+    name: "Saurabh Bagchi"
     title: "**Professor** of Electrical and Computer Engineering at Purdue University; founding director of the Purdue Dependable Computing Systems Lab; ex-Researcher at IBM Research; PhD UIUC 2003"
     email: sbagchi@purdue.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Saurabh Bagchi is **THE dependable computing, fault tolerance, and distributed systems ..."
+    subject: "SDE @ Apple/Amazon — interested in Saurabh Bagchi is THE dependable computing, fault tolerance, and distributed systems pe..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Professor + PhD UIUC (Iyer) + BTech IIT Kharagpur + ex-IBM TJ Watson + ex-IBM India + Founding Director of Purdue DCSL + \"Reliable Distributed Systems\" + Amazon Research Award lineage is **THE most ..."
@@ -105,12 +105,12 @@ professors:
   - id: eugene_h__spafford
     rank: 3
     tier: 2
-    name: "EUGENE H. SPAFFORD"
+    name: "Eugene H. Spafford"
     title: "**Professor** of Computer Science at Purdue University; **founding director of CERIAS** (Center for Education and Research in Information Assurance and Security); ACM Fellow 1998, IEEE Fellow 2000; PhD SUNY Stony Brook 1981"
     email: spaf@cerias.purdue.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Eugene H. Spafford is **THE cybersecurity, security, and CERIAS person at Purdue** and ..."
+    subject: "SDE @ Apple/Amazon — interested in Eugene H. Spafford is THE cybersecurity, security, and CERIAS person at Purdue and one ..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Professor + PhD SUNY Stony Brook (Chen) + MSc/BSc + ex-Georgia Tech + Founding Director of CERIAS + ACM Fellow 1998 + IEEE Fellow 2000 + \"Computer Viruses\" + Amazon Research Award lineage is **THE m..."
@@ -128,12 +128,12 @@ professors:
   - id: douglas_comer
     rank: 4
     tier: 3
-    name: "DOUGLAS COMER"
+    name: "Douglas Comer"
     title: "**Professor** of Computer Science at Purdue University; co-creator of the \"Internetworking with TCP/IP\" textbook series (one of the foundational networking textbooks in the world); ex-Stanford"
     email: comer@cs.purdue.edu
     response_likelihood: "**Moderate** — he is more selective but replies to well-researched emails from serious candidates"
 
-    subject: "SDE @ Apple/Amazon — interested in Douglas Comer is **THE networking, internetworking, and TCP/IP textbook person at Purdu..."
+    subject: "SDE @ Apple/Amazon — interested in Douglas Comer is THE networking, internetworking, and TCP/IP textbook person at Purdue ..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Professor + PhD Penn State + ex-Stanford (Cerf, Turing Award 2004) + ex-Bell Labs + \"Internetworking with TCP/IP\" (1988) + \"Xinu\" (1983) + ACM/IEEE Fellow + Amazon Research Award lineage is **THE mo..."
@@ -149,12 +149,12 @@ professors:
   - id: chris_clifton
     rank: 5
     tier: 2
-    name: "CHRIS CLIFTON"
+    name: "Chris Clifton"
     title: "**Professor** of Computer Science at Purdue University; co-creator of k-anonymity and privacy-preserving data mining; ex-Researcher at MITRE; PhD Princeton 1997"
     email: clifton@cs.purdue.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Chris Clifton is **THE data mining, privacy, and privacy-preserving data mining person ..."
+    subject: "SDE @ Apple/Amazon — interested in Chris Clifton is THE data mining, privacy, and privacy-preserving data mining person at..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Professor + PhD Princeton (Swami) + BSc U Minnesota + ex-MITRE + \"k-Anonymity\" (1998) + NSF CAREER + Amazon Research Award lineage is **THE most direct data mining + privacy tie at Purdue"
@@ -172,12 +172,12 @@ professors:
   - id: sunil_prabhakar
     rank: 6
     tier: 2
-    name: "SUNIL PRABHAKAR"
+    name: "Sunil Prabhakar"
     title: "**Professor** of Computer Science at Purdue University; co-creator of Purdue Cone and trajectory indexing; ex-Researcher at IBM, NASA, IIT Delhi; PhD Brown University 1999"
     email: sunil@cs.purdue.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Sunil Prabhakar is **THE databases, data security, and uncertainty person at Purdue** a..."
+    subject: "SDE @ Apple/Amazon — interested in Sunil Prabhakar is THE databases, data security, and uncertainty person at Purdue and o..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Professor + PhD Brown (Tamassia) + BTech IIT Delhi + ex-NASA Ames + ex-IBM TJ Watson + ex-IBM India + Founding Director of Purdue Cyber Center + \"Purdue Cone\" + Amazon Research Award lineage is **TH..."
@@ -195,12 +195,12 @@ professors:
   - id: aniket_kate
     rank: 7
     tier: 2
-    name: "ANIKET KATE"
+    name: "Aniket Kate"
     title: "**Professor** of Computer Science at Purdue University; co-creator of foundational blockchain and privacy protocols; ex-Assistant Professor at University of Maryland; PhD Max Planck Institute 2010 with Michael Waidner"
     email: akate@purdue.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Aniket Kate is **THE security, privacy, and blockchain person at Purdue** and one of th..."
+    subject: "SDE @ Apple/Amazon — interested in Aniket Kate is THE security, privacy, and blockchain person at Purdue and one of the mo..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Professor + PhD Max Planck (Waidner) + BTech IIT Bombay + ex-Max Planck Postdoc + ex-UMD + \"Dissent\" + Amazon Research Award lineage is **THE most direct blockchain + privacy tie at Purdue"
@@ -218,12 +218,12 @@ professors:
   - id: ninghui_li
     rank: 8
     tier: 2
-    name: "NINGHUI LI"
+    name: "Ninghui Li"
     title: "**Professor** of Computer Science at Purdue University; co-creator of foundational access control and privacy frameworks; ex-Researcher at Xerox PARC; PhD Stanford 2004"
     email: ninghui@cs.purdue.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Ninghui Li is **THE security, privacy, and access control person at Purdue** and one of..."
+    subject: "SDE @ Apple/Amazon — interested in Ninghui Li is THE security, privacy, and access control person at Purdue and one of the..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Professor + PhD Stanford (Mitchell, ACM/IEEE Fellow, NAS) + BSc USTC + ex-Xerox PARC + \"Role-Based Access Control\" + \"Attribute-Based Access Control\" + Sloan + NSF CAREER + Amazon Research Award lin..."
@@ -241,12 +241,12 @@ professors:
   - id: tiark_rompf
     rank: 9
     tier: 2
-    name: "TIARK ROMPF"
+    name: "Tiark Rompf"
     title: "**Associate Professor** of Computer Science at Purdue University; co-creator of the Scala/LMS (Lightweight Modular Staging) framework; ex-EPFL, ex-IBM Research; PhD ETH Zurich 2010"
     email: rompf@cs.purdue.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Tiark Rompf is **THE programming languages, compilers, and ML compilers person at Purdu..."
+    subject: "SDE @ Apple/Amazon — interested in Tiark Rompf is THE programming languages, compilers, and ML compilers person at Purdue ..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Associate Professor + PhD ETH Zurich (Odersky, ACM Fellow) + BSc TU Munich + ex-EPFL + ex-IBM TJ Watson + ex-ETH Zurich + \"Scala/LMS\" (2010) + Sloan + NSF CAREER + Amazon Research Award lineage is *..."
@@ -264,12 +264,12 @@ professors:
   - id: bruno_ribeiro
     rank: 10
     tier: 2
-    name: "BRUNO RIBEIRO"
+    name: "Bruno Ribeiro"
     title: "**Associate Professor** of Computer Science at Purdue University; co-creator of foundational graph mining and ML theory work; ex-Assistant Professor at Northwestern; PhD University of Southern California 2011"
     email: ribeirob@cs.purdue.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Bruno Ribeiro is **THE machine learning, graph mining, and graph neural networks person..."
+    subject: "SDE @ Apple/Amazon — interested in Bruno Ribeiro is THE machine learning, graph mining, and graph neural networks person a..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Associate Professor + PhD USC (Gil, ACM Fellow) + BSc UNICAMP + ex-CMU (Faloutsos) + ex-Northwestern + \"Graph Neural Networks\" + Sloan + NSF CAREER + Amazon Research Award lineage is **THE most dire..."
@@ -287,12 +287,12 @@ professors:
   - id: patrick_eugster
     rank: 11
     tier: 2
-    name: "PATRICK EUGSTER"
+    name: "Patrick Eugster"
     title: "**Professor** of Computer Science at Purdue University; co-creator of the Publish/Subscribe (pub/sub) paradigm in distributed systems; PhD ETH Zurich 2002"
     email: peugster@cs.purdue.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Patrick Eugster is **THE distributed systems, publish/subscribe, and fault tolerance pe..."
+    subject: "SDE @ Apple/Amazon — interested in Patrick Eugster is THE distributed systems, publish/subscribe, and fault tolerance pers..."
 
     fit_pairs:
       - their_work: "\"Publish/Subscribe\" (2003, with Felber, Guerraoui, Kermarrec) — your foundational pub/sub paper"
@@ -310,12 +310,12 @@ professors:
   - id: david_gleich
     rank: 12
     tier: 2
-    name: "DAVID GLEICH"
+    name: "David Gleich"
     title: "**Professor** of Computer Science at Purdue University; co-creator of foundational graph mining and network analysis; PhD Stanford 2005 with Lise Getoor"
     email: dgleich@cs.purdue.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in David Gleich is **THE graph mining, network analysis, and matrix computations person at..."
+    subject: "SDE @ Apple/Amazon — interested in David Gleich is THE graph mining, network analysis, and matrix computations person at P..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Professor + PhD Stanford (Getoor, ACM/IEEE Fellow) + BSc Harvey Mudd + ex-Sandia + \"Personalized PageRank\" + Sloan + NSF CAREER + Amazon Research Award lineage is **THE most direct graph mining + ne..."
@@ -333,12 +333,12 @@ professors:
   - id: jennifer_neville
     rank: 13
     tier: 2
-    name: "JENNIFER NEVILLE"
+    name: "Jennifer Neville"
     title: "**Professor** of Computer Science and Statistics at Purdue University; co-creator of foundational statistical relational learning; ex-Assistant Professor at Stony Brook, ex-Researcher at PARC; PhD MIT 2001"
     email: neville@cs.purdue.edu
     response_likelihood: "**High** — she actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Jennifer Neville is **THE statistical relational learning, network analysis, and ML per..."
+    subject: "SDE @ Apple/Amazon — interested in Jennifer Neville is THE statistical relational learning, network analysis, and ML perso..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Professor + PhD MIT (Heckerman) + BSc U Maryland + ex-Microsoft Research + ex-Xerox PARC + ex-Stony Brook + \"Statistical Relational Learning\" (2007) + Sloan + NSF CAREER + Amazon Research Award line..."
@@ -356,12 +356,12 @@ professors:
   - id: hemanta_kumar_maji
     rank: 14
     tier: 2
-    name: "HEMANTA KUMAR MAJI"
+    name: "Hemanta Kumar Maji"
     title: "**Associate Professor** of Computer Science at Purdue University; co-creator of foundational cryptography and secure multi-party computation; ex-Researcher at Microsoft Research India; PhD University of Texas at Austin 2011"
     email: hemanta@cs.purdue.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Hemanta Kumar Maji is **THE cryptography, secure multi-party computation, and obfuscati..."
+    subject: "SDE @ Apple/Amazon — interested in Hemanta Kumar Maji is THE cryptography, secure multi-party computation, and obfuscation..."
 
     fit_pairs:
       - their_work: "\"Hardness of Cryptography from LPN\" (with Yu) — your foundational work"
@@ -379,12 +379,12 @@ professors:
   - id: dongyan_xu
     rank: 15
     tier: 2
-    name: "DONGYAN XU"
+    name: "Dongyan Xu"
     title: "**Professor** of Computer Science at Purdue University; co-creator of foundational virtualization and security work; ex-Researcher at SRI International; PhD UIUC 2000"
     email: dxu@cs.purdue.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Dongyan Xu is **THE distributed systems, security, and virtualization person at Purdue*..."
+    subject: "SDE @ Apple/Amazon — interested in Dongyan Xu is THE distributed systems, security, and virtualization person at Purdue an..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Professor + PhD UIUC (Wang) + BSc USTC + ex-SRI International + \"Virtualization\" + NSF CAREER + Amazon Research Award + VMware Research Award lineage is **THE most direct distributed systems + secur..."
@@ -402,12 +402,12 @@ professors:
   - id: lin_tan
     rank: 16
     tier: 2
-    name: "LIN TAN"
+    name: "Lin Tan"
     title: "**Professor** of Computer Science at Purdue University; co-creator of foundational PL and ML for code work; ex-Researcher at IBM Research; PhD UIUC 2011"
     email: linetan@cs.purdue.edu
     response_likelihood: "**High** — she actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Lin Tan is **THE programming languages, software engineering, and ML for code person at..."
+    subject: "SDE @ Apple/Amazon — interested in Lin Tan is THE programming languages, software engineering, and ML for code person at P..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Professor + PhD UIUC (Zhou, ACM/IEEE Fellow) + BSc Peking U + ex-IBM TJ Watson + \"ML for Code\" + \"Bug Detection\" + NSF CAREER + Amazon Research Award lineage is **THE most direct PL + SE + ML for co..."
@@ -425,12 +425,12 @@ professors:
   - id: sanjay_rao
     rank: 17
     tier: 2
-    name: "SANJAY RAO"
+    name: "Sanjay Rao"
     title: "**Professor** of Electrical and Computer Engineering at Purdue University; co-creator of foundational network measurement and fault tolerance work; ex-Researcher at AT&T Labs; PhD University of Washington 2002"
     email: srao@purdue.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Sanjay Rao is **THE networking, network measurement, and fault tolerance person at Purd..."
+    subject: "SDE @ Apple/Amazon — interested in Sanjay Rao is THE networking, network measurement, and fault tolerance person at Purdue..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Professor + PhD U Washington (Anderson, ACM Fellow) + BTech IIT Madras + ex-AT&T Labs + \"Network Measurement\" + \"Fault Tolerance\" + NSF CAREER + Amazon Research Award + Cisco Research Award lineage ..."
@@ -448,12 +448,12 @@ professors:
   - id: antonio_bianchi
     rank: 18
     tier: 2
-    name: "ANTONIO BIANCHI"
+    name: "Antonio Bianchi"
     title: "**Assistant Professor** of Computer Science at Purdue University; co-creator of foundational mobile security and Android security work; ex-Postdoc at CMU; PhD UC Santa Barbara 2016"
     email: antoniob@purdue.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Antonio Bianchi is **THE mobile security, Android security, and malware person at Purdu..."
+    subject: "SDE @ Apple/Amazon — interested in Antonio Bianchi is THE mobile security, Android security, and malware person at Purdue ..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Assistant Professor + PhD UC Santa Barbara (Vigna, ACM/IEEE Fellow) + BSc Trento + ex-CMU (McDaniel, ACM/IEEE Fellow) + \"Mobile Security\" + \"Android Security\" + Amazon Research Award + Samsung Resea..."
@@ -471,12 +471,12 @@ professors:
   - id: samuel_midkiff
     rank: 19
     tier: 2
-    name: "SAMUEL MIDKIFF"
+    name: "Samuel Midkiff"
     title: "**Professor** of Electrical and Computer Engineering at Purdue University; co-creator of foundational compiler optimization work; ex-Researcher at IBM Research; PhD Stanford 1990"
     email: smidkiff@purdue.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Samuel Midkiff is **THE compilers, programming languages, and parallel computing person..."
+    subject: "SDE @ Apple/Amazon — interested in Samuel Midkiff is THE compilers, programming languages, and parallel computing person a..."
 
     fit_pairs:
       - their_work: "\"Java Compiler\" (with IBM) — your foundational Java compiler work"
@@ -494,12 +494,12 @@ professors:
   - id: muhammad_shahbaz
     rank: 20
     tier: 2
-    name: "MUHAMMAD SHAHBAZ"
+    name: "Muhammad Shahbaz"
     title: "**Associate Professor** of Computer Science at Purdue University; co-creator of foundational programmable networking work; ex-Researcher at Intel Labs; PhD Princeton 2014 with Jennifer Rexford"
     email: mshahbaz@purdue.edu
     response_likelihood: "**High** — he actively recruits and replies to well-researched emails"
 
-    subject: "SDE @ Apple/Amazon — interested in Muhammad Shahbaz is **THE programmable networking, software-defined networking, and P4 ..."
+    subject: "SDE @ Apple/Amazon — interested in Muhammad Shahbaz is THE programmable networking, software-defined networking, and P4 pe..."
 
     fit_pairs:
       - their_work: "As an incoming Amazon SDE II + ex-Apple SWE, the Associate Professor + PhD Princeton (Rexford, ACM Fellow, NAS) + BSc NUST + ex-Intel Labs + ex-Princeton + \"P4\" + NSF CAREER + Amazon Research Award + Cisco Research Award lineage is **THE most dire..."

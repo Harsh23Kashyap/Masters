@@ -59,12 +59,12 @@ professors:
   - id: cynthia_rudin
     rank: 99
     tier: 3
-    name: "CYNTHIA RUDIN"
+    name: "Cynthia Rudin"
     title: "**Professor** of Computer Science and Electrical and Computer Engineering at Duke University; foundational work on interpretable ML, AI for social good"
     email: cynthia@cs.duke.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Cynthia Rudin is **THE interpretable ML, AI for social good, and AI ethics person at Du..."
+    subject: "SDE @ Apple/Amazon — interested in Cynthia Rudin is THE interpretable ML, AI for social good, and AI ethics person at Duke..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Apple work, in the context of the research direction in this group."
@@ -80,12 +80,12 @@ professors:
   - id: vincent_conitzer
     rank: 99
     tier: 3
-    name: "VINCENT CONITZER"
+    name: "Vincent Conitzer"
     title: "**Professor** of Computer Science and Economics at Duke University; foundational work on AI, game theory, multi-agent systems, AI ethics"
     email: conitzer@cs.duke.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Vincent Conitzer is **THE AI, game theory, and AI ethics person at Duke** and one of th..."
+    subject: "SDE @ Apple/Amazon — interested in Vincent Conitzer is THE AI, game theory, and AI ethics person at Duke and one of the mo..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Meta, Yahoo! work, in the context of the research direction in this group."
@@ -101,12 +101,12 @@ professors:
   - id: michael_k__reiter
     rank: 99
     tier: 3
-    name: "MICHAEL K. REITER"
+    name: "Michael K. Reiter"
     title: "**Professor** of Computer Science at Duke University; foundational work on security, distributed systems, cryptography"
     email: reiter@cs.duke.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Michael K. Reiter is **THE security, distributed systems, and cryptography person at Du..."
+    subject: "SDE @ Apple/Amazon — interested in Michael K. Reiter is THE security, distributed systems, and cryptography person at Duke..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, IBM, Cisco work, in the context of the research direction in this group."
@@ -122,12 +122,12 @@ professors:
   - id: carlo_tomasi
     rank: 99
     tier: 3
-    name: "CARLO TOMASI"
+    name: "Carlo Tomasi"
     title: "**Professor** of Computer Science and Electrical and Computer Engineering at Duke University; foundational work on computer vision, tracking, AI"
     email: tomasi@cs.duke.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Carlo Tomasi is **THE computer vision, tracking, and motion estimation person at Duke**..."
+    subject: "SDE @ Apple/Amazon — interested in Carlo Tomasi is THE computer vision, tracking, and motion estimation person at Duke and..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Meta work, in the context of the research direction in this group."
@@ -143,12 +143,12 @@ professors:
   - id: guillermo_sapiro
     rank: 99
     tier: 3
-    name: "GUILLERMO SAPIRO"
+    name: "Guillermo Sapiro"
     title: "**Professor** of Electrical and Computer Engineering at Duke University; foundational work on computer vision, sparse representations, AI"
     email: guillermo.sapiro@duke.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Guillermo Sapiro is **THE computer vision, sparse representations, and image processing..."
+    subject: "SDE @ Apple/Amazon — interested in Guillermo Sapiro is THE computer vision, sparse representations, and image processing p..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Meta, HP work, in the context of the research direction in this group."
@@ -164,12 +164,12 @@ professors:
   - id: hai__helen__li
     rank: 99
     tier: 3
-    name: "HAI (HELEN) LI"
+    name: "Hai (helen) Li"
     title: "**Professor** of Electrical and Computer Engineering at Duke University; foundational work on computer architecture, hardware, AI hardware"
     email: hai.li@duke.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Hai (Helen) Li is **THE computer architecture, hardware, and AI hardware person at Duke..."
+    subject: "SDE @ Apple/Amazon — interested in Hai (Helen) Li is THE computer architecture, hardware, and AI hardware person at Duke a..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Intel, Qualcomm, NVIDIA, AMD work, in the context of the research direction in this group."
@@ -185,12 +185,12 @@ professors:
   - id: daniel_szafir
     rank: 99
     tier: 3
-    name: "DANIEL SZAFIR"
+    name: "Daniel Szafir"
     title: "**Associate Professor** of Computer Science at Duke University; foundational work on HRI, robotics, AI"
     email: daniel.szafir@duke.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Daniel Szafir is **THE HRI, robotics, and social robotics person at Duke** and one of t..."
+    subject: "SDE @ Apple/Amazon — interested in Daniel Szafir is THE HRI, robotics, and social robotics person at Duke and one of the m..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Amazon, Toyota work, in the context of the research direction in this group."
@@ -206,12 +206,12 @@ professors:
   - id: jordan_boyd_graber
     rank: 99
     tier: 3
-    name: "JORDAN BOYD-GRABER"
+    name: "Jordan Boyd-graber"
     title: "**Professor** of Computer Science at Duke University; foundational work on NLP, RL for NLP, AI"
     email: jbg@cs.duke.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Jordan Boyd-Graber is **THE NLP, RL for NLP, and question answering person at Duke** an..."
+    subject: "SDE @ Apple/Amazon — interested in Jordan Boyd-Graber is THE NLP, RL for NLP, and question answering person at Duke and on..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Yahoo!, Meta work, in the context of the research direction in this group."
@@ -227,12 +227,12 @@ professors:
   - id: amanda_stent
     rank: 99
     tier: 3
-    name: "AMANDA STENT"
+    name: "Amanda Stent"
     title: "**Professor** of Computer Science at Duke University; foundational work on NLP, conversational AI, AI"
     email: amanda@cs.duke.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Amanda Stent is **THE NLP, conversational AI, and dialogue systems person at Duke** and..."
+    subject: "SDE @ Apple/Amazon — interested in Amanda Stent is THE NLP, conversational AI, and dialogue systems person at Duke and one..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Bloomberg, Yahoo! work, in the context of the research direction in this group."
@@ -248,12 +248,12 @@ professors:
   - id: pankaj_k__agarwal
     rank: 99
     tier: 3
-    name: "PANKAJ K. AGARWAL"
+    name: "Pankaj K. Agarwal"
     title: "**Professor** of Computer Science at Duke University; foundational work on computational geometry, algorithms, databases"
     email: pankaj@cs.duke.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Pankaj K. Agarwal is **THE computational geometry, algorithms, and spatial databases pe..."
+    subject: "SDE @ Apple/Amazon — interested in Pankaj K. Agarwal is THE computational geometry, algorithms, and spatial databases pers..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, IBM, Bell Labs work, in the context of the research direction in this group."
@@ -269,12 +269,12 @@ professors:
   - id: kamesh_munagala
     rank: 99
     tier: 3
-    name: "KAMESH MUNAGALA"
+    name: "Kamesh Munagala"
     title: "**Professor** of Computer Science at Duke University; foundational work on theory, algorithms, AI"
     email: kamesh@cs.duke.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Kamesh Munagala is **THE theory, algorithms, and decision-making under uncertainty pers..."
+    subject: "SDE @ Apple/Amazon — interested in Kamesh Munagala is THE theory, algorithms, and decision-making under uncertainty person..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, IBM work, in the context of the research direction in this group."
@@ -290,12 +290,12 @@ professors:
   - id: debmalya_panigrahi
     rank: 99
     tier: 3
-    name: "DEBMALYA PANIGRAHI"
+    name: "Debmalya Panigrahi"
     title: "**Professor** of Computer Science at Duke University; foundational work on algorithms, networks, optimization"
     email: debmalya@cs.duke.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Debmalya Panigrahi is **THE algorithms, networks, and optimization person at Duke** and..."
+    subject: "SDE @ Apple/Amazon — interested in Debmalya Panigrahi is THE algorithms, networks, and optimization person at Duke and one..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Meta work, in the context of the research direction in this group."
@@ -311,12 +311,12 @@ professors:
   - id: sudeepa_roy
     rank: 99
     tier: 3
-    name: "SUDEEPA ROY"
+    name: "Sudeepa Roy"
     title: "**Associate Professor** of Computer Science at Duke University; foundational work on databases, data management, AI"
     email: sudeepa@cs.duke.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Sudeepa Roy is **THE databases, data management, and query optimization person at Duke*..."
+    subject: "SDE @ Apple/Amazon — interested in Sudeepa Roy is THE databases, data management, and query optimization person at Duke an..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Meta work, in the context of the research direction in this group."
@@ -332,12 +332,12 @@ professors:
   - id: jian_pei
     rank: 99
     tier: 3
-    name: "JIAN PEI"
+    name: "Jian Pei"
     title: "**Professor** of Computer Science at Duke University; foundational work on data mining, knowledge graphs, AI"
     email: jpei@cs.duke.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Jian Pei is **THE data mining, knowledge graphs, and recommendation systems person at D..."
+    subject: "SDE @ Apple/Amazon — interested in Jian Pei is THE data mining, knowledge graphs, and recommendation systems person at Duk..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Meta work, in the context of the research direction in this group."
@@ -353,12 +353,12 @@ professors:
   - id: anru_zhang
     rank: 99
     tier: 3
-    name: "ANRU ZHANG"
+    name: "Anru Zhang"
     title: "**Associate Professor** of Biostatistics and Bioinformatics at Duke University; foundational work on machine learning, statistics, AI"
     email: anru.zhang@duke.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Anru Zhang is **THE machine learning, statistics, and high-dimensional statistics perso..."
+    subject: "SDE @ Apple/Amazon — interested in Anru Zhang is THE machine learning, statistics, and high-dimensional statistics person ..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Meta work, in the context of the research direction in this group."
@@ -374,12 +374,12 @@ professors:
   - id: rong_ge
     rank: 99
     tier: 3
-    name: "RONG GE"
+    name: "Rong Ge"
     title: "**Associate Professor** of Computer Science at Duke University; foundational work on machine learning theory, optimization, AI"
     email: rongge@cs.duke.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Rong Ge is **THE machine learning theory, optimization, and deep learning theory person..."
+    subject: "SDE @ Apple/Amazon — interested in Rong Ge is THE machine learning theory, optimization, and deep learning theory person a..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Meta work, in the context of the research direction in this group."
@@ -395,12 +395,12 @@ professors:
   - id: henry_d__pfister
     rank: 99
     tier: 3
-    name: "HENRY D. PFISTER"
+    name: "Henry D. Pfister"
     title: "**Professor** of Electrical and Computer Engineering at Duke University; foundational work on information theory, coding theory, AI"
     email: henry.pfister@duke.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Henry D. Pfister is **THE information theory, coding theory, and error-correcting codes..."
+    subject: "SDE @ Apple/Amazon — interested in Henry D. Pfister is THE information theory, coding theory, and error-correcting codes p..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, HP, Qualcomm work, in the context of the research direction in this group."
@@ -416,12 +416,12 @@ professors:
   - id: robert_calderbank
     rank: 99
     tier: 3
-    name: "ROBERT CALDERBANK"
+    name: "Robert Calderbank"
     title: "**Professor** of Electrical and Computer Engineering at Duke University; foundational work on signal processing, information theory, quantum computing"
     email: robert.calderbank@duke.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Robert Calderbank is **THE signal processing, information theory, and quantum computing..."
+    subject: "SDE @ Apple/Amazon — interested in Robert Calderbank is THE signal processing, information theory, and quantum computing p..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, IBM, Bell Labs work, in the context of the research direction in this group."
@@ -437,12 +437,12 @@ professors:
   - id: yiran_chen
     rank: 99
     tier: 3
-    name: "YIRAN CHEN"
+    name: "Yiran Chen"
     title: "**Professor** of Electrical and Computer Engineering at Duke University; foundational work on hardware, security, AI hardware"
     email: yiran.chen@duke.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Yiran Chen is **THE hardware, security, and AI hardware person at Duke** and one of the..."
+    subject: "SDE @ Apple/Amazon — interested in Yiran Chen is THE hardware, security, and AI hardware person at Duke and one of the mos..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, NVIDIA, Seagate, Qualcomm work, in the context of the research direction in this group."
@@ -458,12 +458,12 @@ professors:
   - id: matthew_p__johnson
     rank: 99
     tier: 3
-    name: "MATTHEW P. JOHNSON"
+    name: "Matthew P. Johnson"
     title: "**Associate Professor** of Computer Science at Duke University; foundational work on systems, distributed systems, AI"
     email: mpj@cs.duke.edu
     response_likelihood: "Medium"
 
-    subject: "SDE @ Apple/Amazon — interested in Matthew P. Johnson is **THE systems, distributed systems, and cloud computing person at..."
+    subject: "SDE @ Apple/Amazon — interested in Matthew P. Johnson is THE systems, distributed systems, and cloud computing person at D..."
 
     fit_pairs:
       - their_work: "Their Industry partnerships** (Google, Microsoft, Meta, NEC work, in the context of the research direction in this group."
