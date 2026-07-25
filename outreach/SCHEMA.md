@@ -228,7 +228,7 @@ python3.11 outreach/scripts/generate_yaml.py --force
 
 No **bold** or markdown in **v1** body (per Databricks campaign lessons: Gmail compose Cmd+B broke the flow). Plain text only.
 
-**v2** body allows `**bold**`, `*italic*`, and `- ` bullets — see v2 schema section above. The UT_Austin YAML (and any future v2 school) preserves these markers so Gmail renders them in the compose box.
+**v2** body preserves `**bold**`, `*italic*`, `__underline__`, and `__**bold+underline**__` markers. The renderer applies them as real formatting via Cmd+B / Cmd+I / Cmd+U in Gmail's rich-text compose — see the v2 section above.
 
 ## Tiers
 
@@ -440,11 +440,16 @@ professors:
 11. `common.signature` (6-line block)
 
 **Formatting notes:**
-- `**text**` markers are preserved as-is → Gmail renders them as bold in compose
-- `*text*` markers are preserved as-is → Gmail renders them as italic in compose
+- `**text**` markers in the body → `find_and_type_body_field` calls `_type_formatted_body` which applies **Cmd+B** via `ActionChains` to render real bold in Gmail's rich-text compose
+- `*text*` markers in the body → Cmd+I for real italic
+- `__text__` markers in the body → Cmd+U for real underline
+- `__**text**__` markers → both Cmd+B + Cmd+U for bold + underline
 - `- ` bullets render as plain-text bullets (Gmail doesn't auto-render, but they're visible as text)
-- `__text__` underline markers are NOT preserved as underline (Gmail ignores) — use **bold** for emphasis if needed
-- The user can also Cmd+B / Cmd+I in Gmail's compose to apply formatting after the script pastes
+- The Subject field is plain text in Gmail and CANNOT render formatting — `_render_v2` strips all `**` / `*` / `__` markers from the subject before passing it to the Subject field
+- The body is **cleared first** (`Cmd+A` + `Delete`) before any typing runs, so the user's saved Gmail signature ("Warmly, Harsh Kashyap," or similar) does NOT get prepended to the email
+- The body field is focused via JS + `Cmd+Home` so the cursor is at position 0 before formatted typing starts
+
+If `_type_formatted_body` fails (Gmail in plain-text mode, or Cmd+B blocked), the function returns `False` and the renderer falls back to `_try_innertext_body` (plain text only) — the body will then appear without any formatting but will still be clean.
 
 ### v2 vs v1 comparison
 
