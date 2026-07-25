@@ -227,10 +227,13 @@ def normalize_name(name: str) -> str:
 
 
 # Hardcoded fallback emails for profs whose dossier files don't list one.
-# (CMU dossier quirk for a couple of LTI faculty.)
+# (CMU dossier quirk for a couple of LTI faculty + the 2 SKIP'd Emeritus/
+# Consulting profs we explicitly marked SKIP but still want emails for.)
 FALLBACK_EMAILS = {
-    3: 'gneubig@cs.cmu.edu',   # Graham Neubig
-    10: 'mgormley@cs.cmu.edu',  # Matt Gormley
+    3: 'gneubig@cs.cmu.edu',     # Graham Neubig
+    10: 'mgormley@cs.cmu.edu',    # Matt Gormley
+    21: 'mblum@cs.cmu.edu',       # Manuel Blum (University Professor Emeritus — SKIP)
+    25: 'garth@cmu.edu',          # Garth A. Gibson (Consulting Prof — SKIP)
 }
 
 
@@ -266,18 +269,21 @@ def parse_doc(text: str) -> list[dict]:
         else:
             tier = 3
 
-        # If SKIP'd in the doc, set email to TBD so the existing
-        # filter_profs() in send_professor.py skips it by default.
+        # If SKIP'd in the doc, prefer the FALLBACK_EMAILS address
+        # (so the email is recorded in the YAML for reference) but keep
+        # the SKIP status. The filter checks `is_skipped` separately,
+        # not the email value, so SKIP'd profs are still auto-skipped
+        # unless the user runs --include-missing.
         email = '' if is_skipped else raw_email.lower().strip()
         if is_skipped:
-            # Keep them in the YAML with email=TBD so the user can see
-            # the skip reason via --show-messaged / --include-missing.
-            email = 'TBD'
-        # Fallback: a few profs (e.g. CMU #3 Neubig, #10 Gormley) had no
-        # email in their dossier (the doc says "TBD" or "LTI faculty page"
-        # or similar); we have them hardcoded so the script can still
-        # send to them.
-        if email in ('', 'tbd', 'unknown', None) and not is_skipped and rank in FALLBACK_EMAILS:
+            # Keep the email field empty by default for SKIP'd profs;
+            # we'll fill it from FALLBACK_EMAILS below.
+            email = ''
+        # Fallback: a few profs (CMU #3 Neubig, #10 Gormley, #21 Blum,
+        # #25 Gibson) had no email in their dossier (the doc says
+        # "TBD" or "LTI faculty page" or similar); we have them hardcoded
+        # so the email is recorded in the YAML for reference.
+        if email in ('', 'tbd', 'unknown', None) and rank in FALLBACK_EMAILS:
             email = FALLBACK_EMAILS[rank]
 
         rq = f"What is the most leveraged research direction from your {research_areas.split(',')[0].strip()} work for the next 18-24 months?" if research_areas else ''
@@ -298,6 +304,7 @@ def parse_doc(text: str) -> list[dict]:
             'response_likelihood': 'Very High' if tier == 1 else 'High' if tier == 2 else 'Medium',
             'research_areas': research_areas,
             'alignment_template': alignment_template,
+            'is_skipped': is_skipped,
             'subject': subject if not is_skipped else '(skipped)',
             'intro': intro,
             'bullets': bullets,
@@ -395,6 +402,8 @@ def write_yaml(out_path: Path, profs: list[dict]) -> None:
         L.append(f"    email: {p['email']}")
         L.append(f"    response_likelihood: \"{p['response_likelihood']}\"")
         L.append(f"    alignment_template: {p['alignment_template']}")
+        if p.get('is_skipped'):
+            L.append(f"    is_skipped: true")
         L.append("")
         L.append(f"    subject: \"{p['subject'].replace(chr(34), chr(92)+chr(34))}\"")
         L.append("")

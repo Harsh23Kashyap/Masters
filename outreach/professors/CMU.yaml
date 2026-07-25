@@ -613,9 +613,10 @@ professors:
     tier: 3
     name: "Manuel Blum"
     title: "University Professor Emeritus of Computer Science"
-    email: TBD
+    email: mblum@cs.cmu.edu
     response_likelihood: "Medium"
     alignment_template: ml_systems
+    is_skipped: true
 
     subject: "(skipped)"
 
@@ -717,9 +718,10 @@ professors:
     tier: 3
     name: "Garth A. Gibson"
     title: "Consulting Professor of Computer Science; ex-President & CEO of Vector Institute (Toronto)"
-    email: TBD
+    email: garth@cmu.edu
     response_likelihood: "Medium"
     alignment_template: ml_systems
+    is_skipped: true
 
     subject: "(skipped)"
 
@@ -1631,6 +1633,6 @@ send_summary:
   tier_1: 4
   tier_2: 6
   tier_3: 48
-  emails_missing: 2
+  emails_missing: 0
   alignment_distribution:
     ml_systems: 58
