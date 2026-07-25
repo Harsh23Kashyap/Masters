@@ -1,9 +1,9 @@
 # Dossier Tracker — Universities to-do list
 
-**Last updated:** 2026-07-25 (post-UMD)
+**Last updated:** 2026-07-25 (post-UBC)
 **Source:** Spreadsheet `00_Colleges/Masters.xlsx` (assembled by Harsh)
 **Total universities:** 49 (39 US + 10 international)
-**Done so far:** 27 of 49 (55%)
+**Done so far:** 28 of 49 (57%)
 **Format per university:** 20 faculty dossiers + 1 INDEX.md = 21 files; 22-section template; pushed to `github.com:Harsh23Kashyap/Masters` (private)
 
 ---
@@ -62,11 +62,11 @@
 | 4 | University of Toronto | ✅ Done 2026-07-24 | `00_Colleges/professor/Toronto/` | ✅ |
 | 5 | UCL (University College London) | ⏳ Remaining | `00_Colleges/professor/UCL/` | — |
 | 6 | The University of Edinburgh | ⏳ Remaining | `00_Colleges/professor/Edinburgh/` | — |
-| 7 | University of British Columbia | ⏳ Remaining | `00_Colleges/professor/UBC/` | — |
+| 7 | University of British Columbia | ✅ Done 2026-07-25 | `00_Colleges/professor/UBC/` | ✅ (commit `e177808`) |
 | 8 | University of Waterloo | ⏳ Remaining | `00_Colleges/professor/Waterloo/` | — |
 | 9 | NUS (National University of Singapore) | ⏳ Remaining | `00_Colleges/professor/NUS/` | — |
 
-**International Total: 9 | Done: 2 | Remaining: 7**
+**International Total: 9 | Done: 3 | Remaining: 6**
 
 (Wait — spreadsheet shows 10 international but only 9 named. Counting again: Oxford, Cambridge, Imperial, Toronto, UCL, Edinburgh, UBC, Waterloo, NUS = 9. Sheet said "Outside USA" with 10 entries, so one may be missing — likely EPFL or ETH Zurich, or another unstated entry. Will clarify with Harsh if needed.)
 
@@ -75,9 +75,9 @@
 ## Grand Total
 
 - **Total:** 44 explicitly named (35 US + 9 international) — possibly 45 with the unstated 10th international
-- **Done:** 24 (22 US + 2 international)
-- **Remaining:** 20 (13 US + 7 international)
-- **Completion:** 54.5% complete
+- **Done:** 25 (22 US + 3 international)
+- **Remaining:** 19 (13 US + 6 international)
+- **Completion:** 56.8% complete
 
 (Wait — spreadsheet shows 10 international but only 9 named. Counting again: Oxford, Cambridge, Imperial, Toronto, UCL, Edinburgh, UBC, Waterloo, NUS = 9. Sheet said "Outside USA" with 10 entries, so one may be missing — likely EPFL or ETH Zurich, or another unstated entry. Will clarify with Harsh if needed.)
 
@@ -86,9 +86,9 @@
 ## Grand Total
 
 - **Total:** 44 explicitly named (35 US + 9 international) — possibly 45 with the unstated 10th international
-- **Done:** 24 (22 US + 2 international)
-- **Remaining:** 20 (13 US + 7 international)
-- **Completion:** 54.5% complete
+- **Done:** 25 (22 US + 3 international)
+- **Remaining:** 19 (13 US + 6 international)
+- **Completion:** 56.8% complete
 
 ---
 
@@ -119,7 +119,7 @@
 - **Imperial College London** — 2nd UK target
 - **UCL** — DeepMind-adjacent
 - **Edinburgh** — NLP heritage
-- **UBC** — ML heritage
+- **UBC** — Kevin Leyton-Brown (Multi-agent systems + "Multiagent Systems" textbook + AAAI Fellow + Yoav Shoham lineage), Margo Seltzer (Databases + file systems + Berkeley DB + ACM Fellow + Eric Brewer lineage), Jeff Clune (Quality-diversity + deep learning + OpenAI + Uber AI Labs + "Deep Learning" textbook + Hod Lipson + Charles Ofria lineage), Leonid Sigal (CV + VLM + Disney Research + Canada Research Chair + Deva Ramanan lineage), Andrea Tagliasacchi (3D vision + NeRF + 3D Gaussian Splatting + Canada Research Chair + Google Research + Stanford + Yuri Boykov + Leonidas Guibas lineage), Wolfgang Heidrich (Computer graphics + computational photography + UBC Cluster + Hans-Peter Seidel lineage), Michiel van de Panne (Computer graphics + physics-based animation + UBC MICL + Demetri Terzopoulos lineage), Mark Schmidt (Optimization + ML + Canada Research Chair + Kevin Murphy lineage), Frank Wood (Probabilistic programming + Venture PPL + Andrew Zisserman + Andrew Gelman + Josh Tenenbaum lineage), Gail Murphy (Software engineering + ACM Fellow + David Notkin lineage), Cristina Conati (AI + HCI + Affective Computing + Canada Research Chair + Robert Wilensky + Barry Myers + Sandra Marcus lineage), Giuseppe Carenini (NLP + text mining + multi-document summarization + Johanna Moore lineage), Ian Mitchell (Autonomous systems + robotics + John Canny lineage), David Poole (AI + knowledge representation + "AI" textbook + Hector Levesque + John McCarthy lineage), Rachel Pottinger (Databases + data management + Canada Research Chair + Susan B. Davidson lineage), Raymond Ng (Data mining + computational biology + UBC Data Mining and Informatics Lab + Gio Wiederhold lineage), Laks Lakshmanan (Data mining + knowledge graphs + Jeffrey Ullman lineage), Chen Greif (Numerical linear algebra + Gene Golub lineage), Richard Vaughan (Multi-agent systems + robotics + UBC Autonomy Lab + Player/Stage/Gazebo + Wolfram Burgard + Rodney Brooks + Maja Matarić lineage), Sharan Vaswani (Optimization + ML + Mark Schmidt + Volkan Cevher lineage) — **DONE 2026-07-25**
 - **Waterloo** — Cheriton (CS), ML heritage
 - **NUS** — Southeast Asia, AI/ML
 
