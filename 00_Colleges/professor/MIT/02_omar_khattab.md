@@ -1,6 +1,6 @@
 # #2 — OMAR KHATTAB ★★★★★
 
-**Title:** Assistant Professor of EECS
+**Title:** Assistant Professor of EECS (TIBCO Founders' Career Development Professor [AI+D, CS])
 **Department:** EECS / CSAIL
 **Lab:** NLP Group member, AI+D, MGAIC member
 
@@ -16,9 +16,12 @@
 - **LinkedIn:** active
 
 ## 2. Contact
-- **Email:** (MIT email not yet publicly listed; previously `okhattab@stanford.edu`)
+- **Email:** `okhattab@mit.edu` (MIT, primary; confirmed Jul 25 2026 on omarkhattab.com, EECS page, OpenReview, his CV)
+- **Email (alt):** `okhattab@csail.mit.edu` (CSAIL alias, same mailbox)
+- **Email (legacy):** `okhattab@stanford.edu` (still listed in some systems but Stanford)
 - **Personal site form:** https://omarkhattab.com/contact
 - **Appointments via lab admin**
+- **Office:** 32-G818
 
 ## 3. Research Summary
 Omar Khattab is the inventor of **ColBERT** (and ColBERTv2, PLAID) — the dominant *late interaction* paradigm in modern neural information retrieval — and **DSPy**, the first widely adopted *declarative programming model* for LLM systems. He is, by any reasonable metric, the most influential person in production RAG systems: ColBERT and DSPy together are downloaded several million times per month and are used at Google, Amazon, IBM, VMware, Databricks, Baidu, AliExpress, and dozens of startups.

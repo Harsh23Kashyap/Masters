@@ -1,6 +1,6 @@
 ====================================================================================================
 MIT PROFESSOR OUTREACH — 20 emails, all rendered for review
-Each email is plain text, ~400-515 words, with per-prof fit_pairs and a research question hint
+Generated: 2026-07-25 (after email verification of Khattab & Ragan-Kelley)
 ====================================================================================================
 
 ====================================================================================================
@@ -44,8 +44,8 @@ harsh.kashyap@gmail.com  ·  linkedin.com/in/harshkashyap
 
 
 ====================================================================================================
-# 2  TIER 1  |  Omar Khattab  (Assistant Professor of EECS)
-      Email: TBD  |  Likelihood: Very High
+# 2  TIER 1  |  Omar Khattab  (Assistant Professor of EECS (TIBCO Founders' Career Development Professor [AI+D, CS]))
+      Email: okhattab@mit.edu  (alt: okhattab@csail.mit.edu)  |  Likelihood: Very High
 ====================================================================================================
 
 Subject: ColBERT-based RAG at Apple — interested in DSPy / PLAID MS research
@@ -731,8 +731,8 @@ harsh.kashyap@gmail.com  ·  linkedin.com/in/harshkashyap
 
 
 ====================================================================================================
-#20  TIER 3  |  Jonathan Ragan-Kelley  (Associate Professor of EECS)
-      Email: UNKNOWN  |  Likelihood: Low-Medium
+#20  TIER 3  |  Jonathan Ragan-Kelley  (Associate Professor of EECS (Esther and Harold E. Edgerton Career Development Professor))
+      Email: jrk@mit.edu  (alt: jrk@csail.mit.edu)  |  Likelihood: Low-Medium
 ====================================================================================================
 
 Subject: SDE @ Apple/Amazon — interested in Halide / Ladder-Residual MS research

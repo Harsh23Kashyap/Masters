@@ -1,7 +1,8 @@
 # #20 — JONATHAN RAGAN-KELLEY ★★★
 
-**Title:** Associate Professor of EECS
+**Title:** Associate Professor of EECS (Esther and Harold E. Edgerton Career Development Professor)
 **Department:** EECS / CSAIL
+**Tenured:** 2025 (per CSAIL news)
 
 ## 1. Basic Information
 - **Full name:** Jonathan Ragan-Kelley
@@ -11,7 +12,10 @@
 - **Personal webpage:** https://people.csail.mit.edu/jrk/
 
 ## 2. Contact
-- **Email:** (publicly listed on his CSAIL page)
+- **Email:** `jrk@mit.edu` (MIT, primary; confirmed Jul 25 2026 on people.csail.mit.edu/jrk/, EECS page, Google Scholar, OpenReview)
+- **Email (alt):** `jrk@csail.mit.edu` (CSAIL alias, same mailbox)
+- **Office:** 32-D462
+- **Phone (office):** 253-7165
 - **Personal webpage contact:** https://people.csail.mit.edu/jrk/
 
 ## 3. Research Summary

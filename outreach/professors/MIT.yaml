@@ -125,10 +125,12 @@ professors:
     rank: 2
     tier: 1
     name: Omar Khattab
-    title: Assistant Professor of EECS
-    email: TBD
-    email_fallback: "okhattab@stanford.edu"
+    title: Assistant Professor of EECS (TIBCO Founders' Career Development Professor [AI+D, CS])
+    email: okhattab@mit.edu
+    email_alt: okhattab@csail.mit.edu
+    email_legacy: okhattab@stanford.edu
     contact_form: "https://omarkhattab.com/contact"
+    office: 32-G818
     response_likelihood: Very High
 
     subject: "ColBERT-based RAG at Apple — interested in DSPy / PLAID MS research"
@@ -146,9 +148,12 @@ professors:
     research_question: "Does inference-time scaling (RLMs) fundamentally change the cost structure of LLM applications, and where should the next PLAID-style systems optimisation focus?"
 
     notes:
-      - "No public MIT email yet — use omarkhattab.com/contact form FIRST; fall back to okhattab@stanford.edu if no reply in 1 week"
+      - "Send to okhattab@mit.edu (confirmed Jul 25 2026 on omarkhattab.com, EECS, OpenReview, his CV)"
+      - "Title: TIBCO Founders' Career Development Professor (newer than dossier's 'Assistant Professor')"
+      - "Joined MIT EECS Jul 2024 as Research Scientist; official Assistant Professor from Jul 2025"
       - "Mention Apple Scholars connection as a personal anchor (not name-dropping)"
       - "He is building a NEW group — being early is a big advantage"
+      - "If no reply in 1 week, fall back to okhattab@csail.mit.edu"
 
   - id: song_han
     rank: 3
@@ -558,9 +563,11 @@ professors:
     rank: 20
     tier: 3
     name: Jonathan Ragan-Kelley
-    title: Associate Professor of EECS
-    email: UNKNOWN
-    email_to_verify: "https://people.csail.mit.edu/jrk/"
+    title: Associate Professor of EECS (Esther and Harold E. Edgerton Career Development Professor)
+    email: jrk@mit.edu
+    email_alt: jrk@csail.mit.edu
+    office: 32-D462
+    phone: 253-7165  # CSAIL office
     response_likelihood: Low-Medium
 
     subject: "SDE @ Apple/Amazon — interested in Halide / Ladder-Residual MS research"
@@ -575,7 +582,10 @@ professors:
     research_question: "How does Ladder-Residual compare to vLLM and TensorRT-LLM in production, and how do you coordinate cross-lab collaborations of this scale?"
 
     notes:
-      - "Email NOT in dossier — verify on https://people.csail.mit.edu/jrk/ before sending"
+      - "Send to jrk@mit.edu (confirmed Jul 25 2026 on people.csail.mit.edu/jrk/, EECS, Google Scholar, OpenReview)"
+      - "Title: Esther and Harold E. Edgerton Career Development Professor (CSAIL page is more current than dossier)"
+      - "Tenured 2025 (CSAIL news confirms) — was on dossier as 'tenured 2024', corrected to 2025"
+      - "If no reply in 1 week, fall back to jrk@csail.mit.edu"
 
 # -----------------------------------------------------------
 # Send summary (filled in by send_professor.py later)
