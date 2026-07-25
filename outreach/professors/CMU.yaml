@@ -127,7 +127,7 @@ professors:
     tier: 1
     name: "Graham Neubig"
     title: "Associate Professor, Language Technologies Institute"
-    email: tbd
+    email: gneubig@cs.cmu.edu
     response_likelihood: "Very High"
     alignment_template: ml_systems
 
@@ -316,7 +316,7 @@ professors:
     tier: 2
     name: "Matt Gormley"
     title: "Associate Teaching Professor, Machine Learning Department"
-    email: tbd
+    email: mgormley@cs.cmu.edu
     response_likelihood: "High"
     alignment_template: ml_systems
 
@@ -338,10 +338,10 @@ professors:
       - "Key hook: See intro"
       - "Send window: Tue–Thu morning US Eastern"
 
-  - id: lei_lilei_li
+  - id: lei_li
     rank: 11
     tier: 3
-    name: "Lei LiLEI LI"
+    name: "Lei Li"
     title: "Assistant Professor, Language Technologies Institute"
     email: leili@cs.cmu.edu
     response_likelihood: "Medium"
@@ -392,10 +392,10 @@ professors:
       - "Key hook: See intro"
       - "Send window: Tue–Thu morning US Eastern"
 
-  - id: pradeep_ravikumarpradeep_ravikumar
+  - id: pradeep_ravikumar
     rank: 13
     tier: 3
-    name: "Pradeep RavikumarPRADEEP RAVIKUMAR"
+    name: "Pradeep Ravikumar"
     title: "Professor, Machine Learning Department"
     email: pradeepr@cs.cmu.edu
     response_likelihood: "Medium"
@@ -419,10 +419,10 @@ professors:
       - "Key hook: See intro"
       - "Send window: Tue–Thu morning US Eastern"
 
-  - id: aditi_raghunathanaditi_raghunathan
+  - id: aditi_raghunathan
     rank: 14
     tier: 3
-    name: "Aditi RaghunathanADITI RAGHUNATHAN"
+    name: "Aditi Raghunathan"
     title: "Assistant Professor, Machine Learning Department"
     email: raditi@cmu.edu
     response_likelihood: "Medium"
@@ -446,10 +446,10 @@ professors:
       - "Key hook: See intro"
       - "Send window: Tue–Thu morning US Eastern"
 
-  - id: aviral_kumaraviral_kumar
+  - id: aviral_kumar
     rank: 15
     tier: 3
-    name: "Aviral KumarAVIRAL KUMAR"
+    name: "Aviral Kumar"
     title: "Assistant Professor, Machine Learning Department"
     email: aviralku@andrew.cmu.edu
     response_likelihood: "Medium"
@@ -473,10 +473,10 @@ professors:
       - "Key hook: See intro"
       - "Send window: Tue–Thu morning US Eastern"
 
-  - id: tim_dettmerstim_dettmers
+  - id: tim_dettmers
     rank: 16
     tier: 3
-    name: "Tim DettmersTIM DETTMERS"
+    name: "Tim Dettmers"
     title: "Assistant Professor, Machine Learning Department / Computer Science Department"
     email: dettmers@cmu.edu
     response_likelihood: "Medium"
@@ -554,10 +554,10 @@ professors:
       - "Key hook: See intro"
       - "Send window: Tue–Thu morning US Eastern"
 
-  - id: justine_sherryjustine_sherry
+  - id: justine_sherry
     rank: 19
     tier: 3
-    name: "Justine SherryJUSTINE SHERRY"
+    name: "Justine Sherry"
     title: "Associate Professor, Computer Science Department"
     email: sherry@cs.cmu.edu
     response_likelihood: "Medium"
@@ -581,10 +581,10 @@ professors:
       - "Key hook: See intro"
       - "Send window: Tue–Thu morning US Eastern"
 
-  - id: beidi_chenbeidi_chen
+  - id: beidi_chen
     rank: 20
     tier: 3
-    name: "Beidi ChenBEIDI CHEN"
+    name: "Beidi Chen"
     title: "Assistant Professor, Computer Science Department"
     email: beidic@andrew.cmu.edu
     response_likelihood: "Medium"

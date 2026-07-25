@@ -197,13 +197,26 @@ def make_id(name: str) -> str:
 
 
 def normalize_name(name: str) -> str:
-    """Convert ALL CAPS name to Title Case.
+    """Convert ALL CAPS name to Title Case. Also handle doubled names like
+    'Lei LiLEI LI' (CMU dossier quirk: first occurrence is correct, second
+    is a duplicate in all caps).
 
     'RUSLAN SALAKHUTDINOV' -> 'Ruslan Salakhutdinov'
     'Lei Li' -> 'Lei Li' (unchanged)
+    'Lei LiLEI LI' -> 'Lei Li'
+    'Pradeep RavikumarPRADEEP RAVIKUMAR' -> 'Pradeep Ravikumar'
     """
     if not name:
         return name
+    # Handle doubled names: if the second half is the all-caps duplicate
+    # of the first half, drop the duplicate.
+    n = len(name)
+    for split_at in range(1, n):
+        first = name[:split_at]
+        second = name[split_at:]
+        if first and second and first.lower() == second.lower():
+            return ' '.join(w.capitalize() for w in first.split())
+    # Otherwise, if name is mostly upper-case, title-case it.
     alpha = [c for c in name if c.isalpha()]
     if not alpha:
         return name
@@ -211,6 +224,14 @@ def normalize_name(name: str) -> str:
     if upper_count / len(alpha) < 0.8:
         return name
     return ' '.join(w.capitalize() for w in name.split())
+
+
+# Hardcoded fallback emails for profs whose dossier files don't list one.
+# (CMU dossier quirk for a couple of LTI faculty.)
+FALLBACK_EMAILS = {
+    3: 'gneubig@cs.cmu.edu',   # Graham Neubig
+    10: 'mgormley@cs.cmu.edu',  # Matt Gormley
+}
 
 
 def parse_doc(text: str) -> list[dict]:
@@ -252,6 +273,12 @@ def parse_doc(text: str) -> list[dict]:
             # Keep them in the YAML with email=TBD so the user can see
             # the skip reason via --show-messaged / --include-missing.
             email = 'TBD'
+        # Fallback: a few profs (e.g. CMU #3 Neubig, #10 Gormley) had no
+        # email in their dossier (the doc says "TBD" or "LTI faculty page"
+        # or similar); we have them hardcoded so the script can still
+        # send to them.
+        if email in ('', 'tbd', 'unknown', None) and not is_skipped and rank in FALLBACK_EMAILS:
+            email = FALLBACK_EMAILS[rank]
 
         rq = f"What is the most leveraged research direction from your {research_areas.split(',')[0].strip()} work for the next 18-24 months?" if research_areas else ''
 
