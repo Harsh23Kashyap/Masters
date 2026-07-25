@@ -69,7 +69,7 @@ COMMON = {
         "**Email:** harsh.kashyap2001@gmail.com\n"
         "**LinkedIn:** https://linkedin.com/in/harsh-kashyap\n"
         "**GitHub:** https://github.com/Harsh23Kashyap\n"
-        "**Resume:** https://drive.google.com/file/d/1AfuFxxgtOrAm24jCmc8R3HjMmOsBcRip/view?usp=sharing"
+        "**Resume:** https://drive.google.com/file/d/1vMfRXf3S1X7aou2Yra_av6t98NT7Tn5T/view?usp=sharing"
     ),
     'hope_line': "I hope you are doing well.",
     'background': (
@@ -89,7 +89,7 @@ COMMON = {
     'resume_prompt': (
         "I have attached my resume for your reference. If the attachment does not "
         "come through, you may also view it here:\n\n"
-        "**Resume:** https://drive.google.com/file/d/1AfuFxxgtOrAm24jCmc8R3HjMmOsBcRip/view?usp=sharing"
+        "**Resume:** https://drive.google.com/file/d/1vMfRXf3S1X7aou2Yra_av6t98NT7Tn5T/view?usp=sharing"
     ),
     'thank_you': "Thank you very much for your time and consideration. I look forward to hearing from you.",
     'sign_off': "Best regards,",
