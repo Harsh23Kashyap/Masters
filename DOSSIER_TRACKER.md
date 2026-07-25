@@ -1,9 +1,9 @@
 # Dossier Tracker — Universities to-do list
 
-**Last updated:** 2026-07-25 (post-Purdue)
+**Last updated:** 2026-07-25 (post-UChicago)
 **Source:** Spreadsheet `00_Colleges/Masters.xlsx` (assembled by Harsh)
 **Total universities:** 49 (39 US + 10 international)
-**Done so far:** 23 of 49 (47%)
+**Done so far:** 24 of 49 (49%)
 **Format per university:** 20 faculty dossiers + 1 INDEX.md = 21 files; 22-section template; pushed to `github.com:Harsh23Kashyap/Masters` (private)
 
 ---
@@ -31,7 +31,7 @@
 | 17 | California Institute of Technology (Caltech) | ✅ Done 2026-07-24 | `00_Colleges/professor/Caltech/` | ✅ (commit `49dbfd1`) |
 | 18 | University of California, San Diego | ✅ Done 2026-07-23 | `00_Colleges/professor/UCSD/` | ✅ |
 | 19 | University of Michigan Ann Arbor | ⏳ Remaining | `00_Colleges/professor/UMich/` | — |
-| 20 | University of Chicago | ⏳ Remaining | `00_Colleges/professor/UChicago/` | — |
+| 20 | University of Chicago | ✅ Done 2026-07-25 | `00_Colleges/professor/UChicago/` | ✅ (commit `459abd3`) |
 | 21 | Purdue University | ✅ Done 2026-07-25 | `00_Colleges/professor/Purdue/` | ✅ (commit `6c9837c`) |
 | 22 | Johns Hopkins University | ⏳ Remaining | `00_Colleges/professor/JHU/` | — |
 | 23 | University of Southern California | ⏳ Remaining | `00_Colleges/professor/USC/` | — |
@@ -48,7 +48,7 @@
 | 34 | University of Massachusetts Amherst | ⏳ Remaining | `00_Colleges/professor/UMass/` | — |
 | 35 | University of Minnesota Twin Cities | ⏳ Remaining | `00_Colleges/professor/UMN/` | — |
 
-**US Total: 35 | Done: 18 | Remaining: 17**
+**US Total: 35 | Done: 19 | Remaining: 16**
 
 ---
 
@@ -75,9 +75,9 @@
 ## Grand Total
 
 - **Total:** 44 explicitly named (35 US + 9 international) — possibly 45 with the unstated 10th international
-- **Done:** 20 (18 US + 2 international)
-- **Remaining:** 24 (17 US + 7 international)
-- **Completion:** 45.5% complete
+- **Done:** 21 (19 US + 2 international)
+- **Remaining:** 23 (16 US + 7 international)
+- **Completion:** 47.7% complete
 
 (Wait — spreadsheet shows 10 international but only 9 named. Counting again: Oxford, Cambridge, Imperial, Toronto, UCL, Edinburgh, UBC, Waterloo, NUS = 9. Sheet said "Outside USA" with 10 entries, so one may be missing — likely EPFL or ETH Zurich, or another unstated entry. Will clarify with Harsh if needed.)
 
@@ -86,9 +86,9 @@
 ## Grand Total
 
 - **Total:** 44 explicitly named (35 US + 9 international) — possibly 45 with the unstated 10th international
-- **Done:** 17 (15 US + 2 international)
-- **Remaining:** 27 (20 US + 7 international)
-- **Completion:** 38.6% complete
+- **Done:** 21 (19 US + 2 international)
+- **Remaining:** 23 (16 US + 7 international)
+- **Completion:** 47.7% complete
 
 ---
 
@@ -101,6 +101,7 @@
 - **University of Texas at Austin** — Adam Klivans (theory), Kristen Grauman (CV), Philipp Krähenbühl (CV), Qiang Liu (ML inference), Greg Durrett (NLP), Aditya Akella (systems), Keshav Pingali (compilers), Scott Niekum (RL), Nhat Ho (Sloan 2024), Lili Qiu (mobile/wireless) — **DONE 2026-07-24**
 - **Caltech** — Yisong Yue (ML + DAgger/SEARN), Pietro Perona (CV + Caltech 101), Katie Bouman (EHT First Image of a Black Hole), Adam Wierman (online algorithms + Director of Caltech IST), Steven Low (FAST TCP), Venkat Chandrasekaran (Convex Geometry + Sloan 2014), Thomas Vidick (MIP*=RE), Rafail Ostrovsky (Micali Turing Award lineage), Aaron Ames (Cassie bipedal robot), Erik Winfree (DNA computing + MacArthur 2009), Alireza Marandi (Optical Ising Machine + Sloan 2020) — **DONE 2026-07-24**
 - **Purdue** — Luo Si (ML/IR/NLP), Saurabh Bagchi (DCSL + dependable computing), Eugene Spafford (Cybersecurity + CERIAS + ACM/IEEE Fellow), Douglas Comer (Internetworking with TCP/IP + Xinu + Cerf lineage), Chris Clifton (k-Anonymity), Sunil Prabhakar (Purdue Cone), Aniket Kate (Dissent + Waidner lineage), Ninghui Li (RBAC + Mitchell lineage), Tiark Rompf (Scala/LMS + Odersky lineage), Bruno Ribeiro (GNN + Gil/Faloutsos lineages), Patrick Eugster (Pub/Sub), David Gleich (Personalized PageRank + Getoor lineage), Jennifer Neville (Statistical Relational Learning textbook), Hemanta Maji (Cryptography + Zuckerman/Sahai lineages), Lin Tan (ML for Code + Zhou lineage), Sanjay Rao (Network Measurement + Anderson lineage), Antonio Bianchi (Mobile Security + Vigna/McDaniel lineages), Samuel Midkiff (Java Compiler), Muhammad Shahbaz (P4 + Rexford lineage) — **DONE 2026-07-25**
+- **University of Chicago** — Michael Franklin (Databases + AMPLab co-founder + ML systems + Trifacta + ACM Fellow 2009 + NAE), László Babai (Theoretical CS + Graph Isomorphism + Gödel Prize 1993 + Knuth Prize 2015 + ACM Fellow 2010 + Foreign Member Hungarian Academy), Ben Zhao (ML + Security + Privacy + SybilLimit + Song + MacArthur lineages), Rebecca Willett (ML + Nonparametric + IEEE Fellow 2014 + IMS Fellow), Mahesh Viswanathan (Verification + Model Checking + Clarke Turing Award 2007 lineage + ACM Fellow 2018), Nick Harvey (Optimization + PhD MIT with Vempala), Risi Kondor (Geometric Deep Learning + Equivariance + Sloan Research Fellowship), Lev Reyzin (Theoretical ML + Boosting + PhD Yale with Angluin), Ioan Raicu (Data-Intensive Computing + PhD CMU with Szalay), Sanjay Krishnan (ML for Systems + PhD CMU with Faloutsos), Blase Ur (Usable Security + PhD CMU with Cranor), Junchen Jiang (ABR Streaming + Video Streaming), Ian Foster (Grid Computing + Globus Toolkit + ACM/IEEE Fellow 2009), John Reppy (Standard ML + Cyclone + CML + ACM Fellow), Aaron Elmore (Cloud Databases + ex-Google Spanner team), Rick Stevens (Exascale Computing + Aurora exascale + ACM Fellow 2012 + NAE), Stuart Kurtz (Algorithms + Computational Genomics + 50+ years at UChicago), Kyle Chard (Serverless Computing + joint with ANL), Dan Nicolae (Statistical Genetics + ex-Celera Genomics), Yali Amit (Perceptrons + Statistical Learning Theory + IMS Fellow) — **DONE 2026-07-25**
 
 ### Tier 2 (strong for Harsh's profile)
 - **University of Michigan Ann Arbor** — Dragomir Radev (verify if moved), H. V. Jagadish (databases), Matthew Berland (verify)
@@ -109,7 +110,7 @@
 - **Brown University** — Michael Littman (RL, ex-Meta, ex-AAAI president), Ellie Pavlick (NLP)
 - **UC San Diego (done)** — already covered
 - **Northwestern** — assigned 30
-- **University of Chicago** — Michael Franklin (Databases, ex-AMPLab/UC Berkeley, Sage co-founder), Ben Zhao
+- **University of Chicago (done)** — already covered
 - **USC** — assigned 23
 - **UMD** — Hal Daumé III (NLP, ex-Microsoft, ex-Amazon)
 
